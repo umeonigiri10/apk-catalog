@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:10:00+09:00",
+  "updatedAt": "2026-11-29T22:20:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -9,8 +9,8 @@
       "latestVersionName": "1.1.0",
       "latestVersionCode": 4,
       "fileName": "ApkManager-v1.1.0.apk",
-      "sizeBytes": 18312857,
-      "updatedAt": "2026-11-29T22:05:00+09:00",
+      "sizeBytes": 18329246,
+      "updatedAt": "2026-11-29T22:18:00+09:00",
       "releaseNotes": "「クラウド」タブを追加。GitHubの公開カタログから自作アプリの最新版を一覧して、ワンタップでダウンロード→インストールできる。アイコン依存を削ってAPKを軽量化（40.8MB→18.3MB）。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-&export=download&confirm=t",
       "driveViewUrl": "https://drive.google.com/file/d/1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-/view?usp=drivesdk"
