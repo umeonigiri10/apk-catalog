@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T22:20:00+09:00",
+  "updatedAt": "2026-11-30T06:34:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
       "name": "APK Manager",
       "packageName": "io.github.umeonigiri10.apkmanager",
       "description": "端末のAPKをアプリごとにまとめて管理するアプリ。クラウドタブから自作アプリの最新版をダウンロードしてインストールできる。",
-      "latestVersionName": "1.1.0",
-      "latestVersionCode": 4,
-      "fileName": "ApkManager-v1.1.0.apk",
-      "sizeBytes": 18329246,
-      "updatedAt": "2026-11-29T22:18:00+09:00",
-      "releaseNotes": "「クラウド」タブを追加。GitHubの公開カタログから自作アプリの最新版を一覧して、ワンタップでダウンロード→インストールできる。アイコン依存を削ってAPKを軽量化（40.8MB→18.3MB）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-/view?usp=drivesdk"
+      "latestVersionName": "1.1.1",
+      "latestVersionCode": 5,
+      "fileName": "ApkManager-v1.1.1.apk",
+      "sizeBytes": 18329265,
+      "updatedAt": "2026-11-30T06:31:00+09:00",
+      "releaseNotes": "クラウドタブの操作ボタンを1行に収めて、狭い画面でも「インストール」が折り返さないようにした。アプリ一覧を見る権限（QUERY_ALL_PACKAGES）を戻して、端末に入ってる版との比較（未導入／更新あり／同じ版／ダウングレード）を復活。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS/view?usp=drivesdk"
     },
     {
       "id": "chargeclock",
