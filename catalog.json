@@ -1,19 +1,88 @@
 {
-  "updatedAt": "2026-11-30T06:34:00+09:00",
+  "updatedAt": "2026-11-30T07:26:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
       "name": "APK Manager",
       "packageName": "io.github.umeonigiri10.apkmanager",
-      "description": "端末のAPKをアプリごとにまとめて管理するアプリ。クラウドタブから自作アプリの最新版をダウンロードしてインストールできる。",
-      "latestVersionName": "1.1.1",
-      "latestVersionCode": 5,
-      "fileName": "ApkManager-v1.1.1.apk",
-      "sizeBytes": 18329265,
-      "updatedAt": "2026-11-30T06:31:00+09:00",
-      "releaseNotes": "クラウドタブの操作ボタンを1行に収めて、狭い画面でも「インストール」が折り返さないようにした。アプリ一覧を見る権限（QUERY_ALL_PACKAGES）を戻して、端末に入ってる版との比較（未導入／更新あり／同じ版／ダウングレード）を復活。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS/view?usp=drivesdk"
+      "description": "端末のAPKをアプリごとにまとめて管理するアプリ。クラウドタブから自作アプリの最新版も旧版も選んで、ダウンロード・インストール・アンインストールできる。",
+      "latestVersionName": "1.2.0",
+      "latestVersionCode": 6,
+      "fileName": "ApkManager-v1.2.0.apk",
+      "sizeBytes": 18411212,
+      "updatedAt": "2026-11-30T07:26:00+09:00",
+      "releaseNotes": "クラウドタブのカードはアプリ名・概要・最新版だけに整理し、カードをタップすると詳細シートで変更点と全バージョンを読めるようにした。詳細シートから過去のバージョンも選んでインストールでき、いま入っている版はその場でアンインストールに切り替わる。クラウドのアプリには本物のアイコンを表示する。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1MU4RRzgIJU9G8BzlTG_Jm-cWUB9O8c0B&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1MU4RRzgIJU9G8BzlTG_Jm-cWUB9O8c0B/view?usp=drivesdk",
+      "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/apkmanager.png",
+      "versions": [
+        {
+          "versionName": "1.2.0",
+          "versionCode": 6,
+          "fileName": "ApkManager-v1.2.0.apk",
+          "sizeBytes": 18411212,
+          "updatedAt": "2026-11-30T07:26:00+09:00",
+          "releaseNotes": "クラウドタブのカードはアプリ名・概要・最新版だけに整理し、カードをタップすると詳細シートで変更点と全バージョンを読めるようにした。詳細シートから過去のバージョンも選んでインストールでき、いま入っている版はその場でアンインストールに切り替わる。クラウドのアプリには本物のアイコンを表示する。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1MU4RRzgIJU9G8BzlTG_Jm-cWUB9O8c0B&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1MU4RRzgIJU9G8BzlTG_Jm-cWUB9O8c0B/view?usp=drivesdk",
+          "fileId": "1MU4RRzgIJU9G8BzlTG_Jm-cWUB9O8c0B"
+        },
+        {
+          "versionName": "1.1.1",
+          "versionCode": 5,
+          "fileName": "ApkManager-v1.1.1.apk",
+          "sizeBytes": 18329265,
+          "updatedAt": "2026-11-30T06:31:00+09:00",
+          "releaseNotes": "クラウドタブの操作ボタンを1行に収めて、狭い画面でも「インストール」が折り返さないようにした。アプリ一覧を見る権限（QUERY_ALL_PACKAGES）を戻して、端末に入ってる版との比較（未導入／更新あり／同じ版／ダウングレード）を復活。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS/view?usp=drivesdk",
+          "fileId": "1DfhsXyHcU5hULpiCmIpbazPFn2v2M_qS"
+        },
+        {
+          "versionName": "1.1.0",
+          "versionCode": 4,
+          "fileName": "ApkManager-v1.1.0.apk",
+          "sizeBytes": 18329246,
+          "updatedAt": "2026-11-29T22:12:18+09:00",
+          "releaseNotes": "クラウドタブを追加。GitHub の公開カタログから自作アプリの最新版を読み、進捗つきでダウンロードしてインストールできる。ドライブで開く逃げ道も用意し、material-icons-extended を外して APK を軽くした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-/view?usp=drivesdk",
+          "fileId": "1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-"
+        },
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "fileName": "ApkManager-v1.0.2.apk",
+          "sizeBytes": 40824714,
+          "updatedAt": "2026-11-29T21:35:50+09:00",
+          "releaseNotes": "Play プロテクトの誤検知対策として、QUERY_ALL_PACKAGES・PackageInstaller・R8 の難読化を減らした版。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ziuDK1RMBoVdpfooA7pMGTeXMJudtsnI&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ziuDK1RMBoVdpfooA7pMGTeXMJudtsnI/view?usp=drivesdk",
+          "fileId": "1ziuDK1RMBoVdpfooA7pMGTeXMJudtsnI"
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "fileName": "ApkManager-v1.0.1.apk",
+          "sizeBytes": 2764309,
+          "updatedAt": "2026-11-29T19:44:11+09:00",
+          "releaseNotes": "アプリ単位のグループ表示と、複数選んでまとめて削除できる機能を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1R2MNrvVvLnV463qQLdzBq7ylK6ObWUvX&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1R2MNrvVvLnV463qQLdzBq7ylK6ObWUvX/view?usp=drivesdk",
+          "fileId": "1R2MNrvVvLnV463qQLdzBq7ylK6ObWUvX"
+        },
+        {
+          "versionName": "1.0.0",
+          "versionCode": 1,
+          "fileName": "ApkManager-v1.0.0.apk",
+          "sizeBytes": 2698778,
+          "updatedAt": "2026-11-29T18:48:10+09:00",
+          "releaseNotes": "初回版。端末内の APK をアプリごとにまとめて一覧し、検索・並び替え・詳細シートからのインストール／共有／削除ができる。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=14Xth53iKWOmHMiNAQ0LrO9Ya8CI3ApNl&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/14Xth53iKWOmHMiNAQ0LrO9Ya8CI3ApNl/view?usp=drivesdk",
+          "fileId": "14Xth53iKWOmHMiNAQ0LrO9Ya8CI3ApNl"
+        }
+      ]
     },
     {
       "id": "chargeclock",
@@ -24,10 +93,189 @@
       "latestVersionCode": 16,
       "fileName": "ChargeClock-v1.0.15.apk",
       "sizeBytes": 1562824,
-      "updatedAt": "2026-11-29T20:13:24+09:00",
+      "updatedAt": "2026-11-29T22:02:35+09:00",
       "releaseNotes": "ケーブルを外しているときも使えるように、未充電では「20%まで／0%まで」の残り時間に自動で切り替え。放電ペースは履歴と電流値の両方から推定する。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=19oB5n02UR3s43s4rI_F3xMICwtvBe6PE&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/19oB5n02UR3s43s4rI_F3xMICwtvBe6PE/view?usp=drivesdk"
+      "driveViewUrl": "https://drive.google.com/file/d/19oB5n02UR3s43s4rI_F3xMICwtvBe6PE/view?usp=drivesdk",
+      "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
+      "versions": [
+        {
+          "versionName": "1.0.15",
+          "versionCode": 16,
+          "fileName": "ChargeClock-v1.0.15.apk",
+          "sizeBytes": 1562824,
+          "updatedAt": "2026-11-29T22:02:35+09:00",
+          "releaseNotes": "ケーブルを外しているときも使えるように、未充電では「20%まで／0%まで」の残り時間に自動で切り替え。放電ペースは履歴と電流値の両方から推定する。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=19oB5n02UR3s43s4rI_F3xMICwtvBe6PE&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/19oB5n02UR3s43s4rI_F3xMICwtvBe6PE/view?usp=drivesdk",
+          "fileId": "19oB5n02UR3s43s4rI_F3xMICwtvBe6PE"
+        },
+        {
+          "versionName": "1.0.14",
+          "versionCode": 15,
+          "fileName": "ChargeClock-v1.0.14.apk",
+          "sizeBytes": 1562828,
+          "updatedAt": "2026-11-29T18:35:31+09:00",
+          "releaseNotes": "通知カードに送ってきた相手のアイコン（インスタの DM なら相手のアイコン）を出すようにした。取れないときはアプリのアイコンにする。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1vARVBzbSDsIp6HEfYXREKJFVzw7t5P_q&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1vARVBzbSDsIp6HEfYXREKJFVzw7t5P_q/view?usp=drivesdk",
+          "fileId": "1vARVBzbSDsIp6HEfYXREKJFVzw7t5P_q"
+        },
+        {
+          "versionName": "1.0.13",
+          "versionCode": 14,
+          "fileName": "ChargeClock-v1.0.13.apk",
+          "sizeBytes": 1546444,
+          "updatedAt": "2026-11-29T21:22:13+09:00",
+          "releaseNotes": "通知が出るときに伸縮とフェードのアニメーションを追加。通知が差し替わるときも滑らかに切り替わる。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1lQSoLVj__yquN-Gmq1g74P-JMU_NU6ZQ&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1lQSoLVj__yquN-Gmq1g74P-JMU_NU6ZQ/view?usp=drivesdk",
+          "fileId": "1lQSoLVj__yquN-Gmq1g74P-JMU_NU6ZQ"
+        },
+        {
+          "versionName": "1.0.12",
+          "versionCode": 13,
+          "fileName": "ChargeClock-v1.0.12.apk",
+          "sizeBytes": 1546444,
+          "updatedAt": "2026-11-29T21:22:11+09:00",
+          "releaseNotes": "曲が変わった直後にアルバムアートが消える不具合を修正。ジャケット取得のキャッシュを見直し、上寄せも強めた。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1_8YY531CDh2rar238BlAc-Hkm9Q7ddOP&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1_8YY531CDh2rar238BlAc-Hkm9Q7ddOP/view?usp=drivesdk",
+          "fileId": "1_8YY531CDh2rar238BlAc-Hkm9Q7ddOP"
+        },
+        {
+          "versionName": "1.0.11",
+          "versionCode": 12,
+          "fileName": "ChargeClock-v1.0.11.apk",
+          "sizeBytes": 1546444,
+          "updatedAt": "2026-11-29T21:22:10+09:00",
+          "releaseNotes": "全体を上寄せにし、音楽をジャケット・曲情報・再生ボタンの1段に、通知をその下に並べた。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1E6m_YbGFkArZ1OFHJrwG8K_97vKxxhhp&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1E6m_YbGFkArZ1OFHJrwG8K_97vKxxhhp/view?usp=drivesdk",
+          "fileId": "1E6m_YbGFkArZ1OFHJrwG8K_97vKxxhhp"
+        },
+        {
+          "versionName": "1.0.10",
+          "versionCode": 11,
+          "fileName": "ChargeClock-v1.0.10.apk",
+          "sizeBytes": 1546444,
+          "updatedAt": "2026-11-29T21:22:09+09:00",
+          "releaseNotes": "material-icons-extended を外して R8 のリリースビルドにし、APK を 15.9MB から約1.5MB へ軽量化。通知は自分で閉じるまで残るようにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1XaBRfsY6GC8bVom7EtzABbhfjhskjR-e&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1XaBRfsY6GC8bVom7EtzABbhfjhskjR-e/view?usp=drivesdk",
+          "fileId": "1XaBRfsY6GC8bVom7EtzABbhfjhskjR-e"
+        },
+        {
+          "versionName": "1.0.9",
+          "versionCode": 10,
+          "fileName": "ChargeClock-v1.0.9.apk",
+          "sizeBytes": 15921602,
+          "updatedAt": "2026-11-29T21:22:07+09:00",
+          "releaseNotes": "通知の内容を充電画面に出せるようにした。表示するアプリは検索して選べ、既定では何も出さない。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1hYrGyJx8R530Itk1Jz5dmgNSnz5S7iKR&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1hYrGyJx8R530Itk1Jz5dmgNSnz5S7iKR/view?usp=drivesdk",
+          "fileId": "1hYrGyJx8R530Itk1Jz5dmgNSnz5S7iKR"
+        },
+        {
+          "versionName": "1.0.8",
+          "versionCode": 9,
+          "fileName": "ChargeClock-v1.0.8.apk",
+          "sizeBytes": 15706172,
+          "updatedAt": "2026-11-29T21:22:05+09:00",
+          "releaseNotes": "振動の ON/OFF と強さのスライダー（5%刻み・試し鳴らし）を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1HuV57Gj8zyaKhjU1FJyapgVLiDowseDN&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1HuV57Gj8zyaKhjU1FJyapgVLiDowseDN/view?usp=drivesdk",
+          "fileId": "1HuV57Gj8zyaKhjU1FJyapgVLiDowseDN"
+        },
+        {
+          "versionName": "1.0.7",
+          "versionCode": 8,
+          "fileName": "ChargeClock-v1.0.7.apk",
+          "sizeBytes": 15689788,
+          "updatedAt": "2026-11-29T21:22:03+09:00",
+          "releaseNotes": "設定を操作したときのハプティック（振動）を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=19JFngANQ-2lQjscSYjkDtUin1QUxnk-J&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/19JFngANQ-2lQjscSYjkDtUin1QUxnk-J/view?usp=drivesdk",
+          "fileId": "19JFngANQ-2lQjscSYjkDtUin1QUxnk-J"
+        },
+        {
+          "versionName": "1.0.6",
+          "versionCode": 7,
+          "fileName": "ChargeClock-v1.0.6.apk",
+          "sizeBytes": 15689764,
+          "updatedAt": "2026-11-24T18:38:53+09:00",
+          "releaseNotes": "右上の「充電中」表示がインカメに被る問題を、上部の余白で回避した。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1KqpQ2dkmAqhFcsH3KckuBgPAquWcnFJW&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1KqpQ2dkmAqhFcsH3KckuBgPAquWcnFJW/view?usp=drivesdk",
+          "fileId": "1KqpQ2dkmAqhFcsH3KckuBgPAquWcnFJW"
+        },
+        {
+          "versionName": "1.0.5",
+          "versionCode": 6,
+          "fileName": "ChargeClock-v1.0.5.apk",
+          "sizeBytes": 15689760,
+          "updatedAt": "2026-11-29T21:22:01+09:00",
+          "releaseNotes": "バイパス給電の判定を修正（電流がほぼ0mAでも充電中のケース）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Jloq-RMTFgNeTAvN7x28wIHqyaDd7VBl&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Jloq-RMTFgNeTAvN7x28wIHqyaDd7VBl/view?usp=drivesdk",
+          "fileId": "1Jloq-RMTFgNeTAvN7x28wIHqyaDd7VBl"
+        },
+        {
+          "versionName": "1.0.4",
+          "versionCode": 5,
+          "fileName": "ChargeClock-v1.0.4.apk",
+          "sizeBytes": 15689764,
+          "updatedAt": "2026-11-29T21:21:59+09:00",
+          "releaseNotes": "アルバムアートを「オリジナル」「Material You」「モノクロ」の3択に。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Me-ifzgJH8HsVTcZxBnNpUDNYaueamVN&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Me-ifzgJH8HsVTcZxBnNpUDNYaueamVN/view?usp=drivesdk",
+          "fileId": "1Me-ifzgJH8HsVTcZxBnNpUDNYaueamVN"
+        },
+        {
+          "versionName": "1.0.3",
+          "versionCode": 4,
+          "fileName": "ChargeClock-v1.0.3.apk",
+          "sizeBytes": 15689764,
+          "updatedAt": "2026-11-29T21:21:57+09:00",
+          "releaseNotes": "常駐モードを削除し、M3E と Material You に対応。署名を固定した。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1oT-BcKSB5eIPcOsmSaf0PeNDWgb-64o4&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1oT-BcKSB5eIPcOsmSaf0PeNDWgb-64o4/view?usp=drivesdk",
+          "fileId": "1oT-BcKSB5eIPcOsmSaf0PeNDWgb-64o4"
+        },
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "fileName": "ChargeClock-v1.0.2.apk",
+          "sizeBytes": 15673664,
+          "updatedAt": "2026-11-29T21:21:55+09:00",
+          "releaseNotes": "バイパス給電（ダイレクト給電）の推定表示と、電源ボタンで消灯しても起動する常駐モードを追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1PlsTR5G_wF8zyuV9wQNEvVk5DXLufX1B&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1PlsTR5G_wF8zyuV9wQNEvVk5DXLufX1B/view?usp=drivesdk",
+          "fileId": "1PlsTR5G_wF8zyuV9wQNEvVk5DXLufX1B"
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "fileName": "ChargeClock-v1.0.1.apk",
+          "sizeBytes": 15673376,
+          "updatedAt": "2026-11-29T21:21:54+09:00",
+          "releaseNotes": "画面をタップするとロック画面に戻るようにし、メディア情報をリアルタイムに更新。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1M412bOoKm_E-lOKHfBUTNJvnvtVQDvc7&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1M412bOoKm_E-lOKHfBUTNJvnvtVQDvc7/view?usp=drivesdk",
+          "fileId": "1M412bOoKm_E-lOKHfBUTNJvnvtVQDvc7"
+        },
+        {
+          "versionName": "1.0.0",
+          "versionCode": 1,
+          "fileName": "ChargeClock-v1.0.0.apk",
+          "sizeBytes": 15673376,
+          "updatedAt": "2026-11-29T21:21:52+09:00",
+          "releaseNotes": "初回版。モノクロの時計・バッテリー残量・充電の残り時間・再生中の音楽・焼き付き防止。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP/view?usp=drivesdk",
+          "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
+        }
+      ]
     },
     {
       "id": "raildia",
@@ -38,10 +286,68 @@
       "latestVersionCode": 5,
       "fileName": "RailDiaMobile-v1.0.4.apk",
       "sizeBytes": 1346080,
-      "updatedAt": "2026-11-26T07:25:07+09:00",
+      "updatedAt": "2026-11-29T22:02:36+09:00",
       "releaseNotes": "「列車」タブを廃止してダイヤ・時刻表・路線・設定の4タブに整理。時刻表で列車を複数選択してコピー＆ペーストできるようにした（時刻オフセット・挿入位置の指定、Undo対応）。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY/view?usp=drivesdk"
+      "driveViewUrl": "https://drive.google.com/file/d/11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY/view?usp=drivesdk",
+      "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/raildia.png",
+      "versions": [
+        {
+          "versionName": "1.0.4",
+          "versionCode": 5,
+          "fileName": "RailDiaMobile-v1.0.4.apk",
+          "sizeBytes": 1346080,
+          "updatedAt": "2026-11-29T22:02:36+09:00",
+          "releaseNotes": "「列車」タブを廃止してダイヤ・時刻表・路線・設定の4タブに整理。時刻表で列車を複数選択してコピー＆ペーストできるようにした（時刻オフセット・挿入位置の指定、Undo対応）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY/view?usp=drivesdk",
+          "fileId": "11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY"
+        },
+        {
+          "versionName": "1.0.3",
+          "versionCode": 4,
+          "fileName": "RailDiaMobile-v1.0.3.apk",
+          "sizeBytes": 1346080,
+          "updatedAt": "2026-11-29T21:22:25+09:00",
+          "releaseNotes": "列車タブを削除し、時刻表で列車の複数選択とコピー＆ペースト（+5〜+60分・任意分数のオフセット）ができるようにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=19Cd3jb3qKXQ9cXWMQtPhPLRu4WtIn7t6&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/19Cd3jb3qKXQ9cXWMQtPhPLRu4WtIn7t6/view?usp=drivesdk",
+          "fileId": "19Cd3jb3qKXQ9cXWMQtPhPLRu4WtIn7t6"
+        },
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "fileName": "RailDiaMobile-v1.0.2.apk",
+          "sizeBytes": 9610308,
+          "updatedAt": "2026-11-29T21:22:24+09:00",
+          "releaseNotes": "重いという声を受けて、時刻表を Canvas 直描き＋画面内だけ描画にし、ダイヤの計算も間引いた。R8 最適化で APK を 9.6MB から約1.28MB へ。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ipu5hpeE1RA86lIWBmAKhIG3voULTLZo&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ipu5hpeE1RA86lIWBmAKhIG3voULTLZo/view?usp=drivesdk",
+          "fileId": "1ipu5hpeE1RA86lIWBmAKhIG3voULTLZo"
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "fileName": "RailDiaMobile-v1.0.1.apk",
+          "sizeBytes": 9593924,
+          "updatedAt": "2026-11-29T21:22:22+09:00",
+          "releaseNotes": "時刻表を OuDia の編集画面に近づけ、着発の行分け・高密度の行・種別色・通過の描き分けに対応。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ef8EKeLrv_rnvQzLKYeIYQvfaQ9VgHsq&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ef8EKeLrv_rnvQzLKYeIYQvfaQ9VgHsq/view?usp=drivesdk",
+          "fileId": "1ef8EKeLrv_rnvQzLKYeIYQvfaQ9VgHsq"
+        },
+        {
+          "versionName": "1.0.0",
+          "versionCode": 1,
+          "fileName": "RailDiaMobile-v1.0.0.apk",
+          "sizeBytes": 9511941,
+          "updatedAt": "2026-11-29T21:22:20+09:00",
+          "releaseNotes": "初回版。ダイヤグラム・時刻表・列車編集・路線／駅設定・プロジェクト管理。OuDia 形式の読み書き、Undo/Redo、CSV/PNG/PDF 出力。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1TiO1ytI2gaqFiBnSSJ0IKh76RZ9H9qR2&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1TiO1ytI2gaqFiBnSSJ0IKh76RZ9H9qR2/view?usp=drivesdk",
+          "fileId": "1TiO1ytI2gaqFiBnSSJ0IKh76RZ9H9qR2"
+        }
+      ]
     },
     {
       "id": "englishmaster",
@@ -52,10 +358,46 @@
       "latestVersionCode": 3,
       "fileName": "EnglishMaster-v1.0.2.apk",
       "sizeBytes": 1417235,
-      "updatedAt": "2026-11-27T18:07:57+09:00",
-      "releaseNotes": "LEAPの出題範囲を自動保存し、名前付きプリセットとして保存・呼び出し・削除できるようにした。4択の選択肢は代表の意味1つだけの表示に整理。",
+      "updatedAt": "2026-11-29T22:02:37+09:00",
+      "releaseNotes": "LEAP の出題範囲を自動保存し、名前付きプリセットとして保存・呼び出し・削除できるようにした。4択の選択肢は代表の意味1つだけの表示に整理。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=1CawuLYkdI6wFvWZs20XclawoIfkN29XT&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1CawuLYkdI6wFvWZs20XclawoIfkN29XT/view?usp=drivesdk"
+      "driveViewUrl": "https://drive.google.com/file/d/1CawuLYkdI6wFvWZs20XclawoIfkN29XT/view?usp=drivesdk",
+      "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/englishmaster.png",
+      "versions": [
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "fileName": "EnglishMaster-v1.0.2.apk",
+          "sizeBytes": 1417235,
+          "updatedAt": "2026-11-29T22:02:37+09:00",
+          "releaseNotes": "LEAP の出題範囲を自動保存し、名前付きプリセットとして保存・呼び出し・削除できるようにした。4択の選択肢は代表の意味1つだけの表示に整理。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1CawuLYkdI6wFvWZs20XclawoIfkN29XT&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1CawuLYkdI6wFvWZs20XclawoIfkN29XT/view?usp=drivesdk",
+          "fileId": "1CawuLYkdI6wFvWZs20XclawoIfkN29XT"
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "fileName": "EnglishMaster-v1.0.1.apk",
+          "sizeBytes": 1417235,
+          "updatedAt": "2026-11-27T06:27:08+09:00",
+          "releaseNotes": "おふざけの「ドパガキモード」を追加。連続正解のコンボと FEVER、紙吹雪、ポップアップ、強まる振動。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=11SNT1RdNTr4jdAX9Ney0WO2a2fzQylAW&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/11SNT1RdNTr4jdAX9Ney0WO2a2fzQylAW/view?usp=drivesdk",
+          "fileId": "11SNT1RdNTr4jdAX9Ney0WO2a2fzQylAW"
+        },
+        {
+          "versionName": "1.0.0",
+          "versionCode": 1,
+          "fileName": "EnglishMaster-v1.0.0.apk",
+          "sizeBytes": 1384435,
+          "updatedAt": "2026-11-29T21:22:27+09:00",
+          "releaseNotes": "初回版。Vision Quest 全70問と LEAP 全2,300語を1本に。完全オフラインの4択クイズ・模擬テスト・暗記帳。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1anmdIf7ObQ3JhKWL6EUaYXDNO_3bVdPC&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1anmdIf7ObQ3JhKWL6EUaYXDNO_3bVdPC/view?usp=drivesdk",
+          "fileId": "1anmdIf7ObQ3JhKWL6EUaYXDNO_3bVdPC"
+        }
+      ]
     },
     {
       "id": "tapshare",
@@ -66,10 +408,167 @@
       "latestVersionCode": 14,
       "fileName": "TapShare-v1.1.10.apk",
       "sizeBytes": 4541770,
-      "updatedAt": "2026-11-29T18:47:36+09:00",
+      "updatedAt": "2026-11-29T22:02:38+09:00",
       "releaseNotes": "転送中カードの動きをさらに深くし、ファイルの拡張子ごとにアイコンを出し分け。ファイル名とサイズを転送ブロック内に表示。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB/view?usp=drivesdk"
+      "driveViewUrl": "https://drive.google.com/file/d/17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB/view?usp=drivesdk",
+      "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
+      "versions": [
+        {
+          "versionName": "1.1.10",
+          "versionCode": 14,
+          "fileName": "TapShare-v1.1.10.apk",
+          "sizeBytes": 4541770,
+          "updatedAt": "2026-11-29T22:02:38+09:00",
+          "releaseNotes": "転送中カードの動きをさらに深くし、ファイルの拡張子ごとにアイコンを出し分け。ファイル名とサイズを転送ブロック内に表示。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB/view?usp=drivesdk",
+          "fileId": "17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB"
+        },
+        {
+          "versionName": "1.1.9",
+          "versionCode": 13,
+          "fileName": "TapShare-v1.1.9.apk",
+          "sizeBytes": 4541776,
+          "updatedAt": "2026-11-29T17:15:45+09:00",
+          "releaseNotes": "送受信共通の160dpの正方形ブロックにアイコン・ファイル名・サイズを出し、進捗バーは外に固定した。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=15c3Sih8Y3SkBA_Z8gYutpcGefrJFruRG&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/15c3Sih8Y3SkBA_Z8gYutpcGefrJFruRG/view?usp=drivesdk",
+          "fileId": "15c3Sih8Y3SkBA_Z8gYutpcGefrJFruRG"
+        },
+        {
+          "versionName": "1.1.8",
+          "versionCode": 12,
+          "fileName": "TapShare-v1.1.8.apk",
+          "sizeBytes": 4541767,
+          "updatedAt": "2026-11-29T16:39:39+09:00",
+          "releaseNotes": "動かすのはファイルブロックだけにして、進捗バーは動かない位置へ固定した。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1erTblmm0tEGEJa7wt_7EXsqIHkzIrieu&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1erTblmm0tEGEJa7wt_7EXsqIHkzIrieu/view?usp=drivesdk",
+          "fileId": "1erTblmm0tEGEJa7wt_7EXsqIHkzIrieu"
+        },
+        {
+          "versionName": "1.1.7",
+          "versionCode": 11,
+          "fileName": "TapShare-v1.1.7.apk",
+          "sizeBytes": 4541773,
+          "updatedAt": "2026-11-29T16:04:52+09:00",
+          "releaseNotes": "受信カードを236dpの正方形ブロックに。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1f0JmeSaWe-8xOQaUuu8p6kaeFvx8V7kC&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1f0JmeSaWe-8xOQaUuu8p6kaeFvx8V7kC/view?usp=drivesdk",
+          "fileId": "1f0JmeSaWe-8xOQaUuu8p6kaeFvx8V7kC"
+        },
+        {
+          "versionName": "1.1.6",
+          "versionCode": 10,
+          "fileName": "TapShare-v1.1.6.apk",
+          "sizeBytes": 4541777,
+          "updatedAt": "2026-11-29T15:44:48+09:00",
+          "releaseNotes": "転送アニメを「手前→奥で一拍止まり、瞬間リセット」のループに。受信画面を透過のボトムシートにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1DczF-d33SJ9AGAagYfBL7Hx9Jkm97xtv&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1DczF-d33SJ9AGAagYfBL7Hx9Jkm97xtv/view?usp=drivesdk",
+          "fileId": "1DczF-d33SJ9AGAagYfBL7Hx9Jkm97xtv"
+        },
+        {
+          "versionName": "1.1.5",
+          "versionCode": 9,
+          "fileName": "TapShare-v1.1.5.apk",
+          "sizeBytes": 4525378,
+          "updatedAt": "2026-11-29T15:06:55+09:00",
+          "releaseNotes": "送受信の転送中アニメーションを1周2秒でループするようにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1b4CJQTYupIGJsJBEbARQ3BcfqOxYzjTg&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1b4CJQTYupIGJsJBEbARQ3BcfqOxYzjTg/view?usp=drivesdk",
+          "fileId": "1b4CJQTYupIGJsJBEbARQ3BcfqOxYzjTg"
+        },
+        {
+          "versionName": "1.1.4",
+          "versionCode": 8,
+          "fileName": "TapShare-v1.1.4.apk",
+          "sizeBytes": 4525392,
+          "updatedAt": "2026-11-29T14:50:07+09:00",
+          "releaseNotes": "転送アニメのカードが左に寄る不具合を、中央揃えで修正。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1tndmIiiCSX5QNKW01pqvr_xE8FXEE_l0&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1tndmIiiCSX5QNKW01pqvr_xE8FXEE_l0/view?usp=drivesdk",
+          "fileId": "1tndmIiiCSX5QNKW01pqvr_xE8FXEE_l0"
+        },
+        {
+          "versionName": "1.1.3",
+          "versionCode": 7,
+          "fileName": "TapShare-v1.1.3.apk",
+          "sizeBytes": 4525390,
+          "updatedAt": "2026-11-29T14:36:55+09:00",
+          "releaseNotes": "転送中に M3E のスプリングアニメーション（波紋・吸い込み・降下・着地）を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Ob5kKnaFd7Ve1UV5tjnScUjZlbAdRZCN&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Ob5kKnaFd7Ve1UV5tjnScUjZlbAdRZCN/view?usp=drivesdk",
+          "fileId": "1Ob5kKnaFd7Ve1UV5tjnScUjZlbAdRZCN"
+        },
+        {
+          "versionName": "1.1.2",
+          "versionCode": 6,
+          "fileName": "TapShare-v1.1.2.apk",
+          "sizeBytes": 4508992,
+          "updatedAt": "2026-11-29T10:25:21+09:00",
+          "releaseNotes": "QR で送るときに自動で圧縮（縮むときだけ）し、QR の密度モードと画像の軽量化も選べるようにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1BVhSmvd1M11hPdbqotEwdsGGQ7W6ovaZ&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1BVhSmvd1M11hPdbqotEwdsGGQ7W6ovaZ/view?usp=drivesdk",
+          "fileId": "1BVhSmvd1M11hPdbqotEwdsGGQ7W6ovaZ"
+        },
+        {
+          "versionName": "1.1.1",
+          "versionCode": 5,
+          "fileName": "TapShare-v1.1.1.apk",
+          "sizeBytes": 4508991,
+          "updatedAt": "2026-11-29T21:22:33+09:00",
+          "releaseNotes": "受信側がテザリング中でも繋がるよう、LAN を先に試す方式に変更。ダークモードの見出しの色も修正。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ijaJqYkshFojrqBKAaR3ZV9kn9CXy7Y3&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ijaJqYkshFojrqBKAaR3ZV9kn9CXy7Y3/view?usp=drivesdk",
+          "fileId": "1ijaJqYkshFojrqBKAaR3ZV9kn9CXy7Y3"
+        },
+        {
+          "versionName": "1.1.0",
+          "versionCode": 4,
+          "fileName": "TapShare-v1.1.0.apk",
+          "sizeBytes": 4476252,
+          "updatedAt": "2026-11-28T09:44:01+09:00",
+          "releaseNotes": "アニメーション QR での高速連続転送を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1m6ZzqLCt3aboqzQpaG2_hiEuLobYp3XX&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1m6ZzqLCt3aboqzQpaG2_hiEuLobYp3XX/view?usp=drivesdk",
+          "fileId": "1m6ZzqLCt3aboqzQpaG2_hiEuLobYp3XX"
+        },
+        {
+          "versionName": "1.0.2",
+          "versionCode": 3,
+          "fileName": "TapShare-v1.0.2.apk",
+          "sizeBytes": 3192604,
+          "updatedAt": "2026-11-29T21:22:32+09:00",
+          "releaseNotes": "ローカル LAN への HTTP 通信を許可し、繋がらないときの日本語の案内を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y-PykE8Jn8YSGxSgVfl3LjCJc4hpKcU_&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Y-PykE8Jn8YSGxSgVfl3LjCJc4hpKcU_/view?usp=drivesdk",
+          "fileId": "1Y-PykE8Jn8YSGxSgVfl3LjCJc4hpKcU_"
+        },
+        {
+          "versionName": "1.0.1",
+          "versionCode": 2,
+          "fileName": "TapShare-v1.0.1.apk",
+          "sizeBytes": 3192563,
+          "updatedAt": "2026-11-29T21:22:30+09:00",
+          "releaseNotes": "NFC タッチで「タグの種類が不明です」と出る不具合を修正（正しい NDEF メッセージを返すように）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1HUvCt9x3JhUUD7AFzMxvN9-0mrlcLKzF&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1HUvCt9x3JhUUD7AFzMxvN9-0mrlcLKzF/view?usp=drivesdk",
+          "fileId": "1HUvCt9x3JhUUD7AFzMxvN9-0mrlcLKzF"
+        },
+        {
+          "versionName": "1.0.0",
+          "versionCode": 1,
+          "fileName": "TapShare-v1.0.0.apk",
+          "sizeBytes": 3176165,
+          "updatedAt": "2026-11-27T20:02:53+09:00",
+          "releaseNotes": "初回版。NFC タッチ・Wi-Fi Direct／LAN で、テキストとファイルを Android 同士で共有。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1WErtKaCmJrU8IKRSR9tS4ulgZ3l5Hsbl&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1WErtKaCmJrU8IKRSR9tS4ulgZ3l5Hsbl/view?usp=drivesdk",
+          "fileId": "1WErtKaCmJrU8IKRSR9tS4ulgZ3l5Hsbl"
+        }
+      ]
     }
   ]
 }
