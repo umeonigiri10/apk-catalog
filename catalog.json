@@ -1,0 +1,75 @@
+{
+  "updatedAt": "2026-11-29T22:10:00+09:00",
+  "apps": [
+    {
+      "id": "apkmanager",
+      "name": "APK Manager",
+      "packageName": "io.github.umeonigiri10.apkmanager",
+      "description": "端末のAPKをアプリごとにまとめて管理するアプリ。クラウドタブから自作アプリの最新版をダウンロードしてインストールできる。",
+      "latestVersionName": "1.1.0",
+      "latestVersionCode": 4,
+      "fileName": "ApkManager-v1.1.0.apk",
+      "sizeBytes": 18312857,
+      "updatedAt": "2026-11-29T22:05:00+09:00",
+      "releaseNotes": "「クラウド」タブを追加。GitHubの公開カタログから自作アプリの最新版を一覧して、ワンタップでダウンロード→インストールできる。アイコン依存を削ってAPKを軽量化（40.8MB→18.3MB）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1TPEFTiq86Ys3-se0ODuyu1kGhh4mORM-/view?usp=drivesdk"
+    },
+    {
+      "id": "chargeclock",
+      "name": "ChargeClock",
+      "packageName": "com.umeonigiri.chargescreensaver",
+      "description": "充電中の画面をモノクロで上品にする、AMOLED向けのスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
+      "latestVersionName": "1.0.15",
+      "latestVersionCode": 16,
+      "fileName": "ChargeClock-v1.0.15.apk",
+      "sizeBytes": 1562824,
+      "updatedAt": "2026-11-29T20:13:24+09:00",
+      "releaseNotes": "ケーブルを外しているときも使えるように、未充電では「20%まで／0%まで」の残り時間に自動で切り替え。放電ペースは履歴と電流値の両方から推定する。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=19oB5n02UR3s43s4rI_F3xMICwtvBe6PE&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/19oB5n02UR3s43s4rI_F3xMICwtvBe6PE/view?usp=drivesdk"
+    },
+    {
+      "id": "raildia",
+      "name": "RailDia Mobile",
+      "packageName": "com.umeonigiri.raildia",
+      "description": "列車ダイヤ（ダイヤグラム）を作って編集できるアプリ。OuDia形式の読み書き、時刻表、列車のコピー＆ペーストに対応。",
+      "latestVersionName": "1.0.4",
+      "latestVersionCode": 5,
+      "fileName": "RailDiaMobile-v1.0.4.apk",
+      "sizeBytes": 1346080,
+      "updatedAt": "2026-11-26T07:25:07+09:00",
+      "releaseNotes": "「列車」タブを廃止してダイヤ・時刻表・路線・設定の4タブに整理。時刻表で列車を複数選択してコピー＆ペーストできるようにした（時刻オフセット・挿入位置の指定、Undo対応）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY/view?usp=drivesdk"
+    },
+    {
+      "id": "englishmaster",
+      "name": "英語マスター",
+      "packageName": "com.umeonigiri.englishmaster",
+      "description": "Vision Quest 70問と LEAP 2,300語を1本にまとめた英語学習アプリ。4択クイズ・模擬テスト・おふざけのドパガキモードつき。",
+      "latestVersionName": "1.0.2",
+      "latestVersionCode": 3,
+      "fileName": "EnglishMaster-v1.0.2.apk",
+      "sizeBytes": 1417235,
+      "updatedAt": "2026-11-27T18:07:57+09:00",
+      "releaseNotes": "LEAPの出題範囲を自動保存し、名前付きプリセットとして保存・呼び出し・削除できるようにした。4択の選択肢は代表の意味1つだけの表示に整理。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1CawuLYkdI6wFvWZs20XclawoIfkN29XT&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1CawuLYkdI6wFvWZs20XclawoIfkN29XT/view?usp=drivesdk"
+    },
+    {
+      "id": "tapshare",
+      "name": "TapShare",
+      "packageName": "io.github.umeonigiri10.tapshare",
+      "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRで、Android同士のファイルやテキストを共有するアプリ。",
+      "latestVersionName": "1.1.10",
+      "latestVersionCode": 14,
+      "fileName": "TapShare-v1.1.10.apk",
+      "sizeBytes": 4541770,
+      "updatedAt": "2026-11-29T18:47:36+09:00",
+      "releaseNotes": "転送中カードの動きをさらに深くし、ファイルの拡張子ごとにアイコンを出し分け。ファイル名とサイズを転送ブロック内に表示。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/17ewoh-2b2rKLVLuoZpxYUbfwiz4fKCjB/view?usp=drivesdk"
+    }
+  ]
+}
