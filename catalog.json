@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T21:47:00+09:00",
+  "updatedAt": "2026-11-30T22:10:45+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -415,16 +415,27 @@
       "name": "TapShare",
       "packageName": "io.github.umeonigiri10.tapshare",
       "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRによる、Android同士のファイル・テキスト共有アプリ。",
-      "latestVersionName": "1.2.2",
-      "latestVersionCode": 17,
-      "fileName": "TapShare-v1.2.2.apk",
-      "sizeBytes": 4574548,
-      "updatedAt": "2026-11-30T21:47:00+09:00",
-      "releaseNotes": "Android標準の共有・NFC・URLからの外部起動を、送受信ブロックと細い進捗バーだけのミニマル表示に変更。待機・準備中は不確定、転送中は実進捗、完了・失敗は満タンでの色分け表示。カード枠・見出し・ピルボタンの非表示化と、アプリ内起動での従来コンパクトオーバーレイ維持。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1_pqk5YWYaqTwkMBS48lfwB7BeJQztf7l&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1_pqk5YWYaqTwkMBS48lfwB7BeJQztf7l/view?usp=drivesdk",
+      "latestVersionName": "1.2.3",
+      "latestVersionCode": 18,
+      "fileName": "TapShare-v1.2.3.apk",
+      "sizeBytes": 4574553,
+      "updatedAt": "2026-11-30T22:10:45+09:00",
+      "releaseNotes": "共有シートを起動元によらずコンパクトオーバーレイに統一。受信画面はアプリ内起動でv1.2.0の大きなボトムシートに復元し、外部起動では送信側と同じカードのみ表示。ブロックと細いバーだけのミニマル表示の廃止、透明テーマでの背景の不透明化、起動元が変わるIntentでの画面再生成。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
+        {
+          "versionName": "1.2.3",
+          "versionCode": 18,
+          "fileName": "TapShare-v1.2.3.apk",
+          "sizeBytes": 4574553,
+          "updatedAt": "2026-11-30T22:10:45+09:00",
+          "releaseNotes": "共有シートを起動元によらずコンパクトオーバーレイに統一。受信画面はアプリ内起動でv1.2.0の大きなボトムシートに復元し、外部起動では送信側と同じカードのみ表示。ブロックと細いバーだけのミニマル表示の廃止、透明テーマでの背景の不透明化、起動元が変わるIntentでの画面再生成。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk/view?usp=drivesdk",
+          "fileId": "1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk"
+        },
         {
           "versionName": "1.2.2",
           "versionCode": 17,
