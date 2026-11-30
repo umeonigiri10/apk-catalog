@@ -1,21 +1,32 @@
 {
-  "updatedAt": "2026-12-01T06:24:37+09:00",
+  "updatedAt": "2026-12-01T06:39:17+09:00",
   "apps": [
     {
       "id": "apkmanager",
       "name": "APK Manager",
       "packageName": "io.github.umeonigiri10.apkmanager",
       "description": "端末のAPKをアプリごとにまとめて管理するアプリ。クラウドタブから自作アプリの最新版・旧版を選んで、ダウンロード・インストール・アンインストールに対応。",
-      "latestVersionName": "1.2.1",
-      "latestVersionCode": 7,
-      "fileName": "ApkManager-v1.2.1.apk",
-      "sizeBytes": 18411204,
-      "updatedAt": "2026-11-30T17:47:00+09:00",
-      "releaseNotes": "端末に未導入のアプリが「未導入」ではなく「確認できません」と表示される不具合を修正。クラウドカタログの再読み込み時に GitHub のキャッシュを回避して即時反映するように改善。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1FY-uYPSe2o9Dp--uIstjTQjDy-35AVV0&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1FY-uYPSe2o9Dp--uIstjTQjDy-35AVV0/view?usp=drivesdk",
+      "latestVersionName": "1.2.2",
+      "latestVersionCode": 8,
+      "fileName": "ApkManager-v1.2.2.apk",
+      "sizeBytes": 18411215,
+      "updatedAt": "2026-12-01T06:39:17+09:00",
+      "releaseNotes": "クラウドからAPKをダウンロードした直後に、そのまま標準インストーラーが自動で開く機能を追加。詳細シート・クラウド一覧のどちらからでも同じように動作し、インストールが許可されていないときは設定画面へ誘導。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1rpwHNgK4a1-DmGSCbTDG4PK_lcEuUoPX&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1rpwHNgK4a1-DmGSCbTDG4PK_lcEuUoPX/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/apkmanager.png",
       "versions": [
+        {
+          "versionName": "1.2.2",
+          "versionCode": 8,
+          "fileName": "ApkManager-v1.2.2.apk",
+          "sizeBytes": 18411215,
+          "updatedAt": "2026-12-01T06:39:17+09:00",
+          "releaseNotes": "クラウドからAPKをダウンロードした直後に、そのまま標準インストーラーが自動で開く機能を追加。詳細シート・クラウド一覧のどちらからでも同じように動作し、インストールが許可されていないときは設定画面へ誘導。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1rpwHNgK4a1-DmGSCbTDG4PK_lcEuUoPX&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1rpwHNgK4a1-DmGSCbTDG4PK_lcEuUoPX/view?usp=drivesdk",
+          "fileId": "1rpwHNgK4a1-DmGSCbTDG4PK_lcEuUoPX"
+        },
         {
           "versionName": "1.2.1",
           "versionCode": 7,
