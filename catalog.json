@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T22:10:45+09:00",
+  "updatedAt": "2026-12-01T06:24:37+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -415,16 +415,27 @@
       "name": "TapShare",
       "packageName": "io.github.umeonigiri10.tapshare",
       "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRによる、Android同士のファイル・テキスト共有アプリ。",
-      "latestVersionName": "1.2.3",
-      "latestVersionCode": 18,
-      "fileName": "TapShare-v1.2.3.apk",
-      "sizeBytes": 4574553,
-      "updatedAt": "2026-11-30T22:10:45+09:00",
-      "releaseNotes": "共有シートを起動元によらずコンパクトオーバーレイに統一。受信画面はアプリ内起動でv1.2.0の大きなボトムシートに復元し、外部起動では送信側と同じカードのみ表示。ブロックと細いバーだけのミニマル表示の廃止、透明テーマでの背景の不透明化、起動元が変わるIntentでの画面再生成。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1lYxh0uLs5orZGnzt3UbBTMQXbzn7xUDk/view?usp=drivesdk",
+      "latestVersionName": "1.2.4",
+      "latestVersionCode": 19,
+      "fileName": "TapShare-v1.2.4.apk",
+      "sizeBytes": 4574571,
+      "updatedAt": "2026-12-01T06:24:37+09:00",
+      "releaseNotes": "標準共有から開いたとき、後ろに元々開いていたアプリをそのまま表示するよう修正。他アプリから起動した際にTapShareのホーム画面が背景に出る原因（ShareSheetActivityのsingleTask）を解消し、taskAffinity空・standard起動で呼び出し元のタスクの上に透過表示。NFC・URLから開く受信画面もsingleTaskを外して同じ扱いに統一し、再発防止のManifestテストを追加。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
+        {
+          "versionName": "1.2.4",
+          "versionCode": 19,
+          "fileName": "TapShare-v1.2.4.apk",
+          "sizeBytes": 4574571,
+          "updatedAt": "2026-12-01T06:24:37+09:00",
+          "releaseNotes": "標準共有から開いたとき、後ろに元々開いていたアプリをそのまま表示するよう修正。他アプリから起動した際にTapShareのホーム画面が背景に出る原因（ShareSheetActivityのsingleTask）を解消し、taskAffinity空・standard起動で呼び出し元のタスクの上に透過表示。NFC・URLから開く受信画面もsingleTaskを外して同じ扱いに統一し、再発防止のManifestテストを追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey/view?usp=drivesdk",
+          "fileId": "1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey"
+        },
         {
           "versionName": "1.2.3",
           "versionCode": 18,
