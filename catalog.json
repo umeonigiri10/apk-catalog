@@ -418,23 +418,23 @@
       "latestVersionName": "1.2.1",
       "latestVersionCode": 16,
       "fileName": "TapShare-v1.2.1.apk",
-      "sizeBytes": 4558151,
+      "sizeBytes": 4558169,
       "updatedAt": "2026-11-30T19:26:00+09:00",
       "releaseNotes": "受信画面を、送信画面と同じ「かこって検索」風のコンパクトな浮遊カードに刷新。116dpのブロック・薄い暗幕＋すりガラス・下スワイプでの閉じ・ピルボタンを送受信で共通化し、高さを画面の4割前後に圧縮。送受信とも、終わったあとはブロックをたたまず、そのまま残して完了を表示する形に変更。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1gh3jU8igIsr92QD-dh7EPLJrmadbNM1X&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1gh3jU8igIsr92QD-dh7EPLJrmadbNM1X/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1UP_GeGPhoS-MzULWUH9IOZmq-gOAu5I3&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1UP_GeGPhoS-MzULWUH9IOZmq-gOAu5I3/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
         {
           "versionName": "1.2.1",
           "versionCode": 16,
           "fileName": "TapShare-v1.2.1.apk",
-          "sizeBytes": 4558151,
+          "sizeBytes": 4558169,
           "updatedAt": "2026-11-30T19:26:00+09:00",
           "releaseNotes": "受信画面を、送信画面と同じ「かこって検索」風のコンパクトな浮遊カードに刷新。116dpのブロック・薄い暗幕＋すりガラス・下スワイプでの閉じ・ピルボタンを送受信で共通化し、高さを画面の4割前後に圧縮。送受信とも、終わったあとはブロックをたたまず、そのまま残して完了を表示する形に変更。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1gh3jU8igIsr92QD-dh7EPLJrmadbNM1X&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1gh3jU8igIsr92QD-dh7EPLJrmadbNM1X/view?usp=drivesdk",
-          "fileId": "1gh3jU8igIsr92QD-dh7EPLJrmadbNM1X"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1UP_GeGPhoS-MzULWUH9IOZmq-gOAu5I3&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1UP_GeGPhoS-MzULWUH9IOZmq-gOAu5I3/view?usp=drivesdk",
+          "fileId": "1UP_GeGPhoS-MzULWUH9IOZmq-gOAu5I3"
         },
         {
           "versionName": "1.2.0",
