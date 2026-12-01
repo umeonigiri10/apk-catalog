@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T06:39:17+09:00",
+  "updatedAt": "2026-12-01T21:41:27+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -426,16 +426,27 @@
       "name": "TapShare",
       "packageName": "io.github.umeonigiri10.tapshare",
       "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRによる、Android同士のファイル・テキスト共有アプリ。",
-      "latestVersionName": "1.2.4",
-      "latestVersionCode": 19,
-      "fileName": "TapShare-v1.2.4.apk",
-      "sizeBytes": 4574571,
-      "updatedAt": "2026-12-01T06:24:37+09:00",
-      "releaseNotes": "標準共有から開いたとき、後ろに元々開いていたアプリをそのまま表示するよう修正。他アプリから起動した際にTapShareのホーム画面が背景に出る原因（ShareSheetActivityのsingleTask）を解消し、taskAffinity空・standard起動で呼び出し元のタスクの上に透過表示。NFC・URLから開く受信画面もsingleTaskを外して同じ扱いに統一し、再発防止のManifestテストを追加。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1tK9mEU4WMPwC9n1k1iwMdRaWA3qq-cey/view?usp=drivesdk",
+      "latestVersionName": "1.2.5",
+      "latestVersionCode": 20,
+      "fileName": "TapShare-v1.2.5.apk",
+      "sizeBytes": 4607347,
+      "updatedAt": "2026-12-01T21:41:27+09:00",
+      "releaseNotes": "試験的なLiquid Glass UI（ガラス調のカード・ボトムバー）の追加。角丸の縁で背景がわずかに曲がる屈折、色ごとの光の分散、すりガラスのブラー、上と左の縁を強調するスペキュラを、Android 13以上のRuntimeShaderで1パス描画。Android 12以下は半透明＋ハイライト枠の簡易表示。ホーム画面の背景にテーマ色の淡いオーロラを追加し、カード・ボトムバー・転送ブロック・共有／受信オーバーレイをガラス面に。設定の「Liquid Glass UI（試験）」によるON/OFF切替に対応。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1hblyIu7AueEwZlko47kjFL1gM5cLfjRq&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1hblyIu7AueEwZlko47kjFL1gM5cLfjRq/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
+        {
+          "versionName": "1.2.5",
+          "versionCode": 20,
+          "fileName": "TapShare-v1.2.5.apk",
+          "sizeBytes": 4607347,
+          "updatedAt": "2026-12-01T21:41:27+09:00",
+          "releaseNotes": "試験的なLiquid Glass UI（ガラス調のカード・ボトムバー）の追加。角丸の縁で背景がわずかに曲がる屈折、色ごとの光の分散、すりガラスのブラー、上と左の縁を強調するスペキュラを、Android 13以上のRuntimeShaderで1パス描画。Android 12以下は半透明＋ハイライト枠の簡易表示。ホーム画面の背景にテーマ色の淡いオーロラを追加し、カード・ボトムバー・転送ブロック・共有／受信オーバーレイをガラス面に。設定の「Liquid Glass UI（試験）」によるON/OFF切替に対応。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1hblyIu7AueEwZlko47kjFL1gM5cLfjRq&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1hblyIu7AueEwZlko47kjFL1gM5cLfjRq/view?usp=drivesdk",
+          "fileId": "1hblyIu7AueEwZlko47kjFL1gM5cLfjRq"
+        },
         {
           "versionName": "1.2.4",
           "versionCode": 19,
