@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:41:27+09:00",
+  "updatedAt": "2026-12-01T22:05:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -426,16 +426,27 @@
       "name": "TapShare",
       "packageName": "io.github.umeonigiri10.tapshare",
       "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRによる、Android同士のファイル・テキスト共有アプリ。",
-      "latestVersionName": "1.2.5",
-      "latestVersionCode": 20,
-      "fileName": "TapShare-v1.2.5.apk",
-      "sizeBytes": 4607347,
-      "updatedAt": "2026-12-01T21:41:27+09:00",
-      "releaseNotes": "試験的なLiquid Glass UI（ガラス調のカード・ボトムバー）の追加。角丸の縁で背景がわずかに曲がる屈折、色ごとの光の分散、すりガラスのブラー、上と左の縁を強調するスペキュラを、Android 13以上のRuntimeShaderで1パス描画。Android 12以下は半透明＋ハイライト枠の簡易表示。ホーム画面の背景にテーマ色の淡いオーロラを追加し、カード・ボトムバー・転送ブロック・共有／受信オーバーレイをガラス面に。設定の「Liquid Glass UI（試験）」によるON/OFF切替に対応。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1hblyIu7AueEwZlko47kjFL1gM5cLfjRq&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1hblyIu7AueEwZlko47kjFL1gM5cLfjRq/view?usp=drivesdk",
+      "latestVersionName": "1.2.6",
+      "latestVersionCode": 21,
+      "fileName": "TapShare-v1.2.6.apk",
+      "sizeBytes": 4574580,
+      "updatedAt": "2026-12-01T22:05:00+09:00",
+      "releaseNotes": "v1.2.5の試験的なLiquid Glass UIの取りやめと、v1.2.4のM3Eデザインへの復帰。ガラス調カード・オーロラ背景・設定の切替項目とLiquidGlassモジュールの削除、カード・ボトムバー・履歴・転送ブロック・共有／受信オーバーレイのM3Eサーフェス表示への回帰。標準共有・NFC・URL起動で背後に元のアプリが見えるv1.2.4の挙動と、転送・QR・NFCの処理は変更なし。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1yV67LT8nP1BDs0hoDKya6V1qK4Tymw1I&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1yV67LT8nP1BDs0hoDKya6V1qK4Tymw1I/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
+        {
+          "versionName": "1.2.6",
+          "versionCode": 21,
+          "fileName": "TapShare-v1.2.6.apk",
+          "sizeBytes": 4574580,
+          "updatedAt": "2026-12-01T22:05:00+09:00",
+          "releaseNotes": "v1.2.5の試験的なLiquid Glass UIの取りやめと、v1.2.4のM3Eデザインへの復帰。ガラス調カード・オーロラ背景・設定の切替項目とLiquidGlassモジュールの削除、カード・ボトムバー・履歴・転送ブロック・共有／受信オーバーレイのM3Eサーフェス表示への回帰。標準共有・NFC・URL起動で背後に元のアプリが見えるv1.2.4の挙動と、転送・QR・NFCの処理は変更なし。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1yV67LT8nP1BDs0hoDKya6V1qK4Tymw1I&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1yV67LT8nP1BDs0hoDKya6V1qK4Tymw1I/view?usp=drivesdk",
+          "fileId": "1yV67LT8nP1BDs0hoDKya6V1qK4Tymw1I"
+        },
         {
           "versionName": "1.2.5",
           "versionCode": 20,
