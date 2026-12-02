@@ -117,8 +117,8 @@
       "sizeBytes": 1562828,
       "updatedAt": "2026-12-02T17:00:00+09:00",
       "releaseNotes": "充電完了までの時間の精度を上げました。充電電流から挿した直後に予測でき、80%以降の定電圧・トリクル充電も区間ごとに計算します。あわせて、Studyplusの勉強タイマーなど計測中のライブ通知を表示し、勉強時間をカードにリアルタイム表示。タイマーが終わるとカードも閉じます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=19Mu1NagoY6zT0kac2uGghF5oby0YDYl5&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/19Mu1NagoY6zT0kac2uGghF5oby0YDYl5/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -128,9 +128,9 @@
           "sizeBytes": 1562828,
           "updatedAt": "2026-12-02T17:00:00+09:00",
           "releaseNotes": "充電完了までの時間の精度を上げました。充電電流から挿した直後に予測でき、80%以降の定電圧・トリクル充電も区間ごとに計算します。あわせて、Studyplusの勉強タイマーなど計測中のライブ通知を表示し、勉強時間をカードにリアルタイム表示。タイマーが終わるとカードも閉じます。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=19Mu1NagoY6zT0kac2uGghF5oby0YDYl5&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/19Mu1NagoY6zT0kac2uGghF5oby0YDYl5/view?usp=drivesdk",
-          "fileId": "19Mu1NagoY6zT0kac2uGghF5oby0YDYl5"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN/view?usp=drivesdk",
+          "fileId": "14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN"
         },
         {
           "versionName": "1.0.15",
