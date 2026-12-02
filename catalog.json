@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:10:28+09:00",
+  "updatedAt": "2026-12-02T20:39:43+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -420,16 +420,27 @@
       "name": "英語マスター",
       "packageName": "com.umeonigiri.englishmaster",
       "description": "Vision Quest 70問と LEAP 2,300語を1本にまとめた英語学習アプリ。4択クイズ・模擬テスト・おふざけのドパガキモードつき。",
-      "latestVersionName": "1.0.2",
-      "latestVersionCode": 3,
-      "fileName": "EnglishMaster-v1.0.2.apk",
-      "sizeBytes": 1417235,
-      "updatedAt": "2026-11-29T22:02:37+09:00",
-      "releaseNotes": "LEAP の出題範囲を自動保存し、名前付きプリセットとしての保存・呼び出し・削除に対応。4択の選択肢は代表の意味1つだけの表示に整理。",
+      "latestVersionName": "1.1.0",
+      "latestVersionCode": 4,
+      "fileName": "EnglishMaster-v1.1.0.apk",
+      "sizeBytes": 1641433,
+      "updatedAt": "2026-12-02T20:39:43+09:00",
+      "releaseNotes": "Material 3 1.5.0（安定版）への移行。AGP 9.1.1・Gradle 9.3.1・Kotlin 2.2.10（AGP内蔵）・compileSdk／targetSdk 37・Compose 1.12.1への更新と、Compose BOMから直接指定への切り替え。MaterialExpressiveTheme（MotionScheme.expressive()）とダイナミックカラーの維持、読み込み中のLoadingIndicator、幅600dp以上の端末での下部バーからNavigationRailへの切り替え、進捗バー・4択・LEAPの選択肢の読み上げ対応。学習記録・ドパガキモード・LEAP範囲プリセット・データ形式はv1.0.2から変更なし。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=1CawuLYkdI6wFvWZs20XclawoIfkN29XT&export=download&confirm=t",
       "driveViewUrl": "https://drive.google.com/file/d/1CawuLYkdI6wFvWZs20XclawoIfkN29XT/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/englishmaster.png",
       "versions": [
+        {
+          "versionName": "1.1.0",
+          "versionCode": 4,
+          "fileName": "EnglishMaster-v1.1.0.apk",
+          "sizeBytes": 1641433,
+          "updatedAt": "2026-12-02T20:39:43+09:00",
+          "releaseNotes": "Material 3 1.5.0（安定版）への移行。AGP 9.1.1・Gradle 9.3.1・Kotlin 2.2.10（AGP内蔵）・compileSdk／targetSdk 37・Compose 1.12.1への更新と、Compose BOMから直接指定への切り替え。MaterialExpressiveTheme（MotionScheme.expressive()）とダイナミックカラーの維持、読み込み中のLoadingIndicator、幅600dp以上の端末での下部バーからNavigationRailへの切り替え、進捗バー・4択・LEAPの選択肢の読み上げ対応。学習記録・ドパガキモード・LEAP範囲プリセット・データ形式はv1.0.2から変更なし。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1-h-M3LzTyJxaQk1TKJBNw6nNDv0We-GE&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1-h-M3LzTyJxaQk1TKJBNw6nNDv0We-GE/view?usp=drivesdk",
+          "fileId": "1-h-M3LzTyJxaQk1TKJBNw6nNDv0We-GE"
+        },
         {
           "versionName": "1.0.2",
           "versionCode": 3,
