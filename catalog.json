@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:39:43+09:00",
+  "updatedAt": "2026-12-02T21:14:49+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -122,16 +122,27 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.1.0",
-      "latestVersionCode": 19,
-      "fileName": "ChargeClock-v1.1.0.apk",
-      "sizeBytes": 1811453,
-      "updatedAt": "2026-12-02T18:40:00+09:00",
-      "releaseNotes": "Material 3 1.5.0（安定版）へ更新。Expressive テーマと新しいモーション、stateful スライダー、Expressive な読み込み表示を採用。大画面では設定画面を読みやすい幅に中央寄せし、スライダーと再生バーに読み上げ用の情報を追加。輝度と振動のスライダーが動かない不具合も修正。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1PrfQ9hwwD9fSdWSdRp20MV4bqm0sQpDM&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1PrfQ9hwwD9fSdWSdRp20MV4bqm0sQpDM/view?usp=drivesdk",
+      "latestVersionName": "1.2.0",
+      "latestVersionCode": 20,
+      "fileName": "ChargeClock-v1.2.0.apk",
+      "sizeBytes": 1811457,
+      "updatedAt": "2026-12-02T21:14:49+09:00",
+      "releaseNotes": "再生バーを Material 3 1.5.0 の波打つバーに変更し、タップ・横ドラッグでのシークに対応。通知は新しい順に最大3件まで積み、2件以上は自動でコンパクト表示。追加・削除はアニメーション。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.2.0",
+          "versionCode": 20,
+          "fileName": "ChargeClock-v1.2.0.apk",
+          "sizeBytes": 1811457,
+          "updatedAt": "2026-12-02T21:14:49+09:00",
+          "releaseNotes": "再生バーを Material 3 1.5.0 の波打つバーに変更し、タップ・横ドラッグでのシークに対応。通知は新しい順に最大3件まで積み、2件以上は自動でコンパクト表示。追加・削除はアニメーション。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C/view?usp=drivesdk",
+          "fileId": "1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C"
+        },
         {
           "versionName": "1.1.0",
           "versionCode": 19,
