@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:40:00+09:00",
+  "updatedAt": "2026-12-02T19:07:30+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -326,16 +326,27 @@
       "name": "RailDia Mobile",
       "packageName": "com.umeonigiri.raildia",
       "description": "列車ダイヤ（ダイヤグラム）の作成・編集アプリ。OuDia形式の読み書き、時刻表、列車のコピー＆ペーストに対応。",
-      "latestVersionName": "1.0.4",
-      "latestVersionCode": 5,
-      "fileName": "RailDiaMobile-v1.0.4.apk",
-      "sizeBytes": 1346080,
-      "updatedAt": "2026-11-29T22:02:36+09:00",
-      "releaseNotes": "「列車」タブを廃止し、ダイヤ・時刻表・路線・設定の4タブに整理。時刻表での列車の複数選択コピー＆ペーストに対応（時刻オフセット・挿入位置の指定、Undo対応）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/11o_PH4rAzQ5GwBLjRsrfSpURuaC5kkjY/view?usp=drivesdk",
+      "latestVersionName": "1.1.0",
+      "latestVersionCode": 6,
+      "fileName": "RailDiaMobile-v1.1.0.apk",
+      "sizeBytes": 1566614,
+      "updatedAt": "2026-12-02T19:07:30+09:00",
+      "releaseNotes": "Material 3 1.5.0（安定版）に対応。Expressive テーマと新しいモーションを採用し、テーマ選択を ButtonGroup、読み込み表示を LoadingIndicator に更新。NavigationRail の表示幅を 600dp 以上へ調整し、AGP 9.1.1 / compileSdk 37 に更新。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1jynhYgc2KSjMxTwn1Z0-Xw6akP0xIdNn&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1jynhYgc2KSjMxTwn1Z0-Xw6akP0xIdNn/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/raildia.png",
       "versions": [
+        {
+          "versionName": "1.1.0",
+          "versionCode": 6,
+          "fileName": "RailDiaMobile-v1.1.0.apk",
+          "sizeBytes": 1566614,
+          "updatedAt": "2026-12-02T19:07:30+09:00",
+          "releaseNotes": "Material 3 1.5.0（安定版）に対応。Expressive テーマと新しいモーションを採用し、テーマ選択を ButtonGroup、読み込み表示を LoadingIndicator に更新。NavigationRail の表示幅を 600dp 以上へ調整し、AGP 9.1.1 / compileSdk 37 に更新。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1jynhYgc2KSjMxTwn1Z0-Xw6akP0xIdNn&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1jynhYgc2KSjMxTwn1Z0-Xw6akP0xIdNn/view?usp=drivesdk",
+          "fileId": "1jynhYgc2KSjMxTwn1Z0-Xw6akP0xIdNn"
+        },
         {
           "versionName": "1.0.4",
           "versionCode": 5,
