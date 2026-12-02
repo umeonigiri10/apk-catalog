@@ -128,8 +128,8 @@
       "sizeBytes": 1811457,
       "updatedAt": "2026-12-02T21:14:49+09:00",
       "releaseNotes": "再生バーを Material 3 1.5.0 の波打つバーに変更し、タップ・横ドラッグでのシークに対応。通知は新しい順に最大3件まで積み、2件以上は自動でコンパクト表示。追加・削除はアニメーション。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -139,9 +139,9 @@
           "sizeBytes": 1811457,
           "updatedAt": "2026-12-02T21:14:49+09:00",
           "releaseNotes": "再生バーを Material 3 1.5.0 の波打つバーに変更し、タップ・横ドラッグでのシークに対応。通知は新しい順に最大3件まで積み、2件以上は自動でコンパクト表示。追加・削除はアニメーション。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C/view?usp=drivesdk",
-          "fileId": "1ZKgmjbxcmAJ9ufdxS7inoUJY0gUE2w1C"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG/view?usp=drivesdk",
+          "fileId": "1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG"
         },
         {
           "versionName": "1.1.0",
