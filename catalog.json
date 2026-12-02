@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:14:49+09:00",
+  "updatedAt": "2026-12-02T21:40:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -122,16 +122,27 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.2.0",
-      "latestVersionCode": 20,
-      "fileName": "ChargeClock-v1.2.0.apk",
+      "latestVersionName": "1.2.1",
+      "latestVersionCode": 21,
+      "fileName": "ChargeClock-v1.2.1.apk",
       "sizeBytes": 1811457,
-      "updatedAt": "2026-12-02T21:14:49+09:00",
-      "releaseNotes": "再生バーを Material 3 1.5.0 の波打つバーに変更し、タップ・横ドラッグでのシークに対応。通知は新しい順に最大3件まで積み、2件以上は自動でコンパクト表示。追加・削除はアニメーション。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1V5c54ayz8GJQe-Y4q7K5Oq2F_vYppqRG/view?usp=drivesdk",
+      "updatedAt": "2026-12-02T21:40:00+09:00",
+      "releaseNotes": "再生中の位置に縦棒のサムを表示。位置は波打つバーの実線上に合わせ、端でも見切れないよう内側でクランプ。シーク中は少し伸びる。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.2.1",
+          "versionCode": 21,
+          "fileName": "ChargeClock-v1.2.1.apk",
+          "sizeBytes": 1811457,
+          "updatedAt": "2026-12-02T21:40:00+09:00",
+          "releaseNotes": "再生中の位置に縦棒のサムを表示。位置は波打つバーの実線上に合わせ、端でも見切れないよう内側でクランプ。シーク中は少し伸びる。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N/view?usp=drivesdk",
+          "fileId": "1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N"
+        },
         {
           "versionName": "1.2.0",
           "versionCode": 20,
