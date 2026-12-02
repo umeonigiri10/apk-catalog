@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:06:00+09:00",
+  "updatedAt": "2026-12-02T18:30:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -111,16 +111,27 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.0.16",
-      "latestVersionCode": 17,
-      "fileName": "ChargeClock-v1.0.16.apk",
-      "sizeBytes": 1562828,
-      "updatedAt": "2026-12-02T17:06:00+09:00",
-      "releaseNotes": "充電完了までの時間の精度を上げました。充電電流から挿した直後に予測でき、80%以降の定電圧・トリクル充電も区間ごとに計算します。あわせて、Studyplusの勉強タイマーなど計測中のライブ通知を表示し、勉強時間をカードにリアルタイム表示。タイマーが終わるとカードも閉じます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/14oKBrkdCzCyBemiMgXADP7mmv3EP1dTN/view?usp=drivesdk",
+      "latestVersionName": "1.0.17",
+      "latestVersionCode": 18,
+      "fileName": "ChargeClock-v1.0.17.apk",
+      "sizeBytes": 1795077,
+      "updatedAt": "2026-12-02T18:30:00+09:00",
+      "releaseNotes": "Material 3 1.5.0（安定版）へ更新。Expressive テーマと新しいモーション、stateful スライダー、Expressive な読み込み表示を採用。大画面では設定画面を読みやすい幅に中央寄せし、スライダーと再生バーに読み上げ用の情報を追加。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=11VLDPjBSSoGHdb9NogJUhcbJ5RvbxMof&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/11VLDPjBSSoGHdb9NogJUhcbJ5RvbxMof/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.0.17",
+          "versionCode": 18,
+          "fileName": "ChargeClock-v1.0.17.apk",
+          "sizeBytes": 1795077,
+          "updatedAt": "2026-12-02T18:30:00+09:00",
+          "releaseNotes": "Material 3 1.5.0（安定版）へ更新。Expressive テーマと新しいモーション、stateful スライダー、Expressive な読み込み表示を採用。大画面では設定画面を読みやすい幅に中央寄せし、スライダーと再生バーに読み上げ用の情報を追加。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=11VLDPjBSSoGHdb9NogJUhcbJ5RvbxMof&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/11VLDPjBSSoGHdb9NogJUhcbJ5RvbxMof/view?usp=drivesdk",
+          "fileId": "11VLDPjBSSoGHdb9NogJUhcbJ5RvbxMof"
+        },
         {
           "versionName": "1.0.16",
           "versionCode": 17,
