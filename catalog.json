@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:05:00+09:00",
+  "updatedAt": "2026-12-02T17:00:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -111,16 +111,27 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.0.15",
-      "latestVersionCode": 16,
-      "fileName": "ChargeClock-v1.0.15.apk",
-      "sizeBytes": 1562824,
-      "updatedAt": "2026-11-29T22:02:35+09:00",
-      "releaseNotes": "ケーブルを外しているときも使えるように、未充電では「20%まで／0%まで」の残り時間に自動で切り替え。放電ペースは履歴と電流値の両方から推定。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=19oB5n02UR3s43s4rI_F3xMICwtvBe6PE&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/19oB5n02UR3s43s4rI_F3xMICwtvBe6PE/view?usp=drivesdk",
+      "latestVersionName": "1.0.16",
+      "latestVersionCode": 17,
+      "fileName": "ChargeClock-v1.0.16.apk",
+      "sizeBytes": 1562828,
+      "updatedAt": "2026-12-02T17:00:00+09:00",
+      "releaseNotes": "充電完了までの時間の精度を上げました。充電電流から挿した直後に予測でき、80%以降の定電圧・トリクル充電も区間ごとに計算します。あわせて、Studyplusの勉強タイマーなど計測中のライブ通知を表示し、勉強時間をカードにリアルタイム表示。タイマーが終わるとカードも閉じます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1yw-Ij5y7WGh5EBGSAU2D895yeRZ1mZQ7&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1yw-Ij5y7WGh5EBGSAU2D895yeRZ1mZQ7/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.0.16",
+          "versionCode": 17,
+          "fileName": "ChargeClock-v1.0.16.apk",
+          "sizeBytes": 1562828,
+          "updatedAt": "2026-12-02T17:00:00+09:00",
+          "releaseNotes": "充電完了までの時間の精度を上げました。充電電流から挿した直後に予測でき、80%以降の定電圧・トリクル充電も区間ごとに計算します。あわせて、Studyplusの勉強タイマーなど計測中のライブ通知を表示し、勉強時間をカードにリアルタイム表示。タイマーが終わるとカードも閉じます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1yw-Ij5y7WGh5EBGSAU2D895yeRZ1mZQ7&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1yw-Ij5y7WGh5EBGSAU2D895yeRZ1mZQ7/view?usp=drivesdk",
+          "fileId": "1yw-Ij5y7WGh5EBGSAU2D895yeRZ1mZQ7"
+        },
         {
           "versionName": "1.0.15",
           "versionCode": 16,
