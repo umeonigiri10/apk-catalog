@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T17:45:00+09:00",
+  "updatedAt": "2026-12-04T07:00:43+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -466,17 +466,28 @@
       "id": "englishmaster",
       "name": "英語マスター",
       "packageName": "com.umeonigiri.englishmaster",
-      "description": "Vision Quest 70問と LEAP 2,300語を1本にまとめた英語学習アプリ。4択クイズ・模擬テスト・おふざけのドパガキモードつき。",
-      "latestVersionName": "1.1.0",
-      "latestVersionCode": 4,
-      "fileName": "EnglishMaster-v1.1.0.apk",
-      "sizeBytes": 1641433,
-      "updatedAt": "2026-12-02T20:39:43+09:00",
-      "releaseNotes": "Material 3 1.5.0（安定版）への移行。AGP 9.1.1・Gradle 9.3.1・Kotlin 2.2.10（AGP内蔵）・compileSdk／targetSdk 37・Compose 1.12.1への更新と、Compose BOMから直接指定への切り替え。MaterialExpressiveTheme（MotionScheme.expressive()）とダイナミックカラーの維持、読み込み中のLoadingIndicator、幅600dp以上の端末での下部バーからNavigationRailへの切り替え、進捗バー・4択・LEAPの選択肢の読み上げ対応。学習記録・ドパガキモード・LEAP範囲プリセット・データ形式はv1.0.2から変更なし。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1-h-M3LzTyJxaQk1TKJBNw6nNDv0We-GE&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1-h-M3LzTyJxaQk1TKJBNw6nNDv0We-GE/view?usp=drivesdk",
+      "description": "Vision Quest 70問・LEAP 2,300語・英文法Scramble 217問を1本にまとめた英語学習アプリ。四択／打ち込みクイズ・模擬試験・おふざけのドパガキモードつき。",
+      "latestVersionName": "1.2.0",
+      "latestVersionCode": 5,
+      "fileName": "EnglishMaster-v1.2.0.apk",
+      "sizeBytes": 1687965,
+      "updatedAt": "2026-12-04T07:00:43+09:00",
+      "releaseNotes": "Scrambleタブの追加。自主学習プリント『Scramble』全35ページから英文法の例文問題217問（問題番号1〜84・593〜725、第1〜19章）を収録。四択／英語の打ち込み、順番通り／ランダム、10・20・30・50・全問からの出題選択、正解・和訳・解説の表示とTTS読み上げ、間違えた問題のやり直し、章別の収録数表示、学習記録の端末内保存とバックアップ対応。整序・正誤・記述問題にも四択用の選択肢を用意し、全問を両モードで出題。既存のVQ・LEAP・ドパガキモード・LEAP範囲プリセットは変更なし。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/englishmaster.png",
       "versions": [
+        {
+          "versionName": "1.2.0",
+          "versionCode": 5,
+          "fileName": "EnglishMaster-v1.2.0.apk",
+          "sizeBytes": 1687965,
+          "updatedAt": "2026-12-04T07:00:43+09:00",
+          "releaseNotes": "Scrambleタブの追加。自主学習プリント『Scramble』全35ページから英文法の例文問題217問（問題番号1〜84・593〜725、第1〜19章）を収録。四択／英語の打ち込み、順番通り／ランダム、10・20・30・50・全問からの出題選択、正解・和訳・解説の表示とTTS読み上げ、間違えた問題のやり直し、章別の収録数表示、学習記録の端末内保存とバックアップ対応。整序・正誤・記述問題にも四択用の選択肢を用意し、全問を両モードで出題。既存のVQ・LEAP・ドパガキモード・LEAP範囲プリセットは変更なし。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo/view?usp=drivesdk",
+          "fileId": "1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo"
+        },
         {
           "versionName": "1.1.0",
           "versionCode": 4,
