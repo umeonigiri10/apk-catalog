@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:40:00+09:00",
+  "updatedAt": "2026-12-03T17:25:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -122,16 +122,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.2.1",
-      "latestVersionCode": 21,
-      "fileName": "ChargeClock-v1.2.1.apk",
-      "sizeBytes": 1811457,
-      "updatedAt": "2026-12-02T21:40:00+09:00",
-      "releaseNotes": "再生中の位置に縦棒のサムを表示。位置は波打つバーの実線上に合わせ、端でも見切れないよう内側でクランプ。シーク中は少し伸びる。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1bT3fqbIRrHZ4bdnlVLLfzzSEZW2T7M2N/view?usp=drivesdk",
+      "latestVersionName": "1.2.2",
+      "latestVersionCode": 22,
+      "fileName": "ChargeClock-v1.2.2.apk",
+      "sizeBytes": 1811453,
+      "sha256": "70577f17d5429bcbddb96ea5b45477a5e2efb18abb15baa38e7414f872c40b11",
+      "updatedAt": "2026-12-03T17:25:00+09:00",
+      "releaseNotes": "再生バーの波線が現在位置の縦棒より右へ突き抜けて見える不具合を修正。縦棒を波線の頭の位置に合わせ、描画も縦棒の中心でクリップ。タップ位置と縦棒の中心も一致。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1q9gdR8Fa8QT5lYiWeDr5EYXzoP26u5FJ&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1q9gdR8Fa8QT5lYiWeDr5EYXzoP26u5FJ/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.2.2",
+          "versionCode": 22,
+          "fileName": "ChargeClock-v1.2.2.apk",
+          "sizeBytes": 1811453,
+          "sha256": "70577f17d5429bcbddb96ea5b45477a5e2efb18abb15baa38e7414f872c40b11",
+          "updatedAt": "2026-12-03T17:25:00+09:00",
+          "releaseNotes": "再生バーの波線が現在位置の縦棒より右へ突き抜けて見える不具合を修正。縦棒を波線の頭の位置に合わせ、描画も縦棒の中心でクリップ。タップ位置と縦棒の中心も一致。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1q9gdR8Fa8QT5lYiWeDr5EYXzoP26u5FJ&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1q9gdR8Fa8QT5lYiWeDr5EYXzoP26u5FJ/view?usp=drivesdk",
+          "fileId": "1q9gdR8Fa8QT5lYiWeDr5EYXzoP26u5FJ"
+        },
         {
           "versionName": "1.2.1",
           "versionCode": 21,

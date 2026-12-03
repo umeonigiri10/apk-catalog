@@ -22,6 +22,7 @@
       "latestVersionCode": 6,
       "fileName": "ApkManager-v1.2.0.apk",
       "sizeBytes": 18411186,
+      "sha256": "<APK の SHA-256（任意）>",
       "updatedAt": "2026-11-30T07:26:00+09:00",
       "releaseNotes": "今回の変更点（1〜3文）",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t",
@@ -60,6 +61,7 @@
   アプリは「端末にある APK の versionCode がこれ以上なら ダウンロード済み」と判定する。
 - `fileName` は `Download/ApkManager/` に保存する名前。`<アプリ名>-v<版>.apk` にそろえる。
 - `sizeBytes` はダウンロードの全体サイズ表示に使う（合っていなくても動く）。
+- `sha256` は APK の SHA-256（小文字 16 進）。任意の項目で、アプリはまだ読まない。
 - `updatedAt` は ISO8601。`+09:00` を付ける。
 - `versions` は新しい順の全バージョン（最新版を含む）。`versionCode` と `downloadUrl` が揃っている要素だけを
   アプリが拾い、`versionCode` の降順に並べ直す。`versions` が無いカタログでも最新版 1 件だけは表示できる。
