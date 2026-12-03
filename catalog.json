@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:00:43+09:00",
+  "updatedAt": "2026-12-04T07:10:27+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -470,8 +470,8 @@
       "latestVersionName": "1.2.0",
       "latestVersionCode": 5,
       "fileName": "EnglishMaster-v1.2.0.apk",
-      "sizeBytes": 1687965,
-      "updatedAt": "2026-12-04T07:00:43+09:00",
+      "sizeBytes": 1687981,
+      "updatedAt": "2026-12-04T07:10:27+09:00",
       "releaseNotes": "Scrambleタブの追加。自主学習プリント『Scramble』全35ページから英文法の例文問題217問（問題番号1〜84・593〜725、第1〜19章）を収録。四択／英語の打ち込み、順番通り／ランダム、10・20・30・50・全問からの出題選択、正解・和訳・解説の表示とTTS読み上げ、間違えた問題のやり直し、章別の収録数表示、学習記録の端末内保存とバックアップ対応。整序・正誤・記述問題にも四択用の選択肢を用意し、全問を両モードで出題。既存のVQ・LEAP・ドパガキモード・LEAP範囲プリセットは変更なし。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo&export=download&confirm=t",
       "driveViewUrl": "https://drive.google.com/file/d/1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo/view?usp=drivesdk",
@@ -481,8 +481,8 @@
           "versionName": "1.2.0",
           "versionCode": 5,
           "fileName": "EnglishMaster-v1.2.0.apk",
-          "sizeBytes": 1687965,
-          "updatedAt": "2026-12-04T07:00:43+09:00",
+          "sizeBytes": 1687981,
+          "updatedAt": "2026-12-04T07:10:27+09:00",
           "releaseNotes": "Scrambleタブの追加。自主学習プリント『Scramble』全35ページから英文法の例文問題217問（問題番号1〜84・593〜725、第1〜19章）を収録。四択／英語の打ち込み、順番通り／ランダム、10・20・30・50・全問からの出題選択、正解・和訳・解説の表示とTTS読み上げ、間違えた問題のやり直し、章別の収録数表示、学習記録の端末内保存とバックアップ対応。整序・正誤・記述問題にも四択用の選択肢を用意し、全問を両モードで出題。既存のVQ・LEAP・ドパガキモード・LEAP範囲プリセットは変更なし。",
           "downloadUrl": "https://drive.usercontent.google.com/download?id=1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo&export=download&confirm=t",
           "driveViewUrl": "https://drive.google.com/file/d/1p5NwG_zOVbGqw16TjI1iG4CZFvreYhMo/view?usp=drivesdk",
