@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:12:00+09:00",
+  "updatedAt": "2026-12-05T08:16:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -802,10 +802,10 @@
       "latestVersionCode": 1,
       "fileName": "ChiriMaster-v1.0.0.apk",
       "sizeBytes": 2702594,
-      "updatedAt": "2026-12-05T08:12:00+09:00",
+      "updatedAt": "2026-12-05T08:16:00+09:00",
       "releaseNotes": "初版。地理総合・地理探究の5単元35問（4択30・並び替え5）と重要語句68語を収録。赤シート暗記（語句タップで解除）・4択/並び替え演習（全選択肢の解説・正答率80%で称号）・プリント穴埋め・CPU対戦（制限時間・スピードボーナス・最終問題2倍・2ミス脱落）・単元別成績と苦手問題・JSON/共有コードによる単元追加に対応。Material 3 Expressive（Material 3 1.5.0）・ダイナミックカラー・タブレットのNavigationRail対応。完全オフライン（通信権限なし）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=14kdp1YDIOQcSD5z915hPf04VMvDkmpOa&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/14kdp1YDIOQcSD5z915hPf04VMvDkmpOa/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ddnIYm7PE0vTgiAuMzMILdqpXEHVAcfw&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ddnIYm7PE0vTgiAuMzMILdqpXEHVAcfw/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chirimaster.png",
       "versions": [
         {
@@ -813,11 +813,11 @@
           "versionCode": 1,
           "fileName": "ChiriMaster-v1.0.0.apk",
           "sizeBytes": 2702594,
-          "updatedAt": "2026-12-05T08:12:00+09:00",
+          "updatedAt": "2026-12-05T08:16:00+09:00",
           "releaseNotes": "初版。5単元35問（4択30・並び替え5）・重要語句68語。赤シート暗記・4択/並び替え演習（全選択肢の解説・80%で称号）・プリント穴埋め・CPU対戦（制限時間/スピードボーナス/最終問題2倍/2ミス脱落）・単元別成績/苦手問題・JSON/共有コード取り込み。Material 3 Expressive、完全オフライン。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=14kdp1YDIOQcSD5z915hPf04VMvDkmpOa&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/14kdp1YDIOQcSD5z915hPf04VMvDkmpOa/view?usp=drivesdk",
-          "fileId": "14kdp1YDIOQcSD5z915hPf04VMvDkmpOa"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ddnIYm7PE0vTgiAuMzMILdqpXEHVAcfw&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ddnIYm7PE0vTgiAuMzMILdqpXEHVAcfw/view?usp=drivesdk",
+          "fileId": "1ddnIYm7PE0vTgiAuMzMILdqpXEHVAcfw"
         }
       ]
     }
