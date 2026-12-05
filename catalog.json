@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:33:00+09:00",
+  "updatedAt": "2026-12-05T22:30:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.2.4",
-      "latestVersionCode": 24,
-      "fileName": "ChargeClock-v1.2.4.apk",
-      "sizeBytes": 1827837,
-      "sha256": "0410b4c390b526b9b6d9642910ab7381c7983a5367f04cd66b21a2ba72ec49aa",
-      "updatedAt": "2026-12-05T18:28:00+09:00",
-      "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。時計のピクセルシフト・バッテリー進捗・通知カードの出入り・文字サイズの伸縮・LIVEドットの明滅・シークバーのサムも同じ比率に統一。減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。時計・充電推定など実時間の処理は不変。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz/view?usp=drivesdk",
+      "latestVersionName": "1.3.0",
+      "latestVersionCode": 25,
+      "fileName": "ChargeClock-v1.3.0.apk",
+      "sizeBytes": 1827869,
+      "sha256": "b7f62537020c004fc7c67bdb5adc2cd2236bef03f6b833d276fc90a9ddf99f80",
+      "updatedAt": "2026-12-05T22:25:00+09:00",
+      "releaseNotes": "再生中の曲のリアルタイム同期歌詞を追加。曲名・アーティスト・長さからLRCLIBの同期歌詞（LRC）を取得し、音楽カードの下に現在行を白く大きく、前後行を控えめなグレーで表示。再生位置に合わせて行が滑らかに切り替わり、タップで「現在行だけ」↔「前後行つき」を折りたたみ。同期歌詞が無い曲・オフライン・インスト曲では何も出さず、従来の見た目に戻る。取得結果は曲ごとにメモリとキャッシュに保存（見つからない記録は短期間保留）し、同じ曲の連打や未登録曲の連続リクエストを抑止。設定に「歌詞を表示」トグル（初期ON）を追加。アニメーションは0.75倍速のまま。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.3.0",
+          "versionCode": 25,
+          "fileName": "ChargeClock-v1.3.0.apk",
+          "sizeBytes": 1827869,
+          "sha256": "b7f62537020c004fc7c67bdb5adc2cd2236bef03f6b833d276fc90a9ddf99f80",
+          "updatedAt": "2026-12-05T22:25:00+09:00",
+          "releaseNotes": "再生中の曲のリアルタイム同期歌詞を追加。曲名・アーティスト・長さからLRCLIBの同期歌詞（LRC）を取得し、音楽カードの下に現在行を白く大きく、前後行を控えめなグレーで表示。再生位置に合わせて行が滑らかに切り替わり、タップで「現在行だけ」↔「前後行つき」を折りたたみ。同期歌詞が無い曲・オフライン・インスト曲では何も出さず、従来の見た目に戻る。取得結果は曲ごとにメモリとキャッシュに保存（見つからない記録は短期間保留）し、同じ曲の連打や未登録曲の連続リクエストを抑止。設定に「歌詞を表示」トグル（初期ON）を追加。アニメーションは0.75倍速のまま。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9/view?usp=drivesdk",
+          "fileId": "1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9"
+        },
         {
           "versionName": "1.2.4",
           "versionCode": 24,
