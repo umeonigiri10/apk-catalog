@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:28:00+09:00",
+  "updatedAt": "2026-12-05T18:58:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -561,16 +561,27 @@
       "name": "TapShare",
       "packageName": "io.github.umeonigiri10.tapshare",
       "description": "NFCタッチ・Wi-Fi Direct/LAN・アニメーションQRによる、Android同士のファイル・テキスト共有アプリ。",
-      "latestVersionName": "1.3.0",
-      "latestVersionCode": 22,
-      "fileName": "TapShare-v1.3.0.apk",
-      "sizeBytes": 4886256,
-      "updatedAt": "2026-12-02T19:51:23+09:00",
-      "releaseNotes": "Material 3 1.5.0（安定版）への移行。AGP 9.1.1・Gradle 9.3.1・Kotlin 2.2.10（AGP内蔵）・compileSdk／targetSdk 37・Compose 1.12.1への更新と、Compose BOMから直接指定への切り替え。MaterialExpressiveTheme（MotionScheme.expressive()）とダイナミックカラーの維持、読み込みのLoadingIndicator・接続待ちとQR受信の波打つ進捗バー・QRのfps切り替えのButtonGroupの適用。Android 17のACCESS_LOCAL_NETWORK宣言と実行時要求の追加。転送ブロック・アニメーションQR・NFC・Wi-Fi Directの見た目と処理はv1.2.6から変更なし。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1gnm0T_xtLDtEZ1CtjDZ-TcjiW38OQ8O1&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1gnm0T_xtLDtEZ1CtjDZ-TcjiW38OQ8O1/view?usp=drivesdk",
+      "latestVersionName": "1.3.1",
+      "latestVersionCode": 23,
+      "fileName": "TapShare-v1.3.1.apk",
+      "sizeBytes": 4886259,
+      "updatedAt": "2026-12-05T18:58:00+09:00",
+      "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。転送カードのループ・完了時の戻り・進捗バーの光沢・到着バッジ・波紋・ボタン押し込み・オーバーレイのドラッグ復帰も同じ比率に統一。バネは減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。転送処理・QR生成・通信の時間は不変。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1i1v2b3nOWInBfCU7qytic11CP-lrBFfl&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1i1v2b3nOWInBfCU7qytic11CP-lrBFfl/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/tapshare.png",
       "versions": [
+        {
+          "versionName": "1.3.1",
+          "versionCode": 23,
+          "fileName": "TapShare-v1.3.1.apk",
+          "sizeBytes": 4886259,
+          "updatedAt": "2026-12-05T18:58:00+09:00",
+          "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。転送カードのループ・完了時の戻り・進捗バーの光沢・到着バッジ・波紋・ボタン押し込み・オーバーレイのドラッグ復帰も同じ比率に統一。バネは減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。転送処理・QR生成・通信の時間は不変。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1i1v2b3nOWInBfCU7qytic11CP-lrBFfl&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1i1v2b3nOWInBfCU7qytic11CP-lrBFfl/view?usp=drivesdk",
+          "fileId": "1i1v2b3nOWInBfCU7qytic11CP-lrBFfl"
+        },
         {
           "versionName": "1.3.0",
           "versionCode": 22,
