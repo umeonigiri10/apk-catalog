@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:30:00+09:00",
+  "updatedAt": "2026-12-06T05:00:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.3.0",
-      "latestVersionCode": 25,
-      "fileName": "ChargeClock-v1.3.0.apk",
-      "sizeBytes": 1827869,
-      "sha256": "b7f62537020c004fc7c67bdb5adc2cd2236bef03f6b833d276fc90a9ddf99f80",
-      "updatedAt": "2026-12-05T22:25:00+09:00",
-      "releaseNotes": "再生中の曲のリアルタイム同期歌詞を追加。曲名・アーティスト・長さからLRCLIBの同期歌詞（LRC）を取得し、音楽カードの下に現在行を白く大きく、前後行を控えめなグレーで表示。再生位置に合わせて行が滑らかに切り替わり、タップで「現在行だけ」↔「前後行つき」を折りたたみ。同期歌詞が無い曲・オフライン・インスト曲では何も出さず、従来の見た目に戻る。取得結果は曲ごとにメモリとキャッシュに保存（見つからない記録は短期間保留）し、同じ曲の連打や未登録曲の連続リクエストを抑止。設定に「歌詞を表示」トグル（初期ON）を追加。アニメーションは0.75倍速のまま。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1WAFK-Ugmg3QnO0wK7JsMR3-vfR39lNr9/view?usp=drivesdk",
+      "latestVersionName": "1.3.1",
+      "latestVersionCode": 26,
+      "fileName": "ChargeClock-v1.3.1.apk",
+      "sizeBytes": 1844253,
+      "sha256": "e2702da9a4e4a46d5cee8851222f8d54a6246e033cda480f1a49786490dce396",
+      "updatedAt": "2026-12-06T05:00:00+09:00",
+      "releaseNotes": "画面全体を上へ詰め、下に通知カードを出すスペースを確保（画面下の余白が約58dp→約94dp、通知カード1枚が余裕を持って収まる）。歌詞の長い行が「…」で切れる問題は、現在行を15sp・前後行を11spにして現在行を2行まで折り返し、左右の余白も詰めて解消。シークバーの現在位置の縦棒が夜間減光中に半透明になり、後ろの波線の端が透ける問題を、黒の下地＋黒に合成した不透明な色で修正。波打つ再生バーの移動速度を既定の半分（14dp/秒）に調整。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=16RW2iZf-A5znd1KVS5lWfTG_MD_fUGdy&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/16RW2iZf-A5znd1KVS5lWfTG_MD_fUGdy/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.3.1",
+          "versionCode": 26,
+          "fileName": "ChargeClock-v1.3.1.apk",
+          "sizeBytes": 1844253,
+          "updatedAt": "2026-12-06T05:00:00+09:00",
+          "releaseNotes": "画面全体を上へ詰め、下に通知カードを出すスペースを確保（画面下の余白が約58dp→約94dp、通知カード1枚が余裕を持って収まる）。歌詞の長い行が「…」で切れる問題は、現在行を15sp・前後行を11spにして現在行を2行まで折り返し、左右の余白も詰めて解消。シークバーの現在位置の縦棒が夜間減光中に半透明になり、後ろの波線の端が透ける問題を、黒の下地＋黒に合成した不透明な色で修正。波打つ再生バーの移動速度を既定の半分（14dp/秒）に調整。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=16RW2iZf-A5znd1KVS5lWfTG_MD_fUGdy&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/16RW2iZf-A5znd1KVS5lWfTG_MD_fUGdy/view?usp=drivesdk",
+          "fileId": "16RW2iZf-A5znd1KVS5lWfTG_MD_fUGdy",
+          "sha256": "e2702da9a4e4a46d5cee8851222f8d54a6246e033cda480f1a49786490dce396"
+        },
         {
           "versionName": "1.3.0",
           "versionCode": 25,
