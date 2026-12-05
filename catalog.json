@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:05:00+09:00",
+  "updatedAt": "2026-12-06T07:45:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,28 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.3.3",
-      "latestVersionCode": 28,
-      "fileName": "ChargeClock-v1.3.3.apk",
+      "latestVersionName": "1.3.4",
+      "latestVersionCode": 29,
+      "fileName": "ChargeClock-v1.3.4.apk",
       "sizeBytes": 1844253,
-      "sha256": "ceb9c68d60e0c3509b32a46aef3d20b01b1a47eca5821c0810578c3a11496a33",
-      "updatedAt": "2026-12-06T07:05:00+09:00",
-      "releaseNotes": "実機の「シークバーは動くが音楽がその位置に移動しない／スキップは動くが再生停止が無反応」への修正。押されるたびにメディアセッションを取り直し、画面に出ている曲のアプリのセッションへ新しいコントローラーで送るようにした。再生／一時停止は transportControls → PLAY_PAUSEキー → 向きを決めたキー → メディア通知の再生ボタン の順に、状態を読み直して確認しながら落とす。シークは複数セッションへ送り、効かなければ別セッションで再試行して最後は表示を実位置へ戻す。あわせて歌詞の間奏「・・・」を、間奏の残り時間に合わせて左のドットから順に濃くしていく表示にした。設定画面に「メディア操作の診断」（掴んでいるセッションと宣言操作・直近の操作結果）を追加。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=10PBNtiCW0qDoql0KOCTYPI9mxI1DzfZG&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/10PBNtiCW0qDoql0KOCTYPI9mxI1DzfZG/view?usp=drivesdk",
+      "sha256": "b88dd365a1e3b9b7abff89178fda321820c3907f1c8b7637c61ab80dbe380958",
+      "updatedAt": "2026-12-06T07:45:00+09:00",
+      "releaseNotes": "実機の「スキップは動くが再生停止が無反応／シークしても音楽がその位置に移動しない」の原因究明と再修正。押した瞬間にメディアセッションを読み直して ▶/⏸ の向きを決め（画面の古い状態で「再生中に再生」を送っていたのを止める）、向きを決めたメディアキー（PLAY/PAUSE）をコントローラー操作と同時に送るようにした。Apple Music は操作を宣言していても外部コントローラーの play()/pause() を捨てるため、700ms待ってからキーへ落とす従来の順番では1.4秒以上なにも起きなかった。効いたかの判定も「狙った向きになったか」に直し（逆方向の変化を成功としていた）、反映の遅いアプリ向けに約2秒見続ける。効いた経路はアプリごとに覚えて次回から先に使う。シークは経過時間ぶんの再生位置を見込んで判定し、セッションを取り直して再送、最後まで駄目なら表示を実位置へ戻す。診断パネルに全セッション（package/状態/宣言操作/通知由来）と通知ボタン一覧を追加。あわせて歌詞の間奏「・・・」を、左から順に濃くなる動きを保ったまま小さく上下に揺れるようにした。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1lQH3ATNFj0884JrwtGT9LIIjH7zTDBKh&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1lQH3ATNFj0884JrwtGT9LIIjH7zTDBKh/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.3.4",
+          "versionCode": 29,
+          "fileName": "ChargeClock-v1.3.4.apk",
+          "sizeBytes": 1844253,
+          "updatedAt": "2026-12-06T07:45:00+09:00",
+          "releaseNotes": "実機の「スキップは動くが再生停止が無反応／シークしても音楽がその位置に移動しない」の原因究明と再修正。押した瞬間にメディアセッションを読み直して ▶/⏸ の向きを決め（画面の古い状態で「再生中に再生」を送っていたのを止める）、向きを決めたメディアキー（PLAY/PAUSE）をコントローラー操作と同時に送るようにした。Apple Music は操作を宣言していても外部コントローラーの play()/pause() を捨てるため、700ms待ってからキーへ落とす従来の順番では1.4秒以上なにも起きなかった。効いたかの判定も「狙った向きになったか」に直し（逆方向の変化を成功としていた）、反映の遅いアプリ向けに約2秒見続ける。効いた経路はアプリごとに覚えて次回から先に使う。シークは経過時間ぶんの再生位置を見込んで判定し、セッションを取り直して再送、最後まで駄目なら表示を実位置へ戻す。診断パネルに全セッション（package/状態/宣言操作/通知由来）と通知ボタン一覧を追加。あわせて歌詞の間奏「・・・」を、左から順に濃くなる動きを保ったまま小さく上下に揺れるようにした。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1lQH3ATNFj0884JrwtGT9LIIjH7zTDBKh&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1lQH3ATNFj0884JrwtGT9LIIjH7zTDBKh/view?usp=drivesdk",
+          "sha256": "b88dd365a1e3b9b7abff89178fda321820c3907f1c8b7637c61ab80dbe380958"
+        },
         {
           "versionName": "1.3.3",
           "versionCode": 28,
