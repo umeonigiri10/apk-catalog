@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:10:00+09:00",
+  "updatedAt": "2026-12-06T07:05:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,25 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.3.2",
-      "latestVersionCode": 27,
-      "fileName": "ChargeClock-v1.3.2.apk",
+      "latestVersionName": "1.3.3",
+      "latestVersionCode": 28,
+      "fileName": "ChargeClock-v1.3.3.apk",
       "sizeBytes": 1844253,
-      "sha256": "901396e2556f78d0b97ea9f6d0541f0e5f2503af0eaf1b067f09625773676ff1",
-      "updatedAt": "2026-12-06T06:10:00+09:00",
-      "releaseNotes": "歌詞と歌詞の間のメロディだけのところ（イントロ・間奏）に、Apple Music のように控えめな「・・・」を表示。LRC の空行を間奏として保持し、空行の無い曲でも次の行まで8秒以上空く区間は行の6秒後に切り替え、最初の歌詞が2秒以上先ならイントロとして表示する。あわせて「シークバーと再生ボタンが反応しない」問題を修正：通知に付く MediaSession のトークンから直接コントローラーを作って操作経路を確保し、押したあと状態・曲名・再生位置で効いたかを確かめてメディアキーや別セッションで送り直す。画面タップの層を中身の後ろへ分離し、シークバーの当たり判定も32dpに拡大。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1BJJxK2k2TXIgRH5uyI1FXVPI9Lvw50C3&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1BJJxK2k2TXIgRH5uyI1FXVPI9Lvw50C3/view?usp=drivesdk",
+      "sha256": "ceb9c68d60e0c3509b32a46aef3d20b01b1a47eca5821c0810578c3a11496a33",
+      "updatedAt": "2026-12-06T07:05:00+09:00",
+      "releaseNotes": "実機の「シークバーは動くが音楽がその位置に移動しない／スキップは動くが再生停止が無反応」への修正。押されるたびにメディアセッションを取り直し、画面に出ている曲のアプリのセッションへ新しいコントローラーで送るようにした。再生／一時停止は transportControls → PLAY_PAUSEキー → 向きを決めたキー → メディア通知の再生ボタン の順に、状態を読み直して確認しながら落とす。シークは複数セッションへ送り、効かなければ別セッションで再試行して最後は表示を実位置へ戻す。あわせて歌詞の間奏「・・・」を、間奏の残り時間に合わせて左のドットから順に濃くしていく表示にした。設定画面に「メディア操作の診断」（掴んでいるセッションと宣言操作・直近の操作結果）を追加。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=10PBNtiCW0qDoql0KOCTYPI9mxI1DzfZG&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/10PBNtiCW0qDoql0KOCTYPI9mxI1DzfZG/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.3.3",
+          "versionCode": 28,
+          "fileName": "ChargeClock-v1.3.3.apk",
+          "sizeBytes": 1844253,
+          "updatedAt": "2026-12-06T07:05:00+09:00",
+          "releaseNotes": "実機の「シークバーは動くが音楽がその位置に移動しない／スキップは動くが再生停止が無反応」への修正。押されるたびにメディアセッションを取り直し、画面に出ている曲のアプリのセッションへ新しいコントローラーで送るようにした。再生／一時停止は transportControls → PLAY_PAUSEキー → 向きを決めたキー → メディア通知の再生ボタン の順に、状態を読み直して確認しながら落とす。シークは複数セッションへ送り、効かなければ別セッションで再試行して最後は表示を実位置へ戻す。あわせて歌詞の間奏「・・・」を、間奏の残り時間に合わせて左のドットから順に濃くしていく表示にした。設定画面に「メディア操作の診断」（掴んでいるセッションと宣言操作・直近の操作結果）を追加。"
+        },
         {
           "versionName": "1.3.2",
           "versionCode": 27,
