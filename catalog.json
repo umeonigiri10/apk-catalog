@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:20:00+09:00",
+  "updatedAt": "2026-12-05T18:28:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,28 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.2.3",
-      "latestVersionCode": 23,
-      "fileName": "ChargeClock-v1.2.3.apk",
-      "sizeBytes": 1827841,
-      "sha256": "dade6b121e44b9c0a04b41ed759ad8b3803e49d5fbdfe670f1dfb211cce64366",
-      "updatedAt": "2026-12-03T17:45:00+09:00",
-      "releaseNotes": "再生・一時停止・曲送り・シークを押しても音楽アプリ（Apple Music など）が反応しない不具合を修正。端末内の複数メディアセッションから「実際に再生操作を受け付ける」ものを優先して選び、操作が届かない場合はメディアキーで送り直す。上書きインストール直後にセッションを掴めないことがあるため、通知リスナーの繋ぎ直しも行う。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1j3JNquMeQHZQxvxXnhFPj5U8kExcFovb&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1j3JNquMeQHZQxvxXnhFPj5U8kExcFovb/view?usp=drivesdk",
+      "latestVersionName": "1.2.4",
+      "latestVersionCode": 24,
+      "fileName": "ChargeClock-v1.2.4.apk",
+      "sizeBytes": 1827837,
+      "sha256": "0410b4c390b526b9b6d9642910ab7381c7983a5367f04cd66b21a2ba72ec49aa",
+      "updatedAt": "2026-12-05T18:28:00+09:00",
+      "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。時計のピクセルシフト・バッテリー進捗・通知カードの出入り・文字サイズの伸縮・LIVEドットの明滅・シークバーのサムも同じ比率に統一。減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。時計・充電推定など実時間の処理は不変。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.2.4",
+          "versionCode": 24,
+          "fileName": "ChargeClock-v1.2.4.apk",
+          "sizeBytes": 1827837,
+          "updatedAt": "2026-12-05T18:28:00+09:00",
+          "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。時計のピクセルシフト・バッテリー進捗・通知カードの出入り・文字サイズの伸縮・LIVEドットの明滅・シークバーのサムも同じ比率に統一。減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。時計・充電推定など実時間の処理は不変。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz/view?usp=drivesdk",
+          "fileId": "13_qIyfCh9WncRvchR8ceVQmLSw9JKgbz"
+        },
         {
           "versionName": "1.2.3",
           "versionCode": 23,
