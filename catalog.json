@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:01:28+09:00",
+  "updatedAt": "2026-12-07T07:05:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.1",
-      "latestVersionCode": 34,
-      "fileName": "ChargeClock-v1.4.1.apk",
-      "sizeBytes": 1860641,
-      "sha256": "53af7673c2e5845a8eae0ba49d198a1b4d7132bc13c0a91dd2c4ddd9eff238bc",
-      "updatedAt": "2026-12-06T11:01:28+09:00",
-      "releaseNotes": "通知カードの横スワイプを直しました。①v1.4.0で最後までスワイプできず消せなかった原因（指の座標が動くカードの内側で取られていて、動かした分だけ相殺されていた）を修正。②カード幅の半分弱（48%）まで動かしたら、指を離すのを待たずにその場で削除（左）／保留（右）を確定して、最後まで滑り抜けるようにしました。③指を離して確定する距離は今までどおりカード幅の32%。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ZGO8Id7MAgxBGXS5Dy2Ow-fIg_q7ezjx&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ZGO8Id7MAgxBGXS5Dy2Ow-fIg_q7ezjx/view?usp=drivesdk",
+      "latestVersionName": "1.4.2",
+      "latestVersionCode": 35,
+      "fileName": "ChargeClock-v1.4.2.apk",
+      "sizeBytes": 1860637,
+      "sha256": "60de43eaaa324f0a1eb406742e3bff689ee8a91f5f05990007548ddb9c562be2",
+      "updatedAt": "2026-12-07T07:05:00+09:00",
+      "releaseNotes": "通知カードを半分ほどスワイプすると真ん中で止まって削除できないバグを直しました。①v1.4.1でカード幅の48%に届くと指が離れるまで待つループが入っていたため、その位置で止まって見えていたのを撤去。48%に届いた瞬間にその場で削除（左）／保留（右）を確定し、指が画面に触れたままでも最後まで滑り抜けます。②確定後に親スクロールやシステムの戻る操作でジェスチャがキャンセルされても、滑り抜けを完走させて削除／保留を必ず実行します。飛んでいる間に残った指で同じカードが再反応することもありません。③32〜47%で離したときはその場で確定、32%未満はバネで中央へ戻る従来の動き、ダブルタップで開く・縦スクロールはそのままです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Wh-MRjlY4ka-03NMwCwrDVrTkOneBXry&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Wh-MRjlY4ka-03NMwCwrDVrTkOneBXry/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.2",
+          "versionCode": 35,
+          "fileName": "ChargeClock-v1.4.2.apk",
+          "sizeBytes": 1860637,
+          "updatedAt": "2026-12-07T07:05:00+09:00",
+          "releaseNotes": "通知カードを半分ほどスワイプすると真ん中で止まって削除できないバグを直しました。①v1.4.1でカード幅の48%に届くと指が離れるまで待つループが入っていたため、その位置で止まって見えていたのを撤去。48%に届いた瞬間にその場で削除（左）／保留（右）を確定し、指が画面に触れたままでも最後まで滑り抜けます。②確定後に親スクロールやシステムの戻る操作でジェスチャがキャンセルされても、滑り抜けを完走させて削除／保留を必ず実行します。飛んでいる間に残った指で同じカードが再反応することもありません。③32〜47%で離したときはその場で確定、32%未満はバネで中央へ戻る従来の動き、ダブルタップで開く・縦スクロールはそのままです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Wh-MRjlY4ka-03NMwCwrDVrTkOneBXry&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Wh-MRjlY4ka-03NMwCwrDVrTkOneBXry/view?usp=drivesdk",
+          "fileId": "1Wh-MRjlY4ka-03NMwCwrDVrTkOneBXry",
+          "sha256": "60de43eaaa324f0a1eb406742e3bff689ee8a91f5f05990007548ddb9c562be2"
+        },
         {
           "versionName": "1.4.1",
           "versionCode": 34,
@@ -510,8 +522,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.1",
-      "versionCode": 34
+      "versionName": "1.4.2",
+      "versionCode": 35
     },
     {
       "id": "raildia",
