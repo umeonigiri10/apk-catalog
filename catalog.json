@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:50:00+09:00",
+  "updatedAt": "2026-12-06T10:41:44+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,28 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.3.7",
-      "latestVersionCode": 32,
-      "fileName": "ChargeClock-v1.3.7.apk",
-      "sizeBytes": 1844253,
-      "sha256": "054aad5d7b160e661b973a6fbf6d1af3ed54b85c03858ecc251a10c5015655b1",
-      "updatedAt": "2026-12-06T09:50:00+09:00",
-      "releaseNotes": "歌詞の間奏「・・・」の2点を修正。①歌詞を展開したとき、前の歌詞が無い前奏でも空の行が18dp確保されていて「・・・」が1行ぶん下にズレていたのを、行があるときだけ描くようにして解消（非展開と同じ高さになる。曲の終わりも下の空行を描かない）。②「・・・」の3つのドットを、位相をずらした波から、3つが同じタイミングで同時に拡大縮小する動きに変更（0.85〜1.25倍・約3.5秒周期）。再生位置に合わせて左から順に濃くなる表示はそのまま。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1GCLCRVKUmJ7r3kANv2bG-hYfC2bafr5k&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1GCLCRVKUmJ7r3kANv2bG-hYfC2bafr5k/view?usp=drivesdk",
+      "latestVersionName": "1.4.0",
+      "latestVersionCode": 33,
+      "fileName": "ChargeClock-v1.4.0.apk",
+      "sizeBytes": 1860637,
+      "sha256": "c65e4dc2e97fa21e344879fbfb2c27d7cb6fb94eef93a296abf608aca4a4da13",
+      "updatedAt": "2026-12-06T10:41:44+09:00",
+      "releaseNotes": "通知まわりを強化。①同じ相手・同じ会話から届いたメッセージを1枚のカードにまとめ、新しい順に最大3行（ほかN件）で表示。新しいメッセージが来たらそのブロックが一番上に戻る。②カードを左スワイプで削除、右スワイプで保留（無操作が35秒続いたら再表示、画面に触れるとタイマーは先送り）、ダブルタップで通知の画面を開く。スワイプ中は「削除」「保留」のヒントを背景に表示。以前のタップで閉じる操作は誤爆しやすいため廃止。③通知欄を縦にスクロールでき、最大12件まで保持（画面高の32%までの領域）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1CXs95cy_NmRH1ThpoTFAATqoeRCvMHTA&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1CXs95cy_NmRH1ThpoTFAATqoeRCvMHTA/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.0",
+          "versionCode": 33,
+          "fileName": "ChargeClock-v1.4.0.apk",
+          "sizeBytes": 1860637,
+          "updatedAt": "2026-12-06T10:41:44+09:00",
+          "releaseNotes": "通知まわりを強化。①同じ相手・同じ会話から届いたメッセージを1枚のカードにまとめ、新しい順に最大3行（ほかN件）で表示。新しいメッセージが来たらそのブロックが一番上に戻る。②カードを左スワイプで削除、右スワイプで保留（無操作が35秒続いたら再表示、画面に触れるとタイマーは先送り）、ダブルタップで通知の画面を開く。スワイプ中は「削除」「保留」のヒントを背景に表示。以前のタップで閉じる操作は誤爆しやすいため廃止。③通知欄を縦にスクロールでき、最大12件まで保持（画面高の32%までの領域）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1CXs95cy_NmRH1ThpoTFAATqoeRCvMHTA&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1CXs95cy_NmRH1ThpoTFAATqoeRCvMHTA/view?usp=drivesdk",
+          "fileId": "1CXs95cy_NmRH1ThpoTFAATqoeRCvMHTA"
+        },
         {
           "versionName": "1.3.7",
           "versionCode": 32,
@@ -487,8 +498,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.3.7",
-      "versionCode": 32
+      "versionName": "1.4.0",
+      "versionCode": 33
     },
     {
       "id": "raildia",
