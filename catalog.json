@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:16:00+09:00",
+  "updatedAt": "2026-12-07T17:00:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.3",
-      "latestVersionCode": 36,
-      "fileName": "ChargeClock-v1.4.3.apk",
+      "latestVersionName": "1.4.4",
+      "latestVersionCode": 37,
+      "fileName": "ChargeClock-v1.4.4.apk",
       "sizeBytes": 1877021,
-      "sha256": "8e2918fef3136bb0437ac5dcda762679d5a7d1720218440eeb5686a836583a8a",
-      "updatedAt": "2026-12-07T07:16:00+09:00",
-      "releaseNotes": "設定画面を4つのカテゴリーに分けて整理しました。①「見た目・表示」「メッセージ通知」「明るさ・保護・動作」「操作・診断」の4つを、設定トップのカテゴリーメニューから開く2階層に変更。各行にアイコン・カテゴリー名・いまの状態がひと目で分かる1行サマリー（例:「Material You ON · 歌詞 ON」「対象アプリ 3件」「明るさ 65% · 焼き付き防止 ON」「振動 ON · 強さ 70%」）・右向き矢印を表示します。②カテゴリーを開くと左上に「← 設定」の戻るボタン、端末の戻るボタン／戻るジェスチャーでも設定トップへ戻れます。③トップと詳細の切り替えは、アプリ共通のアニメ速度0.75倍のまま、右からのスライド＋フェードで滑らかに動きます。④「スクリーンセーバーを起動（プレビュー）」「セーバー設定」「音楽連携」のボタンはトップにそのまま。通知アクセスが未許可のときはメッセージ通知の画面からも直接許可できます。設定項目・文言・挙動はすべて維持しています。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=14P6CYfwMKm9Bq0-toHl8h2CLrR7IG_PL&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/14P6CYfwMKm9Bq0-toHl8h2CLrR7IG_PL/view?usp=drivesdk",
+      "sha256": "a6c08dc61fbb165408282790b656caebeb3a1fc191c8b0c6ddd362c7ba6e9fa9",
+      "updatedAt": "2026-12-07T17:00:00+09:00",
+      "releaseNotes": "歌詞のある曲⇔ない曲に切り替わる瞬間に、下の通知カードがガクッと動くのを直しました。①これまで歌詞パネルはフェードイン・フェードアウトだけで、高さが0dp↔パネル高さへ一気に跳んでいたのが原因でした。高さの伸縮（上端を基準に expand / shrink）とフェードを同時に動かすようにし、下の通知カードや時計が滑らかに押し下げ・押し上げされます。②新しい曲の歌詞が「取得できたけど空」だった場合も、縮むあいだは直前の歌詞を残すようにして、中身が空になって一瞬で高さが落ちるのを防ぎました。③速度はアプリ共通の0.75倍仕様（所要時間4/3倍）に合わせています。歌詞の表示・取得・行の切り替えはこれまでどおりです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.4",
+          "versionCode": 37,
+          "fileName": "ChargeClock-v1.4.4.apk",
+          "sizeBytes": 1877021,
+          "updatedAt": "2026-12-07T17:00:00+09:00",
+          "releaseNotes": "歌詞のある曲⇔ない曲に切り替わる瞬間に、下の通知カードがガクッと動くのを直しました。①これまで歌詞パネルはフェードイン・フェードアウトだけで、高さが0dp↔パネル高さへ一気に跳んでいたのが原因でした。高さの伸縮（上端を基準に expand / shrink）とフェードを同時に動かすようにし、下の通知カードや時計が滑らかに押し下げ・押し上げされます。②新しい曲の歌詞が「取得できたけど空」だった場合も、縮むあいだは直前の歌詞を残すようにして、中身が空になって一瞬で高さが落ちるのを防ぎました。③速度はアプリ共通の0.75倍仕様（所要時間4/3倍）に合わせています。歌詞の表示・取得・行の切り替えはこれまでどおりです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg/view?usp=drivesdk",
+          "fileId": "1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg",
+          "sha256": "a6c08dc61fbb165408282790b656caebeb3a1fc191c8b0c6ddd362c7ba6e9fa9"
+        },
         {
           "versionName": "1.4.3",
           "versionCode": 36,
@@ -534,8 +546,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.3",
-      "versionCode": 36
+      "versionName": "1.4.4",
+      "versionCode": 37
     },
     {
       "id": "raildia",
