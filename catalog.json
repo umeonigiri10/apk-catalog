@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:41:00+09:00",
+  "updatedAt": "2026-12-08T07:33:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.8",
-      "latestVersionCode": 41,
-      "fileName": "ChargeClock-v1.4.8.apk",
-      "sizeBytes": 1893405,
-      "sha256": "f10ce2f9b941692e2abb2517224f80d6629f482e67b9a8dde34cd03f9d284135",
-      "updatedAt": "2026-12-07T19:41:00+09:00",
-      "releaseNotes": "本当のスクリーンセーバーと疑似スクリーンセーバーで設定を分けられるようにしました。設定トップの「設定する画面」で「本当のスクリーンセーバー」「疑似スクリーンセーバー」を切り替えると、見た目・表示項目・歌詞・通知・明るさ・動作の設定がそれぞれ別に保存されます（カテゴリー画面の上部にも切替と「編集中」バッジがあります）。本番はこれまでの設定をそのまま引き継ぎ、疑似は初回だけ本番の設定をコピーして始まります。「本番の設定を疑似へコピー」「疑似の設定を本番へコピー」で丸ごと写すこともできます。プレビューは常に疑似の設定で開き、Androidのスクリーンセーバー（DreamService）は本番の設定で動きます。通知も別々に効き、本番は本文を隠して疑似では本文を出す、といった使い分けができます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1SyChTXFzpaRwcf02UBBVTzXoAFw-QmLB&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1SyChTXFzpaRwcf02UBBVTzXoAFw-QmLB/view?usp=drivesdk",
+      "latestVersionName": "1.4.9",
+      "latestVersionCode": 42,
+      "fileName": "ChargeClock-v1.4.9.apk",
+      "sizeBytes": 1909861,
+      "sha256": "5c90ab0feffa6f28890f35e42e7002834ffa151aea0d5a0ed546b4257c7433ba",
+      "updatedAt": "2026-12-08T07:33:00+09:00",
+      "releaseNotes": "再生中の音楽に合わせて動くオーディオビジュアライザーを追加しました。音楽カードの下段、シークバーのすぐ右（再生ボタンの左）に、縦バー12本のスペクトラムが並び、低音から高音まで音楽に合わせて上下します。30fpsで音声出力のFFTを解析し、上げは速く下げはゆっくりに調整しているので、チラつかずビートにはキレよく追従します。バーの色はアルバムアートのカラー設定に連動し、Material YouがONならテーマ色、OFFなら白のモノクロ。夜間減光・省電力の明るさも反映します。停止中や端末が非対応のときは控えめな「0ライン」になり、レイアウトは動きません。「見た目・表示」に「オーディオビジュアライザー」の設定を追加し、トグル（初期ON）とマイク権限の状態（許可済み／許可する）を表示します。ONにしたときに未許可ならその場で権限を確認します。本番／疑似スクリーンセーバーの設定は別々に保存され、コピーにも含まれます。端末や再生アプリによっては音声を取得できずバーが動かないことがありますが、その場合も画面はそのまま使えます（音は録音・保存しません）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.9",
+          "versionCode": 42,
+          "fileName": "ChargeClock-v1.4.9.apk",
+          "sizeBytes": 1909861,
+          "updatedAt": "2026-12-08T07:33:00+09:00",
+          "releaseNotes": "再生中の音楽に合わせて動くオーディオビジュアライザーを追加しました。音楽カードの下段、シークバーのすぐ右（再生ボタンの左）に、縦バー12本のスペクトラムが並び、低音から高音まで音楽に合わせて上下します。30fpsで音声出力のFFTを解析し、上げは速く下げはゆっくりに調整しているので、チラつかずビートにはキレよく追従します。バーの色はアルバムアートのカラー設定に連動し、Material YouがONならテーマ色、OFFなら白のモノクロ。夜間減光・省電力の明るさも反映します。停止中や端末が非対応のときは控えめな「0ライン」になり、レイアウトは動きません。「見た目・表示」に「オーディオビジュアライザー」の設定を追加し、トグル（初期ON）とマイク権限の状態（許可済み／許可する）を表示します。ONにしたときに未許可ならその場で権限を確認します。本番／疑似スクリーンセーバーの設定は別々に保存され、コピーにも含まれます。端末や再生アプリによっては音声を取得できずバーが動かないことがありますが、その場合も画面はそのまま使えます（音は録音・保存しません）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z/view?usp=drivesdk",
+          "fileId": "1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z",
+          "sha256": "5c90ab0feffa6f28890f35e42e7002834ffa151aea0d5a0ed546b4257c7433ba"
+        },
         {
           "versionName": "1.4.8",
           "versionCode": 41,
@@ -594,8 +606,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.8",
-      "versionCode": 41
+      "versionName": "1.4.9",
+      "versionCode": 42
     },
     {
       "id": "raildia",
