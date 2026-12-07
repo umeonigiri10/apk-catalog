@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:00:00+09:00",
+  "updatedAt": "2026-12-07T17:58:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.4",
-      "latestVersionCode": 37,
-      "fileName": "ChargeClock-v1.4.4.apk",
-      "sizeBytes": 1877021,
-      "sha256": "a6c08dc61fbb165408282790b656caebeb3a1fc191c8b0c6ddd362c7ba6e9fa9",
-      "updatedAt": "2026-12-07T17:00:00+09:00",
-      "releaseNotes": "歌詞のある曲⇔ない曲に切り替わる瞬間に、下の通知カードがガクッと動くのを直しました。①これまで歌詞パネルはフェードイン・フェードアウトだけで、高さが0dp↔パネル高さへ一気に跳んでいたのが原因でした。高さの伸縮（上端を基準に expand / shrink）とフェードを同時に動かすようにし、下の通知カードや時計が滑らかに押し下げ・押し上げされます。②新しい曲の歌詞が「取得できたけど空」だった場合も、縮むあいだは直前の歌詞を残すようにして、中身が空になって一瞬で高さが落ちるのを防ぎました。③速度はアプリ共通の0.75倍仕様（所要時間4/3倍）に合わせています。歌詞の表示・取得・行の切り替えはこれまでどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ctxU4iRBpixesKipBm3MhWF5Kx7uLvyg/view?usp=drivesdk",
+      "latestVersionName": "1.4.5",
+      "latestVersionCode": 38,
+      "fileName": "ChargeClock-v1.4.5.apk",
+      "sizeBytes": 1877025,
+      "sha256": "bd3a2d8ae6821d53226b9007039111196de228de0e69fd3344c676e7e276c8b4",
+      "updatedAt": "2026-12-07T17:58:00+09:00",
+      "releaseNotes": "長い曲名・歌手名が見切れないようにしました。①これまで右側にあった再生ボタン（前へ・再生/一時停止・次へ）を一段下へ移し、曲名と歌手名を右端まで広く表示するようにしました（ジャケットありで表示幅は約1.7倍）。②それでも収まらない曲名・歌手名は、右から左へゆっくり流れます（収まる曲は止まったまま。速さはアプリ共通の0.75倍仕様で、曲が変わると先頭から流れ直します）。③曲名は「…」で切らずに流すため、末尾まで読めるようになりました。シークバーは下段の左、再生ボタンは下段の右にまとまり、帯の高さはほぼこれまでどおりです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1q7oeUJcTXSapxFwN5KFZMxR0ZWJUN-fp&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1q7oeUJcTXSapxFwN5KFZMxR0ZWJUN-fp/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.5",
+          "versionCode": 38,
+          "fileName": "ChargeClock-v1.4.5.apk",
+          "sizeBytes": 1877025,
+          "updatedAt": "2026-12-07T17:58:00+09:00",
+          "releaseNotes": "長い曲名・歌手名が見切れないようにしました。①これまで右側にあった再生ボタン（前へ・再生/一時停止・次へ）を一段下へ移し、曲名と歌手名を右端まで広く表示するようにしました（ジャケットありで表示幅は約1.7倍）。②それでも収まらない曲名・歌手名は、右から左へゆっくり流れます（収まる曲は止まったまま。速さはアプリ共通の0.75倍仕様で、曲が変わると先頭から流れ直します）。③曲名は「…」で切らずに流すため、末尾まで読めるようになりました。シークバーは下段の左、再生ボタンは下段の右にまとまり、帯の高さはほぼこれまでどおりです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1q7oeUJcTXSapxFwN5KFZMxR0ZWJUN-fp&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1q7oeUJcTXSapxFwN5KFZMxR0ZWJUN-fp/view?usp=drivesdk",
+          "fileId": "1q7oeUJcTXSapxFwN5KFZMxR0ZWJUN-fp",
+          "sha256": "bd3a2d8ae6821d53226b9007039111196de228de0e69fd3344c676e7e276c8b4"
+        },
         {
           "versionName": "1.4.4",
           "versionCode": 37,
