@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:20:00+09:00",
+  "updatedAt": "2026-12-07T18:50:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.6",
-      "latestVersionCode": 39,
-      "fileName": "ChargeClock-v1.4.6.apk",
-      "sizeBytes": 1877021,
-      "sha256": "1cea1264abb1fbd02a61c2f0405592f8cb3eabd6442089506d2473b054140bb7",
-      "updatedAt": "2026-12-07T18:20:00+09:00",
-      "releaseNotes": "歌詞の提供元を明記し、歌詞の見え方を詳しく設定できるようにしました。①歌詞パネルの下端に「Lyrics by LRCLIB」を小さく控えめに表示します（歌詞はオープンな歌詞データベースLRCLIBから取得しています）。設定画面の「歌詞の表示設定」にも「歌詞の提供元: LRCLIB (lrclib.net)」の案内を入れました。②「見た目・表示」に「歌詞の表示設定」を新設し、表示モード（1行だけ／タップで前後／常に前後）、文字サイズ（小・標準・大）、文字の配置（中央・左）、現在行を太字にするか、間奏・イントロの「・・・」を出すか、提供元を出すかを選べます。「歌詞を表示」がOFFのときは詳細項目を薄くして操作できないようにしました。③初期値はこれまでの見た目と同じで、保存済みの設定もそのまま引き継がれます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1bUse34fX9u_mtKyOnQVuqv32lHtWQXMG&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1bUse34fX9u_mtKyOnQVuqv32lHtWQXMG/view?usp=drivesdk",
+      "latestVersionName": "1.4.7",
+      "latestVersionCode": 40,
+      "fileName": "ChargeClock-v1.4.7.apk",
+      "sizeBytes": 1893405,
+      "sha256": "bae47e94e61574b52d5842cc7ff2a4c945b097ab6570a4b5ef97fd83f7522f48",
+      "updatedAt": "2026-12-07T18:50:00+09:00",
+      "releaseNotes": "通知と歌詞の使い勝手をまとめて改善。①「メッセージ通知」に「すべてのアプリから通知を受け取る」を追加。ONにするとアプリを1つずつ選ばなくても全アプリの通知をカードで表示します（選んだアプリの設定は残ります）。②通知アイコンの色を「オリジナル」「Material You」「モノクロ」から選べるようにしました（初期値はオリジナル）。③届いてから30秒経った同じアプリの通知は1枚のカードにまとまります。見出しは「LINE（3件）」、中身は「送信者: 本文」で新しい順。ライブ通知や保留中のカードはまとめず、会話ごとのまとめのあとにアプリ単位で合流します。④「Lyrics by LRCLIB」を音楽を表示する部分の右上に出せるようにし、設定で「歌詞の下」「歌詞の右上」も選べます（初期値は音楽の右上）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.7",
+          "versionCode": 40,
+          "fileName": "ChargeClock-v1.4.7.apk",
+          "sizeBytes": 1893405,
+          "updatedAt": "2026-12-07T18:50:00+09:00",
+          "releaseNotes": "通知と歌詞の使い勝手をまとめて改善。①「メッセージ通知」に「すべてのアプリから通知を受け取る」を追加。ONにするとアプリを1つずつ選ばなくても全アプリの通知をカードで表示します（選んだアプリの設定は残ります）。②通知アイコンの色を「オリジナル」「Material You」「モノクロ」から選べるようにしました（初期値はオリジナル）。③届いてから30秒経った同じアプリの通知は1枚のカードにまとまります。見出しは「LINE（3件）」、中身は「送信者: 本文」で新しい順。ライブ通知や保留中のカードはまとめず、会話ごとのまとめのあとにアプリ単位で合流します。④「Lyrics by LRCLIB」を音楽を表示する部分の右上に出せるようにし、設定で「歌詞の下」「歌詞の右上」も選べます（初期値は音楽の右上）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6/view?usp=drivesdk",
+          "fileId": "1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6",
+          "sha256": "bae47e94e61574b52d5842cc7ff2a4c945b097ab6570a4b5ef97fd83f7522f48"
+        },
         {
           "versionName": "1.4.6",
           "versionCode": 39,
@@ -570,8 +582,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.6",
-      "versionCode": 39
+      "versionName": "1.4.7",
+      "versionCode": 40
     },
     {
       "id": "raildia",
