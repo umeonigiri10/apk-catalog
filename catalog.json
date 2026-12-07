@@ -140,8 +140,8 @@
       "sha256": "bae47e94e61574b52d5842cc7ff2a4c945b097ab6570a4b5ef97fd83f7522f48",
       "updatedAt": "2026-12-07T18:50:00+09:00",
       "releaseNotes": "通知と歌詞の使い勝手をまとめて改善。①「メッセージ通知」に「すべてのアプリから通知を受け取る」を追加。ONにするとアプリを1つずつ選ばなくても全アプリの通知をカードで表示します（選んだアプリの設定は残ります）。②通知アイコンの色を「オリジナル」「Material You」「モノクロ」から選べるようにしました（初期値はオリジナル）。③届いてから30秒経った同じアプリの通知は1枚のカードにまとまります。見出しは「LINE（3件）」、中身は「送信者: 本文」で新しい順。ライブ通知や保留中のカードはまとめず、会話ごとのまとめのあとにアプリ単位で合流します。④「Lyrics by LRCLIB」を音楽を表示する部分の右上に出せるようにし、設定で「歌詞の下」「歌詞の右上」も選べます（初期値は音楽の右上）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKKbi0WFY6&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKKbi0WFY6/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -151,9 +151,9 @@
           "sizeBytes": 1893405,
           "updatedAt": "2026-12-07T18:50:00+09:00",
           "releaseNotes": "通知と歌詞の使い勝手をまとめて改善。①「メッセージ通知」に「すべてのアプリから通知を受け取る」を追加。ONにするとアプリを1つずつ選ばなくても全アプリの通知をカードで表示します（選んだアプリの設定は残ります）。②通知アイコンの色を「オリジナル」「Material You」「モノクロ」から選べるようにしました（初期値はオリジナル）。③届いてから30秒経った同じアプリの通知は1枚のカードにまとまります。見出しは「LINE（3件）」、中身は「送信者: 本文」で新しい順。ライブ通知や保留中のカードはまとめず、会話ごとのまとめのあとにアプリ単位で合流します。④「Lyrics by LRCLIB」を音楽を表示する部分の右上に出せるようにし、設定で「歌詞の下」「歌詞の右上」も選べます（初期値は音楽の右上）。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6/view?usp=drivesdk",
-          "fileId": "1MJ0obRNSTxHi-8AyON384KmKBbi0WFY6",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1MJ0obRNSTxHi-8AyON384KmKKbi0WFY6&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1MJ0obRNSTxHi-8AyON384KmKKbi0WFY6/view?usp=drivesdk",
+          "fileId": "1MJ0obRNSTxHi-8AyON384KmKKbi0WFY6",
           "sha256": "bae47e94e61574b52d5842cc7ff2a4c945b097ab6570a4b5ef97fd83f7522f48"
         },
         {
