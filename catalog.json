@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:33:00+09:00",
+  "updatedAt": "2026-12-08T14:41:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.9",
-      "latestVersionCode": 42,
-      "fileName": "ChargeClock-v1.4.9.apk",
-      "sizeBytes": 1893477,
-      "sha256": "47d5d46e767494d28c7cce9ad5c54e66802d180a90e21318156aeac9694c074d",
-      "updatedAt": "2026-12-08T07:33:00+09:00",
-      "releaseNotes": "再生中の音楽に合わせて動くオーディオビジュアライザーを追加しました。音楽カードの下段、シークバーのすぐ右（再生ボタンの左）に、縦バー12本のスペクトラムが並び、低音から高音まで音楽に合わせて上下します。30fpsで音声出力のFFTを解析し、上げは速く下げはゆっくりに調整しているので、チラつかずビートにはキレよく追従します。バーの色はアルバムアートのカラー設定に連動し、Material YouがONならテーマ色、OFFなら白のモノクロ。夜間減光・省電力の明るさも反映します。停止中や端末が非対応のときは控えめな「0ライン」になり、レイアウトは動きません。「見た目・表示」に「オーディオビジュアライザー」の設定を追加し、トグル（初期ON）とマイク権限の状態（許可済み／許可する）を表示します。ONにしたときに未許可ならその場で権限を確認します。本番／疑似スクリーンセーバーの設定は別々に保存され、コピーにも含まれます。端末や再生アプリによっては音声を取得できずバーが動かないことがありますが、その場合も画面はそのまま使えます（音は録音・保存しません）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ciNbJysD98J6FK5xVr-HfWvCWLXvtx6Z/view?usp=drivesdk",
+      "latestVersionName": "1.4.10",
+      "latestVersionCode": 43,
+      "fileName": "ChargeClock-v1.4.10.apk",
+      "sizeBytes": 1909865,
+      "sha256": "bf1f8b80b7314ccf1ef75fd7aaa5706be0b8b1f566a1c1b0c9ea236e51a2543f",
+      "updatedAt": "2026-12-08T14:41:00+09:00",
+      "releaseNotes": "ビジュアライザーを小さくして、シークバーを広く取りました。幅を44dp・12本から26dp・6本に詰めたので、再生位置のバーが前より約20dp長く触れます（狭い画面では22dp・5本／18dp・4本に自動で縮みます）。あわせて、バーが動かなかった原因を2つ直しました。ひとつは音の解析データ（FFT）の読み取り方の誤りで、無音を最大音量として扱ってしまい、たとえ取得できていてもバーが振り切れたまま止まる計算になっていました。Androidの仕様（符号付きの値・実部と虚部が交互に並ぶ形式）に合わせて作り直しています。もうひとつは、動かないときの原因が分からないこと。取得に失敗した理由（ほかのアプリが音声解析を使っている、端末が対応していない等）を記録し、設定の「オーディオビジュアライザー」欄に「うまく動かないとき」のヒントと「最後の記録」として表示します。再生中は数秒おきに状態を見て、取れていなければ自動で取り直します。動かないときに偽のアニメーションでごまかすことはしていません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.10",
+          "versionCode": 43,
+          "fileName": "ChargeClock-v1.4.10.apk",
+          "sizeBytes": 1909865,
+          "updatedAt": "2026-12-08T14:41:00+09:00",
+          "releaseNotes": "ビジュアライザーを小さくして、シークバーを広く取りました。幅を44dp・12本から26dp・6本に詰めたので、再生位置のバーが前より約20dp長く触れます（狭い画面では22dp・5本／18dp・4本に自動で縮みます）。あわせて、バーが動かなかった原因を2つ直しました。ひとつは音の解析データ（FFT）の読み取り方の誤りで、無音を最大音量として扱ってしまい、たとえ取得できていてもバーが振り切れたまま止まる計算になっていました。Androidの仕様（符号付きの値・実部と虚部が交互に並ぶ形式）に合わせて作り直しています。もうひとつは、動かないときの原因が分からないこと。取得に失敗した理由（ほかのアプリが音声解析を使っている、端末が対応していない等）を記録し、設定の「オーディオビジュアライザー」欄に「うまく動かないとき」のヒントと「最後の記録」として表示します。再生中は数秒おきに状態を見て、取れていなければ自動で取り直します。動かないときに偽のアニメーションでごまかすことはしていません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC/view?usp=drivesdk",
+          "fileId": "14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC",
+          "sha256": "bf1f8b80b7314ccf1ef75fd7aaa5706be0b8b1f566a1c1b0c9ea236e51a2543f"
+        },
         {
           "versionName": "1.4.9",
           "versionCode": 42,
