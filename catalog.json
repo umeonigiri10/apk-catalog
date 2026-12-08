@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:10:00+09:00",
+  "updatedAt": "2026-12-08T17:27:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.4",
-      "latestVersionCode": 49,
-      "fileName": "ChargeClock-v1.5.4.apk",
-      "sizeBytes": 1909861,
-      "sha256": "461b50e28806949ffd3c3db03f80c6f418de919312d6de23d92d94bdc48b7eb4",
-      "updatedAt": "2026-12-08T17:10:00+09:00",
-      "releaseNotes": "ビジュアライザーの「全部が常にMAXで張り付いて見える」を直しました。dB（対数）の40dB表示ウィンドウをやめ、帯域のエネルギーをそのまま比例で扱うリニアな作りに変えています。いちばん強い帯域を追う自動ゲイン（上げは速く・下げは約1.5秒かけてゆっくり）と、中くらいの音をしっかり下げるコントラスト（1.6乗）で、弱い帯域は下〜中段まで落ち、ビートやメロディに合わせて大きく上下に動くようになりました。静かな部分は自然に0へ寄ります。中央が高い山型のシルエット・高さ26dp・60fpsのなめらかさはそのままです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1hI1YvtNV_XO5uMSZP6m60kpIAGz34-KM&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1hI1YvtNV_XO5uMSZP6m60kpIAGz34-KM/view?usp=drivesdk",
+      "latestVersionName": "1.5.5",
+      "latestVersionCode": 50,
+      "fileName": "ChargeClock-v1.5.5.apk",
+      "sizeBytes": 1909857,
+      "sha256": "0eeb9fb1cd43eff54088f1f9d89597c36b781ad96ac51600864962f996dedddc",
+      "updatedAt": "2026-12-08T17:27:00+09:00",
+      "releaseNotes": "ビジュアライザーの高さのバランスを、前の前の版と前の版のちょうど真ん中に調整しました。中くらい〜弱い音の帯域が小さく沈みすぎていたので、天井の余白とコントラストを緩めて、いちばん強い帯域は0.96あたりまで伸び、中くらいの帯域も0.57、弱い帯域も0.34あたりまで動くようにしています。常にMAXで張り付くことも、小さすぎることもない元気な動きになりました（山型・26dp・60fpsはそのまま）。もうひとつ、追加機能として「再生中のアルバムジャケットをタップすると、画面いっぱいの黒い幕の上にジャケットを大きく表示」できるようになりました。ジャケットは画面の短辺の72%（最大360dp）で、設定のジャケットの色（オリジナル／Material You／モノクロ）がそのまま反映されます。下に曲名と歌手名が出て、もう一度タップするか戻る操作で閉じます。再生が止まったりジャケットが取れなくなったら自動で閉じます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1klgoIFlnLvoCo3WSIWEObmuaNx8Qj_Um&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1klgoIFlnLvoCo3WSIWEObmuaNx8Qj_Um/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.5",
+          "versionCode": 50,
+          "fileName": "ChargeClock-v1.5.5.apk",
+          "sizeBytes": 1909857,
+          "updatedAt": "2026-12-08T17:27:00+09:00",
+          "releaseNotes": "ビジュアライザーの高さのバランスを、前の前の版と前の版のちょうど真ん中に調整しました。中くらい〜弱い音の帯域が小さく沈みすぎていたので、天井の余白とコントラストを緩めて、いちばん強い帯域は0.96あたりまで伸び、中くらいの帯域も0.57、弱い帯域も0.34あたりまで動くようにしています。常にMAXで張り付くことも、小さすぎることもない元気な動きになりました（山型・26dp・60fpsはそのまま）。もうひとつ、追加機能として「再生中のアルバムジャケットをタップすると、画面いっぱいの黒い幕の上にジャケットを大きく表示」できるようになりました。ジャケットは画面の短辺の72%（最大360dp）で、設定のジャケットの色（オリジナル／Material You／モノクロ）がそのまま反映されます。下に曲名と歌手名が出て、もう一度タップするか戻る操作で閉じます。再生が止まったりジャケットが取れなくなったら自動で閉じます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1klgoIFlnLvoCo3WSIWEObmuaNx8Qj_Um&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1klgoIFlnLvoCo3WSIWEObmuaNx8Qj_Um/view?usp=drivesdk",
+          "fileId": "1klgoIFlnLvoCo3WSIWEObmuaNx8Qj_Um",
+          "sha256": "0eeb9fb1cd43eff54088f1f9d89597c36b781ad96ac51600864962f996dedddc"
+        },
         {
           "versionName": "1.5.4",
           "versionCode": 49,
@@ -690,8 +702,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.5.4",
-      "versionCode": 49
+      "versionName": "1.5.5",
+      "versionCode": 50
     },
     {
       "id": "raildia",
