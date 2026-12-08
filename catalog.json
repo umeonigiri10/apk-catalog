@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:10:00+09:00",
+  "updatedAt": "2026-12-09T07:15:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.8",
-      "latestVersionCode": 53,
-      "fileName": "ChargeClock-v1.5.8.apk",
-      "sizeBytes": 1909861,
-      "sha256": "245b51b8b80d28e1e9e04543d91b7e73e00779bd067e01d53c42a885ae1b6f76",
-      "updatedAt": "2026-12-08T19:10:00+09:00",
-      "releaseNotes": "ビジュアライザーの「左のバーしか大きく動かない」を直しました。前の版で6本が別々の帯域を見るようになったものの、右の5〜6本目（特に6本目）は丸ドットのままでした。原因は2つあって、①見ていた周波数が高すぎた（5〜15kHzは圧縮音源ではほとんど音が入っていない）、②左の低音が大きい曲では、右のバーの天井が曲全体の音量に押さえられていたことです。今回、見る範囲を、ベース・ボーカル・ギター・スネア・ハイハットが詰まった60Hz〜6kHzに寄せ、右へ行くほど最大12dB持ち上げる補正と、各バーが自分の帯域の音量で伸び縮みする比率を85%まで強めました。これで低音が強い曲でも右のバーがしっかり動きます（計算上、右端のバーは0.10→0.79、5本目は0.55→0.91）。高さ26dp・60fpsのなめらかさ・無音時の丸いドット・ジャケット拡大はそのままです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1H6H12MWwLSkpMFnZjFBQII689PZBQnu9&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1H6H12MWwLSkpMFnZjFBQII689PZBQnu9/view?usp=drivesdk",
+      "latestVersionName": "1.6.0",
+      "latestVersionCode": 54,
+      "fileName": "ChargeClock-v1.6.0.apk",
+      "sizeBytes": 1926245,
+      "sha256": "0b7c26afe0bc4f806933d21820ddeb374c05afec291edb2115d3c830b7496347",
+      "updatedAt": "2026-12-09T07:15:00+09:00",
+      "releaseNotes": "歌詞の提供元を3つに増やしました。LRC.RED・NetEase Cloud Music・LRCLIB を、設定「見た目・表示」→「歌詞の表示設定」でON/OFF と優先順位（↑↓）で並べ替えられます（既定は LRC.RED → NetEase → LRCLIB、すべてON）。上から順に探して、最初に同期歌詞が見つかった提供元を使います。lrc.red の歌詞はカラオケのように単語ごとのタイミングを持っているので、歌い終わった単語から順に明るく、いま歌っている単語は進行に合わせて明るくなる表示にしました（日本語は音節がつながり、英語は単語の間の空白もそのまま）。NetEase の単語同期（YRC）にも対応しています。lrc.red の歌詞を出している間は、利用条件として設定に関係なく「Lyrics by lrc.red」を表示し、タップで lrc.red を開けます。LRCLIB はこれまでどおりです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.0",
+          "versionCode": 54,
+          "fileName": "ChargeClock-v1.6.0.apk",
+          "sizeBytes": 1926245,
+          "updatedAt": "2026-12-09T07:15:00+09:00",
+          "releaseNotes": "歌詞の提供元を3つに増やしました。LRC.RED・NetEase Cloud Music・LRCLIB を、設定「見た目・表示」→「歌詞の表示設定」でON/OFF と優先順位（↑↓）で並べ替えられます（既定は LRC.RED → NetEase → LRCLIB、すべてON）。上から順に探して、最初に同期歌詞が見つかった提供元を使います。lrc.red の歌詞はカラオケのように単語ごとのタイミングを持っているので、歌い終わった単語から順に明るく、いま歌っている単語は進行に合わせて明るくなる表示にしました（日本語は音節がつながり、英語は単語の間の空白もそのまま）。NetEase の単語同期（YRC）にも対応しています。lrc.red の歌詞を出している間は、利用条件として設定に関係なく「Lyrics by lrc.red」を表示し、タップで lrc.red を開けます。LRCLIB はこれまでどおりです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a/view?usp=drivesdk",
+          "fileId": "1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a",
+          "sha256": "0b7c26afe0bc4f806933d21820ddeb374c05afec291edb2115d3c830b7496347"
+        },
         {
           "versionName": "1.5.8",
           "versionCode": 53,
@@ -738,8 +750,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.5.8",
-      "versionCode": 53
+      "versionName": "1.6.0",
+      "versionCode": 54
     },
     {
       "id": "raildia",
