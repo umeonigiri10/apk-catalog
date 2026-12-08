@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:15:00+09:00",
+  "updatedAt": "2026-12-09T07:45:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.0",
-      "latestVersionCode": 54,
-      "fileName": "ChargeClock-v1.6.0.apk",
+      "latestVersionName": "1.6.1",
+      "latestVersionCode": 55,
+      "fileName": "ChargeClock-v1.6.1.apk",
       "sizeBytes": 1926245,
-      "sha256": "0b7c26afe0bc4f806933d21820ddeb374c05afec291edb2115d3c830b7496347",
-      "updatedAt": "2026-12-09T07:15:00+09:00",
-      "releaseNotes": "歌詞の提供元を3つに増やしました。LRC.RED・NetEase Cloud Music・LRCLIB を、設定「見た目・表示」→「歌詞の表示設定」でON/OFF と優先順位（↑↓）で並べ替えられます（既定は LRC.RED → NetEase → LRCLIB、すべてON）。上から順に探して、最初に同期歌詞が見つかった提供元を使います。lrc.red の歌詞はカラオケのように単語ごとのタイミングを持っているので、歌い終わった単語から順に明るく、いま歌っている単語は進行に合わせて明るくなる表示にしました（日本語は音節がつながり、英語は単語の間の空白もそのまま）。NetEase の単語同期（YRC）にも対応しています。lrc.red の歌詞を出している間は、利用条件として設定に関係なく「Lyrics by lrc.red」を表示し、タップで lrc.red を開けます。LRCLIB はこれまでどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1IkDyeFfImwhmErCXB5TpW58-aFvUuQ6a/view?usp=drivesdk",
+      "sha256": "f36fb22e5feb833487e523dbbfd1a7d83ca358af7c35322010aaa16ddd9e9210",
+      "updatedAt": "2026-12-09T07:45:00+09:00",
+      "releaseNotes": "歌詞が取れないときに、どこで止まっているかが分かる「歌詞取得の診断」を追加しました。設定「見た目・表示」→「歌詞の表示設定」の一番下（提供元の優先順位の下）に、直近5回ぶんの歌詞検索の記録が出ます。最後に検索した曲（曲名・アーティスト・長さ）と時刻、キャッシュから出したか新しく通信したか、最終結果（採用した提供元と行数、または未取得の理由）に加えて、LRC.RED・NetEase Cloud Music・LRCLIB それぞれについて「検索 HTTP 200 (候補 12件) → 採用: JPP301900716 → TTML HTTP 200 (56行, 単語346)」のように途中経過を1〜2行で表示します。通信できなかったときは UnknownHostException や SocketTimeoutException など例外の名前も出るので、オフライン・ブロック・タイムアウトの切り分けができます。試していない提供元も「スキップ（設定OFF）」「スキップ（前の提供元で採用）」「キャッシュから表示（今回の通信なし）」と理由を出すので、設定の取りこぼしも分かります。本番のスクリーンセーバーでもプレビューでも同じ記録が残り、「記録を消す」で消せます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=123fOUrohMVZUXt53CnqyeDiO4aKR1qsC&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/123fOUrohMVZUXt53CnqyeDiO4aKR1qsC/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.1",
+          "versionCode": 55,
+          "fileName": "ChargeClock-v1.6.1.apk",
+          "sizeBytes": 1926245,
+          "updatedAt": "2026-12-09T07:45:00+09:00",
+          "releaseNotes": "歌詞が取れないときに、どこで止まっているかが分かる「歌詞取得の診断」を追加しました。設定「見た目・表示」→「歌詞の表示設定」の一番下（提供元の優先順位の下）に、直近5回ぶんの歌詞検索の記録が出ます。最後に検索した曲（曲名・アーティスト・長さ）と時刻、キャッシュから出したか新しく通信したか、最終結果（採用した提供元と行数、または未取得の理由）に加えて、LRC.RED・NetEase Cloud Music・LRCLIB それぞれについて「検索 HTTP 200 (候補 12件) → 採用: JPP301900716 → TTML HTTP 200 (56行, 単語346)」のように途中経過を1〜2行で表示します。通信できなかったときは UnknownHostException や SocketTimeoutException など例外の名前も出るので、オフライン・ブロック・タイムアウトの切り分けができます。試していない提供元も「スキップ（設定OFF）」「スキップ（前の提供元で採用）」「キャッシュから表示（今回の通信なし）」と理由を出すので、設定の取りこぼしも分かります。本番のスクリーンセーバーでもプレビューでも同じ記録が残り、「記録を消す」で消せます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=123fOUrohMVZUXt53CnqyeDiO4aKR1qsC&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/123fOUrohMVZUXt53CnqyeDiO4aKR1qsC/view?usp=drivesdk",
+          "fileId": "123fOUrohMVZUXt53CnqyeDiO4aKR1qsC",
+          "sha256": "f36fb22e5feb833487e523dbbfd1a7d83ca358af7c35322010aaa16ddd9e9210"
+        },
         {
           "versionName": "1.6.0",
           "versionCode": 54,
