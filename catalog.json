@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:59:00+09:00",
+  "updatedAt": "2026-12-08T15:18:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.11",
-      "latestVersionCode": 44,
-      "fileName": "ChargeClock-v1.4.11.apk",
-      "sizeBytes": 1909865,
-      "sha256": "e67f5f25b25e68ce5f65af28191c80f757262307b125c4ed5711bd6b6ccbe32f",
-      "updatedAt": "2026-12-08T14:59:00+09:00",
-      "releaseNotes": "ビジュアライザーの音量の基準を見直しました。音の大きさをバーの高さに変える範囲が低すぎて、ふつうの曲でもバーがほぼ常に天井まで張り付いていたので、基準を上のほうへ動かしました。小さい音や余音はしっかり下まで落ち、よほど大きな音だけが上端に届くようになります。高音側を少し持ち上げる補正も半分以下に弱めたので、右のバーだけが振り切れたままになることもありません。さらに強弱のメリハリを出すカーブをかけて、平均的な音量のところは中段あたりで上下し、サビやキックの強さで上段まで伸びるようにしました。バーの本数（6本）・音楽カードの並び・設定の場所は変わっていません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB/view?usp=drivesdk",
+      "latestVersionName": "1.5.0",
+      "latestVersionCode": 45,
+      "fileName": "ChargeClock-v1.5.0.apk",
+      "sizeBytes": 1910377,
+      "sha256": "b6001255a1e25a2bcaeb550a1ddf326b817da79b4fce7a6f1dcddf2b9ab9971f",
+      "updatedAt": "2026-12-08T15:18:00+09:00",
+      "releaseNotes": "疑似スクリーンセーバーを画面のいちばん上に出せるオプションを追加しました。設定の「疑似スクリーンセーバーの表示」で「最前面に表示（オーバーレイ）」をONにすると、プレビューがほかのアプリの画面より前面に出ます（Dynamic Island系のピルなどが上に被さるのが気になるとき用）。初めてONにしたときは「他のアプリの上に重ねて表示」の許可画面が開くので、許可してください。許可しない場合も、従来どおりアプリの中でプレビューが開きます。閉じるときは、画面をタップして出る終了ボタンか端末の戻るキーです。この設定は本番のスクリーンセーバーには効きません。あわせて、ビジュアライザーの形をiOS風の山型にしました。左から右へ階段状だったのをやめ、真ん中のバーがいちばん高く両端が低い左右対称のシルエットになり、上下も中央揃えになるので、Dynamic Islandの波形のような見た目です。動きは今までどおり本物の音に合わせて動きます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.0",
+          "versionCode": 45,
+          "fileName": "ChargeClock-v1.5.0.apk",
+          "sizeBytes": 1910377,
+          "updatedAt": "2026-12-08T15:18:00+09:00",
+          "releaseNotes": "疑似スクリーンセーバーを画面のいちばん上に出せるオプションを追加しました。設定の「疑似スクリーンセーバーの表示」で「最前面に表示（オーバーレイ）」をONにすると、プレビューがほかのアプリの画面より前面に出ます（Dynamic Island系のピルなどが上に被さるのが気になるとき用）。初めてONにしたときは「他のアプリの上に重ねて表示」の許可画面が開くので、許可してください。許可しない場合も、従来どおりアプリの中でプレビューが開きます。閉じるときは、画面をタップして出る終了ボタンか端末の戻るキーです。この設定は本番のスクリーンセーバーには効きません。あわせて、ビジュアライザーの形をiOS風の山型にしました。左から右へ階段状だったのをやめ、真ん中のバーがいちばん高く両端が低い左右対称のシルエットになり、上下も中央揃えになるので、Dynamic Islandの波形のような見た目です。動きは今までどおり本物の音に合わせて動きます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI/view?usp=drivesdk",
+          "fileId": "1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI",
+          "sha256": "b6001255a1e25a2bcaeb550a1ddf326b817da79b4fce7a6f1dcddf2b9ab9971f"
+        },
         {
           "versionName": "1.4.11",
           "versionCode": 44,
