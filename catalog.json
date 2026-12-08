@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:58:00+09:00",
+  "updatedAt": "2026-12-08T16:25:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.2",
-      "latestVersionCode": 47,
-      "fileName": "ChargeClock-v1.5.2.apk",
+      "latestVersionName": "1.5.3",
+      "latestVersionCode": 48,
+      "fileName": "ChargeClock-v1.5.3.apk",
       "sizeBytes": 1909861,
-      "sha256": "0c2310c65dc1d615540f4effdf96c41e15594e23559d0ad163c1184bdb811ed9",
-      "updatedAt": "2026-12-08T15:58:00+09:00",
-      "releaseNotes": "ビジュアライザーを他社の波形の作り方に学んで作り直しました。帯域の「ピーク」ではなく RMS（二乗平均平方根）で音量を測るので、単音の倍音でバーがビクッと跳ねなくなり、音の厚みに合わせて動きます。さらに自動ゲイン制御（AGC）を入れて曲の音量に追従させ、隣のバーと軽く連動させました。山型のシルエットはそのままです。描画は60fpsに合わせて補間するので、30fpsのカクつきがなくなります。高さは24dp→18dpに引き締め、無音時は細い線ではなく丸いドットが並びます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QSycKQTa-L2C5X4L2XbubWDchhcUbZ5-&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1QSycKQTa-L2C5X4L2XbubWDchhcUbZ5-/view?usp=drivesdk",
+      "sha256": "d824284df29aa1db705daa0f187afe81e957145f25924bf3965cade08643d037",
+      "updatedAt": "2026-12-08T16:25:00+09:00",
+      "releaseNotes": "ビジュアライザーを他社の王道（dBオートレベリング）に揃えました。帯域のRMSをdBに直し、いちばん強い帯域を追う天井（上げは即座・下げは10dB/秒）と標準40dBの表示ウィンドウで動かすので、音量の変化に素直に反応し、隣のバーと混ざらず自分の帯域だけを見て動きます。あわせて高さを18dp→26dpへ広げ、上下の伸縮が見やすくなりました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1CFE0AbPcYvm2O1M1x-pc7HnEJLuaKT1L&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1CFE0AbPcYvm2O1M1x-pc7HnEJLuaKT1L/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.3",
+          "versionCode": 48,
+          "fileName": "ChargeClock-v1.5.3.apk",
+          "sizeBytes": 1909861,
+          "updatedAt": "2026-12-08T16:25:00+09:00",
+          "releaseNotes": "ビジュアライザーを他社の王道（dBオートレベリング）に揃えました。帯域のRMSをdBに直し、いちばん強い帯域を追う天井（上げは即座・下げは10dB/秒）と標準40dBの表示ウィンドウで動かすので、音量の変化に素直に反応し、隣のバーと混ざらず自分の帯域だけを見て動きます。あわせて高さを18dp→26dpへ広げ、上下の伸縮が見やすくなりました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1CFE0AbPcYvm2O1M1x-pc7HnEJLuaKT1L&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1CFE0AbPcYvm2O1M1x-pc7HnEJLuaKT1L/view?usp=drivesdk",
+          "fileId": "1CFE0AbPcYvm2O1M1x-pc7HnEJLuaKT1L",
+          "sha256": "d824284df29aa1db705daa0f187afe81e957145f25924bf3965cade08643d037"
+        },
         {
           "versionName": "1.5.2",
           "versionCode": 47,
@@ -666,8 +678,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.11",
-      "versionCode": 44
+      "versionName": "1.5.3",
+      "versionCode": 48
     },
     {
       "id": "raildia",
