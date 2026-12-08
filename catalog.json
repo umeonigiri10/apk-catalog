@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:27:00+09:00",
+  "updatedAt": "2026-12-08T18:35:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.6",
-      "latestVersionCode": 51,
-      "fileName": "ChargeClock-v1.5.6.apk",
+      "latestVersionName": "1.5.7",
+      "latestVersionCode": 52,
+      "fileName": "ChargeClock-v1.5.7.apk",
       "sizeBytes": 1909861,
       "sha256": "600c3b84d0c04b6924c489b42b80425bcdadb59c4d76e57f00af98e8d2845515",
-      "updatedAt": "2026-12-08T18:20:00+09:00",
-      "releaseNotes": "ビジュアライザーを「真ん中が高い山型」から、左が低音・右が高音の平等な並びに作り直しました。さらに、全バーをひとつの音量で割っていたのをやめ、曲全体の強弱（35%）と各帯域自身のピーク（65%）を混ぜた自動ゲインにしたので、キックやベース、ボーカル、シンバルがそれぞれ別のタイミングで伸び縮みし、全部のバーが同じように動く感じをなくしています。コントラストも1.30乗にして帯域ごとの差をはっきりさせました。高さ26dp・60fpsのなめらかさ・無音時の丸いドット・ジャケットの拡大表示はそのままです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1cEcxYxJvRrt_tJ1bn03wxuDlYDHuBJXb&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1cEcxYxJvRrt_tJ1bn03wxuDlYDHuBJXb/view?usp=drivesdk",
+      "updatedAt": "2026-12-08T18:35:00+09:00",
+      "releaseNotes": "ビジュアライザーの「6本のバーが同じ高さで動く」を根本から直しました。原因は、Androidのオーディオ解析が返すサンプリングレートの単位がHzではなくmHz（ミリヘルツ）だったことです。これまでは48kHzの端末で4800万Hzとして扱っていたため、45Hz〜15kHzの6本のバーがすべて同じ1つの周波数ビンだけを見ていて、入力が同じなので当然まったく同じ動きになっていました（v1.4.9からこの状態でした）。今回、サンプリングレートを1000で割ってHzに直してから帯域を組むようにしたので、バーは左から順に低音（キック・ベース）・中音（ボーカル）・高音（シンバル・ギター）を別々に見て、それぞれの音で動きます。前回の全バー平等・全体＋帯域別の自動ゲイン・コントラスト1.30乗はそのままです。設定のオフや見た目は変わりません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1iOe5crzTVvvyxU42awskPF3aga1Re-Fk&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1iOe5crzTVvvyxU42awskPF3aga1Re-Fk/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.7",
+          "versionCode": 52,
+          "fileName": "ChargeClock-v1.5.7.apk",
+          "sizeBytes": 1909861,
+          "updatedAt": "2026-12-08T18:35:00+09:00",
+          "releaseNotes": "ビジュアライザーの「6本のバーが同じ高さで動く」を根本から直しました。原因は、Androidのオーディオ解析が返すサンプリングレートの単位がHzではなくmHz（ミリヘルツ）だったことです。これまでは48kHzの端末で4800万Hzとして扱っていたため、45Hz〜15kHzの6本のバーがすべて同じ1つの周波数ビンだけを見ていて、入力が同じなので当然まったく同じ動きになっていました（v1.4.9からこの状態でした）。今回、サンプリングレートを1000で割ってHzに直してから帯域を組むようにしたので、バーは左から順に低音（キック・ベース）・中音（ボーカル）・高音（シンバル・ギター）を別々に見て、それぞれの音で動きます。前回の全バー平等・全体＋帯域別の自動ゲイン・コントラスト1.30乗はそのままです。設定のオフや見た目は変わりません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1iOe5crzTVvvyxU42awskPF3aga1Re-Fk&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1iOe5crzTVvvyxU42awskPF3aga1Re-Fk/view?usp=drivesdk",
+          "fileId": "1iOe5crzTVvvyxU42awskPF3aga1Re-Fk",
+          "sha256": "ae6d5ba288f5f06315470f0633f537e167d03bb8db3ce72452421bd2a06f629d"
+        },
         {
           "versionName": "1.5.6",
           "versionCode": 51,
