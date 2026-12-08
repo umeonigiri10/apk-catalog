@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:41:00+09:00",
+  "updatedAt": "2026-12-08T14:59:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.4.10",
-      "latestVersionCode": 43,
-      "fileName": "ChargeClock-v1.4.10.apk",
+      "latestVersionName": "1.4.11",
+      "latestVersionCode": 44,
+      "fileName": "ChargeClock-v1.4.11.apk",
       "sizeBytes": 1909865,
-      "sha256": "bf1f8b80b7314ccf1ef75fd7aaa5706be0b8b1f566a1c1b0c9ea236e51a2543f",
-      "updatedAt": "2026-12-08T14:41:00+09:00",
-      "releaseNotes": "ビジュアライザーを小さくして、シークバーを広く取りました。幅を44dp・12本から26dp・6本に詰めたので、再生位置のバーが前より約20dp長く触れます（狭い画面では22dp・5本／18dp・4本に自動で縮みます）。あわせて、バーが動かなかった原因を2つ直しました。ひとつは音の解析データ（FFT）の読み取り方の誤りで、無音を最大音量として扱ってしまい、たとえ取得できていてもバーが振り切れたまま止まる計算になっていました。Androidの仕様（符号付きの値・実部と虚部が交互に並ぶ形式）に合わせて作り直しています。もうひとつは、動かないときの原因が分からないこと。取得に失敗した理由（ほかのアプリが音声解析を使っている、端末が対応していない等）を記録し、設定の「オーディオビジュアライザー」欄に「うまく動かないとき」のヒントと「最後の記録」として表示します。再生中は数秒おきに状態を見て、取れていなければ自動で取り直します。動かないときに偽のアニメーションでごまかすことはしていません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/14FwJY2bBgv51W7VdKrY0SEywqBPpzQNC/view?usp=drivesdk",
+      "sha256": "e67f5f25b25e68ce5f65af28191c80f757262307b125c4ed5711bd6b6ccbe32f",
+      "updatedAt": "2026-12-08T14:59:00+09:00",
+      "releaseNotes": "ビジュアライザーの音量の基準を見直しました。音の大きさをバーの高さに変える範囲が低すぎて、ふつうの曲でもバーがほぼ常に天井まで張り付いていたので、基準を上のほうへ動かしました。小さい音や余音はしっかり下まで落ち、よほど大きな音だけが上端に届くようになります。高音側を少し持ち上げる補正も半分以下に弱めたので、右のバーだけが振り切れたままになることもありません。さらに強弱のメリハリを出すカーブをかけて、平均的な音量のところは中段あたりで上下し、サビやキックの強さで上段まで伸びるようにしました。バーの本数（6本）・音楽カードの並び・設定の場所は変わっていません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.4.11",
+          "versionCode": 44,
+          "fileName": "ChargeClock-v1.4.11.apk",
+          "sizeBytes": 1909865,
+          "updatedAt": "2026-12-08T14:59:00+09:00",
+          "releaseNotes": "ビジュアライザーの音量の基準を見直しました。音の大きさをバーの高さに変える範囲が低すぎて、ふつうの曲でもバーがほぼ常に天井まで張り付いていたので、基準を上のほうへ動かしました。小さい音や余音はしっかり下まで落ち、よほど大きな音だけが上端に届くようになります。高音側を少し持ち上げる補正も半分以下に弱めたので、右のバーだけが振り切れたままになることもありません。さらに強弱のメリハリを出すカーブをかけて、平均的な音量のところは中段あたりで上下し、サビやキックの強さで上段まで伸びるようにしました。バーの本数（6本）・音楽カードの並び・設定の場所は変わっていません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB/view?usp=drivesdk",
+          "fileId": "1-zKjR8ok6viutPmjWsb-sMX0oMrtPeAB",
+          "sha256": "e67f5f25b25e68ce5f65af28191c80f757262307b125c4ed5711bd6b6ccbe32f"
+        },
         {
           "versionName": "1.4.10",
           "versionCode": 43,
@@ -618,8 +630,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.4.9",
-      "versionCode": 42
+      "versionName": "1.4.11",
+      "versionCode": 44
     },
     {
       "id": "raildia",
