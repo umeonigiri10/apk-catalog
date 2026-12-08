@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:18:00+09:00",
+  "updatedAt": "2026-12-08T15:33:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.0",
-      "latestVersionCode": 45,
-      "fileName": "ChargeClock-v1.5.0.apk",
-      "sizeBytes": 1910377,
-      "sha256": "b6001255a1e25a2bcaeb550a1ddf326b817da79b4fce7a6f1dcddf2b9ab9971f",
-      "updatedAt": "2026-12-08T15:18:00+09:00",
-      "releaseNotes": "疑似スクリーンセーバーを画面のいちばん上に出せるオプションを追加しました。設定の「疑似スクリーンセーバーの表示」で「最前面に表示（オーバーレイ）」をONにすると、プレビューがほかのアプリの画面より前面に出ます（Dynamic Island系のピルなどが上に被さるのが気になるとき用）。初めてONにしたときは「他のアプリの上に重ねて表示」の許可画面が開くので、許可してください。許可しない場合も、従来どおりアプリの中でプレビューが開きます。閉じるときは、画面をタップして出る終了ボタンか端末の戻るキーです。この設定は本番のスクリーンセーバーには効きません。あわせて、ビジュアライザーの形をiOS風の山型にしました。左から右へ階段状だったのをやめ、真ん中のバーがいちばん高く両端が低い左右対称のシルエットになり、上下も中央揃えになるので、Dynamic Islandの波形のような見た目です。動きは今までどおり本物の音に合わせて動きます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1wzbzT-Dr5T-E4WuYLNJSJnSeOflb_NcI/view?usp=drivesdk",
+      "latestVersionName": "1.5.1",
+      "latestVersionCode": 46,
+      "fileName": "ChargeClock-v1.5.1.apk",
+      "sizeBytes": 1909861,
+      "sha256": "44f0201ca9bb68f173c1b2ea8fe83f6dd0fb17c190d6b8cda3b9e7385c09da74",
+      "updatedAt": "2026-12-08T15:33:00+09:00",
+      "releaseNotes": "実機で「オーバーレイを押すとアプリが落ちる」との報告があったため、v1.5.0で追加した「最前面に表示（オーバーレイ）」の機能をすべて削除しました。プレビューは、これまでどおりアプリの中で開きます（設定の「疑似スクリーンセーバーの表示」グループもなくなっています）。あわせて、ビジュアライザーの大音量側の反映度を下げました。小さい音の見え方はそのままで、サビのような大きい音が天井に張り付かず、上下の余裕が出ます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1sVuV57IQZImDIbsErMBsQrpZccPV3Ae_&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1sVuV57IQZImDIbsErMBsQrpZccPV3Ae_/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.1",
+          "versionCode": 46,
+          "fileName": "ChargeClock-v1.5.1.apk",
+          "sizeBytes": 1909861,
+          "updatedAt": "2026-12-08T15:33:00+09:00",
+          "releaseNotes": "実機で「オーバーレイを押すとアプリが落ちる」との報告があったため、v1.5.0で追加した「最前面に表示（オーバーレイ）」の機能をすべて削除しました。プレビューは、これまでどおりアプリの中で開きます（設定の「疑似スクリーンセーバーの表示」グループもなくなっています）。あわせて、ビジュアライザーの大音量側の反映度を下げました。小さい音の見え方はそのままで、サビのような大きい音が天井に張り付かず、上下の余裕が出ます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1sVuV57IQZImDIbsErMBsQrpZccPV3Ae_&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1sVuV57IQZImDIbsErMBsQrpZccPV3Ae_/view?usp=drivesdk",
+          "fileId": "1sVuV57IQZImDIbsErMBsQrpZccPV3Ae_",
+          "sha256": "44f0201ca9bb68f173c1b2ea8fe83f6dd0fb17c190d6b8cda3b9e7385c09da74"
+        },
         {
           "versionName": "1.5.0",
           "versionCode": 45,
