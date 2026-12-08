@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:35:00+09:00",
+  "updatedAt": "2026-12-08T19:10:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.5.7",
-      "latestVersionCode": 52,
-      "fileName": "ChargeClock-v1.5.7.apk",
+      "latestVersionName": "1.5.8",
+      "latestVersionCode": 53,
+      "fileName": "ChargeClock-v1.5.8.apk",
       "sizeBytes": 1909861,
-      "sha256": "600c3b84d0c04b6924c489b42b80425bcdadb59c4d76e57f00af98e8d2845515",
-      "updatedAt": "2026-12-08T18:35:00+09:00",
-      "releaseNotes": "ビジュアライザーの「6本のバーが同じ高さで動く」を根本から直しました。原因は、Androidのオーディオ解析が返すサンプリングレートの単位がHzではなくmHz（ミリヘルツ）だったことです。これまでは48kHzの端末で4800万Hzとして扱っていたため、45Hz〜15kHzの6本のバーがすべて同じ1つの周波数ビンだけを見ていて、入力が同じなので当然まったく同じ動きになっていました（v1.4.9からこの状態でした）。今回、サンプリングレートを1000で割ってHzに直してから帯域を組むようにしたので、バーは左から順に低音（キック・ベース）・中音（ボーカル）・高音（シンバル・ギター）を別々に見て、それぞれの音で動きます。前回の全バー平等・全体＋帯域別の自動ゲイン・コントラスト1.30乗はそのままです。設定のオフや見た目は変わりません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1iOe5crzTVvvyxU42awskPF3aga1Re-Fk&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1iOe5crzTVvvyxU42awskPF3aga1Re-Fk/view?usp=drivesdk",
+      "sha256": "245b51b8b80d28e1e9e04543d91b7e73e00779bd067e01d53c42a885ae1b6f76",
+      "updatedAt": "2026-12-08T19:10:00+09:00",
+      "releaseNotes": "ビジュアライザーの「左のバーしか大きく動かない」を直しました。前の版で6本が別々の帯域を見るようになったものの、右の5〜6本目（特に6本目）は丸ドットのままでした。原因は2つあって、①見ていた周波数が高すぎた（5〜15kHzは圧縮音源ではほとんど音が入っていない）、②左の低音が大きい曲では、右のバーの天井が曲全体の音量に押さえられていたことです。今回、見る範囲を、ベース・ボーカル・ギター・スネア・ハイハットが詰まった60Hz〜6kHzに寄せ、右へ行くほど最大12dB持ち上げる補正と、各バーが自分の帯域の音量で伸び縮みする比率を85%まで強めました。これで低音が強い曲でも右のバーがしっかり動きます（計算上、右端のバーは0.10→0.79、5本目は0.55→0.91）。高さ26dp・60fpsのなめらかさ・無音時の丸いドット・ジャケット拡大はそのままです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1H6H12MWwLSkpMFnZjFBQII689PZBQnu9&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1H6H12MWwLSkpMFnZjFBQII689PZBQnu9/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.5.8",
+          "versionCode": 53,
+          "fileName": "ChargeClock-v1.5.8.apk",
+          "sizeBytes": 1909861,
+          "updatedAt": "2026-12-08T19:10:00+09:00",
+          "releaseNotes": "ビジュアライザーの「左のバーしか大きく動かない」を直しました。前の版で6本が別々の帯域を見るようになったものの、右の5〜6本目（特に6本目）は丸ドットのままでした。原因は2つあって、①見ていた周波数が高すぎた（5〜15kHzは圧縮音源ではほとんど音が入っていない）、②左の低音が大きい曲では、右のバーの天井が曲全体の音量に押さえられていたことです。今回、見る範囲を、ベース・ボーカル・ギター・スネア・ハイハットが詰まった60Hz〜6kHzに寄せ、右へ行くほど最大12dB持ち上げる補正と、各バーが自分の帯域の音量で伸び縮みする比率を85%まで強めました。これで低音が強い曲でも右のバーがしっかり動きます（計算上、右端のバーは0.10→0.79、5本目は0.55→0.91）。高さ26dp・60fpsのなめらかさ・無音時の丸いドット・ジャケット拡大はそのままです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1H6H12MWwLSkpMFnZjFBQII689PZBQnu9&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1H6H12MWwLSkpMFnZjFBQII689PZBQnu9/view?usp=drivesdk",
+          "fileId": "1H6H12MWwLSkpMFnZjFBQII689PZBQnu9",
+          "sha256": "245b51b8b80d28e1e9e04543d91b7e73e00779bd067e01d53c42a885ae1b6f76"
+        },
         {
           "versionName": "1.5.7",
           "versionCode": 52,
@@ -726,8 +738,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.5.5",
-      "versionCode": 50
+      "versionName": "1.5.8",
+      "versionCode": 53
     },
     {
       "id": "raildia",
