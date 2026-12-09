@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:48:30+09:00",
+  "updatedAt": "2026-12-09T17:13:44+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.5",
-      "latestVersionCode": 59,
-      "fileName": "ChargeClock-v1.6.5.apk",
-      "sizeBytes": 1942629,
-      "sha256": "8336fd09067dc7f1a6fed3b9d0c13b1453d88f76e54f3864dacb989bcf029883",
-      "updatedAt": "2026-12-09T16:48:30+09:00",
-      "releaseNotes": "邦楽でローマ字だけの歌詞が表示される問題を修正しました。①曲名に日本語を含む邦楽は、歌詞本文にひらがな・カタカナが1文字も無いもの（ローマ字・英訳・漢字だけの中国語訳詞）を不採用にし、LRCLIBの検索で日本語の歌詞を選び直します（例: 千本桜は直引きがローマ字でも、検索の日本語版を表示）。②曲名が英語でもアーティスト名が日本語の曲（英題のJ-POP）は全拒否せず、検索に日本語の候補があればそちらを優先し、無ければ元の歌詞を使います。③洋楽は制限せず、英語・韓国語などをそのまま表示します。④すでにキャッシュに残っているローマ字の歌詞も、読み出し時に判定して自動で取り直します。⑤LRC.RED・AMLL・NetEaseにも同じ判定をかけます。⑥設定の「歌詞取得の診断」に「ローマ字のみのため不採用」「ローマ字のみ N件を除外」と出ます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY/view?usp=drivesdk",
+      "latestVersionName": "1.6.6",
+      "latestVersionCode": 60,
+      "fileName": "ChargeClock-v1.6.6.apk",
+      "sizeBytes": 1942625,
+      "sha256": "e122ffd5b20288cb644152c4a6380ff562b4e3f1e8f3ca2eb28c8eb4e7f26697",
+      "updatedAt": "2026-12-09T17:13:44+09:00",
+      "releaseNotes": "歌詞をApple Musicのように、なめらかに光が流れる表示にしました。①歌詞の行を、単語ごとに分けた別々の文字ではなく1本の文章として組むようにしたので、文字の間隔や折り返しが崩れず、色の変わり目の境目も見えません。②歌い終わった部分は、文字の上を光がスーッと流れるように左から右へ連続して白くなります（境目は30dpで柔らかくぼかし、日本語の文節も1文字ずつ均等に進みます）。③再生中は約60fpsで位置を進めて描画だけを更新するので、時計・シークバー・通知の更新周期や電池への負担は変わりません。④設定の「見た目・表示」を「デザイン・時計」「音楽・ビジュアライザー」「歌詞」の3つに分け、探しやすくしました。⑤歌詞の提供元の並び替えは、矢印ボタンではなく各行の左端の≡を長押しして上下にドラッグする方式に変えました（入れ替わると軽く振動し、指を離すと保存されます）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.6",
+          "versionCode": 60,
+          "fileName": "ChargeClock-v1.6.6.apk",
+          "sizeBytes": 1942625,
+          "updatedAt": "2026-12-09T17:13:44+09:00",
+          "releaseNotes": "歌詞をApple Musicのように、なめらかに光が流れる表示にしました。①歌詞の行を、単語ごとに分けた別々の文字ではなく1本の文章として組むようにしたので、文字の間隔や折り返しが崩れず、色の変わり目の境目も見えません。②歌い終わった部分は、文字の上を光がスーッと流れるように左から右へ連続して白くなります（境目は30dpで柔らかくぼかし、日本語の文節も1文字ずつ均等に進みます）。③再生中は約60fpsで位置を進めて描画だけを更新するので、時計・シークバー・通知の更新周期や電池への負担は変わりません。④設定の「見た目・表示」を「デザイン・時計」「音楽・ビジュアライザー」「歌詞」の3つに分け、探しやすくしました。⑤歌詞の提供元の並び替えは、矢印ボタンではなく各行の左端の≡を長押しして上下にドラッグする方式に変えました（入れ替わると軽く振動し、指を離すと保存されます）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc/view?usp=drivesdk",
+          "fileId": "1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc",
+          "sha256": "e122ffd5b20288cb644152c4a6380ff562b4e3f1e8f3ca2eb28c8eb4e7f26697"
+        },
         {
           "versionName": "1.6.5",
           "versionCode": 59,
