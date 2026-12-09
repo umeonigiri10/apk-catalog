@@ -137,11 +137,11 @@
       "latestVersionCode": 60,
       "fileName": "ChargeClock-v1.6.6.apk",
       "sizeBytes": 1942625,
-      "sha256": "e122ffd5b20288cb644152c4a6380ff562b4e3f1e8f3ca2eb28c8eb4e7f26697",
+      "sha256": "c4cac31f9343c470272e3519c66879062960ea87859173df047987b1d3d9fe4d",
       "updatedAt": "2026-12-09T17:13:44+09:00",
       "releaseNotes": "歌詞をApple Musicのように、なめらかに光が流れる表示にしました。①歌詞の行を、単語ごとに分けた別々の文字ではなく1本の文章として組むようにしたので、文字の間隔や折り返しが崩れず、色の変わり目の境目も見えません。②歌い終わった部分は、文字の上を光がスーッと流れるように左から右へ連続して白くなります（境目は30dpで柔らかくぼかし、日本語の文節も1文字ずつ均等に進みます）。③再生中は約60fpsで位置を進めて描画だけを更新するので、時計・シークバー・通知の更新周期や電池への負担は変わりません。④設定の「見た目・表示」を「デザイン・時計」「音楽・ビジュアライザー」「歌詞」の3つに分け、探しやすくしました。⑤歌詞の提供元の並び替えは、矢印ボタンではなく各行の左端の≡を長押しして上下にドラッグする方式に変えました（入れ替わると軽く振動し、指を離すと保存されます）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -151,10 +151,10 @@
           "sizeBytes": 1942625,
           "updatedAt": "2026-12-09T17:13:44+09:00",
           "releaseNotes": "歌詞をApple Musicのように、なめらかに光が流れる表示にしました。①歌詞の行を、単語ごとに分けた別々の文字ではなく1本の文章として組むようにしたので、文字の間隔や折り返しが崩れず、色の変わり目の境目も見えません。②歌い終わった部分は、文字の上を光がスーッと流れるように左から右へ連続して白くなります（境目は30dpで柔らかくぼかし、日本語の文節も1文字ずつ均等に進みます）。③再生中は約60fpsで位置を進めて描画だけを更新するので、時計・シークバー・通知の更新周期や電池への負担は変わりません。④設定の「見た目・表示」を「デザイン・時計」「音楽・ビジュアライザー」「歌詞」の3つに分け、探しやすくしました。⑤歌詞の提供元の並び替えは、矢印ボタンではなく各行の左端の≡を長押しして上下にドラッグする方式に変えました（入れ替わると軽く振動し、指を離すと保存されます）。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc/view?usp=drivesdk",
-          "fileId": "1Y65-vzCjsm5XznNtpUxNFjVj9xqPw3Hc",
-          "sha256": "e122ffd5b20288cb644152c4a6380ff562b4e3f1e8f3ca2eb28c8eb4e7f26697"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx/view?usp=drivesdk",
+          "fileId": "1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx",
+          "sha256": "c4cac31f9343c470272e3519c66879062960ea87859173df047987b1d3d9fe4d"
         },
         {
           "versionName": "1.6.5",
