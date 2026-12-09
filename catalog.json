@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:40:00+09:00",
+  "updatedAt": "2026-12-09T16:48:30+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,28 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.4",
-      "latestVersionCode": 58,
-      "fileName": "ChargeClock-v1.6.4.apk",
+      "latestVersionName": "1.6.5",
+      "latestVersionCode": 59,
+      "fileName": "ChargeClock-v1.6.5.apk",
       "sizeBytes": 1942629,
-      "sha256": "4ffdce133816eb0ee4a76e6d2c610bee14754a5a04c6e08434b4de33dc9d32c1",
-      "updatedAt": "2026-12-09T16:40:00+09:00",
-      "releaseNotes": "歌詞の提供元に4つ目「AMLL」を追加しました。①AMLL TTML DB（amll.dev）はApple Music形式（TTML）の歌詞データベースで、日本語のアニソン・ボーカロイド・邦楽のカバーが厚く、lrc.redやLRCLIBに無い曲でも1文字ずつのタイミングでカラオケ表示できます。検索は曲名＋アーティストで行い、曲名の一致度が高い候補を上位3件まで順に試します（アーティスト付きで0件ならアーティスト無しでも再検索）。②AMLLの歌詞は行の中に中国語の訳詞とローマ字のよみが並んで返ってくるため、それらは読み飛ばして日本語の歌詞だけを表示します（間奏のバックコーラスは今までどおり同じ行に表示）。③NetEase Cloud Musicは、検索の1位が「歌詞未収録」や空でもすぐ諦めず、上位3件まで順に試して最初に同期歌詞（単語同期YRC→行同期LRC）が取れたものを採用するようにしました。④既存の設定は自動で引き継ぎ、AMLLはLRC.REDの次に入ってONで使えます（自分でOFFにすればそのまま）。⑤設定の「歌詞取得の診断」に、AMLLの検索結果・採用したID・TTMLの行数と単語数・候補ごとのスキップ理由も出ます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1a1v7w4CHClhKkjnyhrWdW23fwItrzXne&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1a1v7w4CHClhKkjnyhrWdW23fwItrzXne/view?usp=drivesdk",
+      "sha256": "8336fd09067dc7f1a6fed3b9d0c13b1453d88f76e54f3864dacb989bcf029883",
+      "updatedAt": "2026-12-09T16:48:30+09:00",
+      "releaseNotes": "邦楽でローマ字だけの歌詞が表示される問題を修正しました。①曲名に日本語を含む邦楽は、歌詞本文にひらがな・カタカナが1文字も無いもの（ローマ字・英訳・漢字だけの中国語訳詞）を不採用にし、LRCLIBの検索で日本語の歌詞を選び直します（例: 千本桜は直引きがローマ字でも、検索の日本語版を表示）。②曲名が英語でもアーティスト名が日本語の曲（英題のJ-POP）は全拒否せず、検索に日本語の候補があればそちらを優先し、無ければ元の歌詞を使います。③洋楽は制限せず、英語・韓国語などをそのまま表示します。④すでにキャッシュに残っているローマ字の歌詞も、読み出し時に判定して自動で取り直します。⑤LRC.RED・AMLL・NetEaseにも同じ判定をかけます。⑥設定の「歌詞取得の診断」に「ローマ字のみのため不採用」「ローマ字のみ N件を除外」と出ます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.5",
+          "versionCode": 59,
+          "fileName": "ChargeClock-v1.6.5.apk",
+          "sizeBytes": 1942629,
+          "updatedAt": "2026-12-09T16:48:30+09:00",
+          "releaseNotes": "邦楽でローマ字だけの歌詞が表示される問題を修正しました。①曲名に日本語を含む邦楽は、歌詞本文にひらがな・カタカナが1文字も無いもの（ローマ字・英訳・漢字だけの中国語訳詞）を不採用にし、LRCLIBの検索で日本語の歌詞を選び直します（例: 千本桜は直引きがローマ字でも、検索の日本語版を表示）。②曲名が英語でもアーティスト名が日本語の曲（英題のJ-POP）は全拒否せず、検索に日本語の候補があればそちらを優先し、無ければ元の歌詞を使います。③洋楽は制限せず、英語・韓国語などをそのまま表示します。④すでにキャッシュに残っているローマ字の歌詞も、読み出し時に判定して自動で取り直します。⑤LRC.RED・AMLL・NetEaseにも同じ判定をかけます。⑥設定の「歌詞取得の診断」に「ローマ字のみのため不採用」「ローマ字のみ N件を除外」と出ます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY/view?usp=drivesdk",
+          "fileId": "1Iq9UIu1wiEjSUMztonAh5QdfJaNCCRsY"
+        },
         {
           "versionName": "1.6.4",
           "versionCode": 58,
@@ -798,8 +809,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.6.4",
-      "versionCode": 58
+      "versionName": "1.6.5",
+      "versionCode": 59
     },
     {
       "id": "raildia",
