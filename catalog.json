@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:02:39+09:00",
+  "updatedAt": "2026-12-10T08:12:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.10",
-      "latestVersionCode": 64,
-      "fileName": "ChargeClock-v1.6.10.apk",
-      "sizeBytes": 1959045,
-      "sha256": "ada963b202f60a4b2b9f8ce7340d5952ae6f91ecaeb27810523ca9364db4386b",
-      "updatedAt": "2026-12-10T07:02:39+09:00",
-      "releaseNotes": "中央揃えの歌詞が左に寄ってしまう問題を直しました。カラオケ方式の歌詞（文字の色が順に変わる表示）で、画面の中央に来るはずの行が左端に寄り、行の頭の文字が少し切れていました。歌詞の行の幅を画面いっぱいで計算するようにしたので、中央揃えは左右の余白が同じになります（左揃えの設定は今までどおり左端のまま）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1nflOEalj-CsEmT6QDSZhVPflZkEapZQZ&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1nflOEalj-CsEmT6QDSZhVPflZkEapZQZ/view?usp=drivesdk",
+      "latestVersionName": "1.6.11",
+      "latestVersionCode": 65,
+      "fileName": "ChargeClock-v1.6.11.apk",
+      "sizeBytes": 1959053,
+      "sha256": "1e7e8d268034d18615f52f6b54fc4975959b0585ceb7010d58cab72cf444d9a2",
+      "updatedAt": "2026-12-10T08:12:00+09:00",
+      "releaseNotes": "歌詞まわりを3つ直しました。①「謎に暗いままになるときがある」を直しました。カラオケ歌詞の色を進める位置が、曲の切り替えやシークの直後に曲の頭（0秒）のまま残ることがあり、その行が最後まで薄暗いままになっていました。色を描くたびに時計から位置を計算し直し、万一ずれても「いま出している行」の範囲の位置で描き直すので、暗いまま固まりません。②長い行の左右が少し切れる問題を直しました。歌詞を左右に広げていたぶんが画面からはみ出して、行の頭と末尾の文字が欠けていたので、広げるのをやめて左右に余白を残すようにしました。③「この歌詞だけタイミングがズレる」曲のために、曲ごとのタイミング調整を追加しました。設定の「歌詞」に「この曲のタイミング調整」が出て、再生中の曲だけを-2.00秒〜+2.00秒（0.05秒刻み）で調整でき、曲名とアーティスト名で覚えておくので次に再生したときも自動で効きます。まだ設定していない曲は今までの共通の値（+0.20秒）を使い、「共通に戻す」で個別の設定を消せます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.11",
+          "versionCode": 65,
+          "fileName": "ChargeClock-v1.6.11.apk",
+          "sizeBytes": 1959053,
+          "updatedAt": "2026-12-10T08:12:00+09:00",
+          "releaseNotes": "歌詞まわりを3つ直しました。①「謎に暗いままになるときがある」を直しました。カラオケ歌詞の色を進める位置が、曲の切り替えやシークの直後に曲の頭（0秒）のまま残ることがあり、その行が最後まで薄暗いままになっていました。色を描くたびに時計から位置を計算し直し、万一ずれても「いま出している行」の範囲の位置で描き直すので、暗いまま固まりません。②長い行の左右が少し切れる問題を直しました。歌詞を左右に広げていたぶんが画面からはみ出して、行の頭と末尾の文字が欠けていたので、広げるのをやめて左右に余白を残すようにしました。③「この歌詞だけタイミングがズレる」曲のために、曲ごとのタイミング調整を追加しました。設定の「歌詞」に「この曲のタイミング調整」が出て、再生中の曲だけを-2.00秒〜+2.00秒（0.05秒刻み）で調整でき、曲名とアーティスト名で覚えておくので次に再生したときも自動で効きます。まだ設定していない曲は今までの共通の値（+0.20秒）を使い、「共通に戻す」で個別の設定を消せます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN/view?usp=drivesdk",
+          "fileId": "1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN",
+          "sha256": "1e7e8d268034d18615f52f6b54fc4975959b0585ceb7010d58cab72cf444d9a2"
+        },
         {
           "versionName": "1.6.10",
           "versionCode": 64,
