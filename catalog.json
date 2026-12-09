@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:13:44+09:00",
+  "updatedAt": "2026-12-09T17:45:20+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.6",
-      "latestVersionCode": 60,
-      "fileName": "ChargeClock-v1.6.6.apk",
-      "sizeBytes": 1942625,
-      "sha256": "c4cac31f9343c470272e3519c66879062960ea87859173df047987b1d3d9fe4d",
-      "updatedAt": "2026-12-09T17:13:44+09:00",
-      "releaseNotes": "歌詞をApple Musicのように、なめらかに光が流れる表示にしました。①歌詞の行を、単語ごとに分けた別々の文字ではなく1本の文章として組むようにしたので、文字の間隔や折り返しが崩れず、色の変わり目の境目も見えません。②歌い終わった部分は、文字の上を光がスーッと流れるように左から右へ連続して白くなります（境目は30dpで柔らかくぼかし、日本語の文節も1文字ずつ均等に進みます）。③再生中は約60fpsで位置を進めて描画だけを更新するので、時計・シークバー・通知の更新周期や電池への負担は変わりません。④設定の「見た目・表示」を「デザイン・時計」「音楽・ビジュアライザー」「歌詞」の3つに分け、探しやすくしました。⑤歌詞の提供元の並び替えは、矢印ボタンではなく各行の左端の≡を長押しして上下にドラッグする方式に変えました（入れ替わると軽く振動し、指を離すと保存されます）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ca8FlNabzXQXJ4sj-dG9qIeYXEmz6Znx/view?usp=drivesdk",
+      "latestVersionName": "1.6.7",
+      "latestVersionCode": 61,
+      "fileName": "ChargeClock-v1.6.7.apk",
+      "sizeBytes": 1959041,
+      "sha256": "5fcafa87fd6ed705754d76a4f269e99964a3d2be9bcac1ddeb5fec492ad1d4a8",
+      "updatedAt": "2026-12-09T17:45:20+09:00",
+      "releaseNotes": "歌詞を取得している間の表示と、歌詞が無いときの提供元表示を整え、戻るアニメーションを追加しました。①歌詞を取りに行っている間は、歌詞が出る位置に控えめな「歌詞取得中…」を表示します（前後の行と同じ大きさ・色で、高さも確保するので、歌詞が届いても画面がガタつきません）。②歌詞が無い曲・インスト曲・通信に失敗した曲・取得中の間は「Lyrics by lrc.red」などの提供元表示を出しません（前の曲のクレジットが残らないようにしました）。③プレビューと設定の行き来に、フェード＋控えめな拡大縮小のアニメーションを付けました。④設定のカテゴリーを開いた状態から端をスワイプすると、指の動きに合わせて画面が少し縮み、離すと設定トップへ戻ります（途中でやめるとバネで元に戻ります）。プレビューからも端スワイプで設定へ戻れるようになりました。⑤歌詞の提供元の並び替えがガクガクする問題を直しました。ドラッグ中は一覧の順番を書き換えず、つかんだ行は指に遅れず追従し、ほかの行は行き先へ滑らかに移動します。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.7",
+          "versionCode": 61,
+          "fileName": "ChargeClock-v1.6.7.apk",
+          "sizeBytes": 1959041,
+          "updatedAt": "2026-12-09T17:45:20+09:00",
+          "releaseNotes": "歌詞を取得している間の表示と、歌詞が無いときの提供元表示を整え、戻るアニメーションを追加しました。①歌詞を取りに行っている間は、歌詞が出る位置に控えめな「歌詞取得中…」を表示します（前後の行と同じ大きさ・色で、高さも確保するので、歌詞が届いても画面がガタつきません）。②歌詞が無い曲・インスト曲・通信に失敗した曲・取得中の間は「Lyrics by lrc.red」などの提供元表示を出しません（前の曲のクレジットが残らないようにしました）。③プレビューと設定の行き来に、フェード＋控えめな拡大縮小のアニメーションを付けました。④設定のカテゴリーを開いた状態から端をスワイプすると、指の動きに合わせて画面が少し縮み、離すと設定トップへ戻ります（途中でやめるとバネで元に戻ります）。プレビューからも端スワイプで設定へ戻れるようになりました。⑤歌詞の提供元の並び替えがガクガクする問題を直しました。ドラッグ中は一覧の順番を書き換えず、つかんだ行は指に遅れず追従し、ほかの行は行き先へ滑らかに移動します。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e/view?usp=drivesdk",
+          "fileId": "1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e",
+          "sha256": "5fcafa87fd6ed705754d76a4f269e99964a3d2be9bcac1ddeb5fec492ad1d4a8"
+        },
         {
           "versionName": "1.6.6",
           "versionCode": 60,
@@ -821,8 +833,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.6.5",
-      "versionCode": 59
+      "versionName": "1.6.7",
+      "versionCode": 61
     },
     {
       "id": "raildia",
