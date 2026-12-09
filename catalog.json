@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:07:15+09:00",
+  "updatedAt": "2026-12-09T16:40:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.3",
-      "latestVersionCode": 57,
-      "fileName": "ChargeClock-v1.6.3.apk",
+      "latestVersionName": "1.6.4",
+      "latestVersionCode": 58,
+      "fileName": "ChargeClock-v1.6.4.apk",
       "sizeBytes": 1942629,
-      "sha256": "0779c8116d69f8160751d1417bfa25c87152be8d32d124b7386f641979a49fc1",
-      "updatedAt": "2026-12-09T16:07:15+09:00",
-      "releaseNotes": "歌詞のカラオケ表示を1文字ずつにしました。①これまでは歌詞の色が「無様に」「怖くな」のような文節のかたまりごとに一気に変わっていて、その境目が不自然に切れて見えていました。日本語の歌詞を1文字ずつに分けて、歌うタイミングを文字数で均等に割り当てるので、1文字ずつ左から塗りつぶされていきます。②英単語は1文字ずつにバラさず、単語のまま残します（英語の曲は今までどおりの見え方）。空白だけの切れ目は作らないので、文字の間に変な隙間は出ません。③1文字になると塗りつぶしの幅が狭く、境目がパキッと切れて見えたため、ぼかし幅を文字数に応じて広げました（1〜2文字は文字幅の約30%、長い英単語は約12%）。歌詞のキャッシュはそのまま使えるので、一度取得した曲はすぐに新しい表示になります。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Rfx2CUpf9HA9fqhgPunIxZMjyeNsWs5p&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Rfx2CUpf9HA9fqhgPunIxZMjyeNsWs5p/view?usp=drivesdk",
+      "sha256": "4ffdce133816eb0ee4a76e6d2c610bee14754a5a04c6e08434b4de33dc9d32c1",
+      "updatedAt": "2026-12-09T16:40:00+09:00",
+      "releaseNotes": "歌詞の提供元に4つ目「AMLL」を追加しました。①AMLL TTML DB（amll.dev）はApple Music形式（TTML）の歌詞データベースで、日本語のアニソン・ボーカロイド・邦楽のカバーが厚く、lrc.redやLRCLIBに無い曲でも1文字ずつのタイミングでカラオケ表示できます。検索は曲名＋アーティストで行い、曲名の一致度が高い候補を上位3件まで順に試します（アーティスト付きで0件ならアーティスト無しでも再検索）。②AMLLの歌詞は行の中に中国語の訳詞とローマ字のよみが並んで返ってくるため、それらは読み飛ばして日本語の歌詞だけを表示します（間奏のバックコーラスは今までどおり同じ行に表示）。③NetEase Cloud Musicは、検索の1位が「歌詞未収録」や空でもすぐ諦めず、上位3件まで順に試して最初に同期歌詞（単語同期YRC→行同期LRC）が取れたものを採用するようにしました。④既存の設定は自動で引き継ぎ、AMLLはLRC.REDの次に入ってONで使えます（自分でOFFにすればそのまま）。⑤設定の「歌詞取得の診断」に、AMLLの検索結果・採用したID・TTMLの行数と単語数・候補ごとのスキップ理由も出ます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1a1v7w4CHClhKkjnyhrWdW23fwItrzXne&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1a1v7w4CHClhKkjnyhrWdW23fwItrzXne/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.4",
+          "versionCode": 58,
+          "fileName": "ChargeClock-v1.6.4.apk",
+          "sizeBytes": 1942629,
+          "updatedAt": "2026-12-09T16:40:00+09:00",
+          "releaseNotes": "歌詞の提供元に4つ目「AMLL」を追加しました。①AMLL TTML DB（amll.dev）はApple Music形式（TTML）の歌詞データベースで、日本語のアニソン・ボーカロイド・邦楽のカバーが厚く、lrc.redやLRCLIBに無い曲でも1文字ずつのタイミングでカラオケ表示できます。検索は曲名＋アーティストで行い、曲名の一致度が高い候補を上位3件まで順に試します（アーティスト付きで0件ならアーティスト無しでも再検索）。②AMLLの歌詞は行の中に中国語の訳詞とローマ字のよみが並んで返ってくるため、それらは読み飛ばして日本語の歌詞だけを表示します（間奏のバックコーラスは今までどおり同じ行に表示）。③NetEase Cloud Musicは、検索の1位が「歌詞未収録」や空でもすぐ諦めず、上位3件まで順に試して最初に同期歌詞（単語同期YRC→行同期LRC）が取れたものを採用するようにしました。④既存の設定は自動で引き継ぎ、AMLLはLRC.REDの次に入ってONで使えます（自分でOFFにすればそのまま）。⑤設定の「歌詞取得の診断」に、AMLLの検索結果・採用したID・TTMLの行数と単語数・候補ごとのスキップ理由も出ます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1a1v7w4CHClhKkjnyhrWdW23fwItrzXne&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1a1v7w4CHClhKkjnyhrWdW23fwItrzXne/view?usp=drivesdk",
+          "fileId": "1a1v7w4CHClhKkjnyhrWdW23fwItrzXne",
+          "sha256": "4ffdce133816eb0ee4a76e6d2c610bee14754a5a04c6e08434b4de33dc9d32c1"
+        },
         {
           "versionName": "1.6.3",
           "versionCode": 57,
@@ -786,8 +798,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.6.3",
-      "versionCode": 57
+      "versionName": "1.6.4",
+      "versionCode": 58
     },
     {
       "id": "raildia",
