@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:45:20+09:00",
+  "updatedAt": "2026-12-09T17:50:48+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -137,11 +137,11 @@
       "latestVersionCode": 61,
       "fileName": "ChargeClock-v1.6.7.apk",
       "sizeBytes": 1959041,
-      "sha256": "5fcafa87fd6ed705754d76a4f269e99964a3d2be9bcac1ddeb5fec492ad1d4a8",
-      "updatedAt": "2026-12-09T17:45:20+09:00",
+      "sha256": "49c50fb321ef00e6fff253c6e0c882c3c2d89c0a0be6c0a6020b90212093b064",
+      "updatedAt": "2026-12-09T17:50:48+09:00",
       "releaseNotes": "歌詞を取得している間の表示と、歌詞が無いときの提供元表示を整え、戻るアニメーションを追加しました。①歌詞を取りに行っている間は、歌詞が出る位置に控えめな「歌詞取得中…」を表示します（前後の行と同じ大きさ・色で、高さも確保するので、歌詞が届いても画面がガタつきません）。②歌詞が無い曲・インスト曲・通信に失敗した曲・取得中の間は「Lyrics by lrc.red」などの提供元表示を出しません（前の曲のクレジットが残らないようにしました）。③プレビューと設定の行き来に、フェード＋控えめな拡大縮小のアニメーションを付けました。④設定のカテゴリーを開いた状態から端をスワイプすると、指の動きに合わせて画面が少し縮み、離すと設定トップへ戻ります（途中でやめるとバネで元に戻ります）。プレビューからも端スワイプで設定へ戻れるようになりました。⑤歌詞の提供元の並び替えがガクガクする問題を直しました。ドラッグ中は一覧の順番を書き換えず、つかんだ行は指に遅れず追従し、ほかの行は行き先へ滑らかに移動します。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=118SPuMWbvsUQVqwWnjN6z_HvtLxrIpbe&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/118SPuMWbvsUQVqwWnjN6z_HvtLxrIpbe/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -149,12 +149,12 @@
           "versionCode": 61,
           "fileName": "ChargeClock-v1.6.7.apk",
           "sizeBytes": 1959041,
-          "updatedAt": "2026-12-09T17:45:20+09:00",
+          "updatedAt": "2026-12-09T17:50:48+09:00",
           "releaseNotes": "歌詞を取得している間の表示と、歌詞が無いときの提供元表示を整え、戻るアニメーションを追加しました。①歌詞を取りに行っている間は、歌詞が出る位置に控えめな「歌詞取得中…」を表示します（前後の行と同じ大きさ・色で、高さも確保するので、歌詞が届いても画面がガタつきません）。②歌詞が無い曲・インスト曲・通信に失敗した曲・取得中の間は「Lyrics by lrc.red」などの提供元表示を出しません（前の曲のクレジットが残らないようにしました）。③プレビューと設定の行き来に、フェード＋控えめな拡大縮小のアニメーションを付けました。④設定のカテゴリーを開いた状態から端をスワイプすると、指の動きに合わせて画面が少し縮み、離すと設定トップへ戻ります（途中でやめるとバネで元に戻ります）。プレビューからも端スワイプで設定へ戻れるようになりました。⑤歌詞の提供元の並び替えがガクガクする問題を直しました。ドラッグ中は一覧の順番を書き換えず、つかんだ行は指に遅れず追従し、ほかの行は行き先へ滑らかに移動します。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e/view?usp=drivesdk",
-          "fileId": "1En4gPNYGBijeUjps-3-q6cWF-EHAxF2e",
-          "sha256": "5fcafa87fd6ed705754d76a4f269e99964a3d2be9bcac1ddeb5fec492ad1d4a8"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=118SPuMWbvsUQVqwWnjN6z_HvtLxrIpbe&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/118SPuMWbvsUQVqwWnjN6z_HvtLxrIpbe/view?usp=drivesdk",
+          "fileId": "118SPuMWbvsUQVqwWnjN6z_HvtLxrIpbe",
+          "sha256": "49c50fb321ef00e6fff253c6e0c882c3c2d89c0a0be6c0a6020b90212093b064"
         },
         {
           "versionName": "1.6.6",
