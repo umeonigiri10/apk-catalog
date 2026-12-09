@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:45:00+09:00",
+  "updatedAt": "2026-12-09T14:55:46+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.1",
-      "latestVersionCode": 55,
-      "fileName": "ChargeClock-v1.6.1.apk",
-      "sizeBytes": 1926245,
-      "sha256": "f36fb22e5feb833487e523dbbfd1a7d83ca358af7c35322010aaa16ddd9e9210",
-      "updatedAt": "2026-12-09T07:45:00+09:00",
-      "releaseNotes": "歌詞が取れないときに、どこで止まっているかが分かる「歌詞取得の診断」を追加しました。設定「見た目・表示」→「歌詞の表示設定」の一番下（提供元の優先順位の下）に、直近5回ぶんの歌詞検索の記録が出ます。最後に検索した曲（曲名・アーティスト・長さ）と時刻、キャッシュから出したか新しく通信したか、最終結果（採用した提供元と行数、または未取得の理由）に加えて、LRC.RED・NetEase Cloud Music・LRCLIB それぞれについて「検索 HTTP 200 (候補 12件) → 採用: JPP301900716 → TTML HTTP 200 (56行, 単語346)」のように途中経過を1〜2行で表示します。通信できなかったときは UnknownHostException や SocketTimeoutException など例外の名前も出るので、オフライン・ブロック・タイムアウトの切り分けができます。試していない提供元も「スキップ（設定OFF）」「スキップ（前の提供元で採用）」「キャッシュから表示（今回の通信なし）」と理由を出すので、設定の取りこぼしも分かります。本番のスクリーンセーバーでもプレビューでも同じ記録が残り、「記録を消す」で消せます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=123fOUrohMVZUXt53CnqyeDiO4aKR1qsC&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/123fOUrohMVZUXt53CnqyeDiO4aKR1qsC/view?usp=drivesdk",
+      "latestVersionName": "1.6.2",
+      "latestVersionCode": 56,
+      "fileName": "ChargeClock-v1.6.2.apk",
+      "sizeBytes": 1942629,
+      "sha256": "70362a9433b785f38955faa96fc851a3f37eb26c056b403bca77d26648a22beb",
+      "updatedAt": "2026-12-09T14:55:46+09:00",
+      "releaseNotes": "歌詞をカラオケらしく、なめらかにしました。①これまで歌詞の位置は0.25秒ごとにしか進んでおらず、単語の色もまとめて変わるだけだったので、1秒に何度もガクッと進んで見えていました。歌詞の行だけを画面のリフレッシュ（約60fps）に合わせて動かすようにしたので、単語の切り替わりが滑らかになります（時計・シークバー・通知の更新は今までどおりで、電池への負担もほぼ変わりません）。②歌い終わった単語は、文字全体が一気に明るくなるのではなく、左から右へ塗りつぶされていきます（Apple Music やカラオケと同じ見え方。境目は単語の幅の約10%でぼかしています）。まだ歌っていない単語は少しだけ薄くして、歌った部分との差がはっきり分かるようにしました。③いま歌っている単語だけ、わずかに上へ浮き上がって少し大きくなります（1.5dp・3%）。単語の切り替わりでは段差なく戻るので、ちらつきません。単語ごとのタイミングを持つ歌詞（lrc.red・NetEase）の曲で効きます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1OWGJ0m7bwGu5_1ex_Nm93QFtRdaomtrS&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1OWGJ0m7bwGu5_1ex_Nm93QFtRdaomtrS/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.2",
+          "versionCode": 56,
+          "fileName": "ChargeClock-v1.6.2.apk",
+          "sizeBytes": 1942629,
+          "updatedAt": "2026-12-09T14:55:46+09:00",
+          "releaseNotes": "歌詞をカラオケらしく、なめらかにしました。①これまで歌詞の位置は0.25秒ごとにしか進んでおらず、単語の色もまとめて変わるだけだったので、1秒に何度もガクッと進んで見えていました。歌詞の行だけを画面のリフレッシュ（約60fps）に合わせて動かすようにしたので、単語の切り替わりが滑らかになります（時計・シークバー・通知の更新は今までどおりで、電池への負担もほぼ変わりません）。②歌い終わった単語は、文字全体が一気に明るくなるのではなく、左から右へ塗りつぶされていきます（Apple Music やカラオケと同じ見え方。境目は単語の幅の約10%でぼかしています）。まだ歌っていない単語は少しだけ薄くして、歌った部分との差がはっきり分かるようにしました。③いま歌っている単語だけ、わずかに上へ浮き上がって少し大きくなります（1.5dp・3%）。単語の切り替わりでは段差なく戻るので、ちらつきません。単語ごとのタイミングを持つ歌詞（lrc.red・NetEase）の曲で効きます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1OWGJ0m7bwGu5_1ex_Nm93QFtRdaomtrS&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1OWGJ0m7bwGu5_1ex_Nm93QFtRdaomtrS/view?usp=drivesdk",
+          "fileId": "1OWGJ0m7bwGu5_1ex_Nm93QFtRdaomtrS",
+          "sha256": "70362a9433b785f38955faa96fc851a3f37eb26c056b403bca77d26648a22beb"
+        },
         {
           "versionName": "1.6.1",
           "versionCode": 55,
