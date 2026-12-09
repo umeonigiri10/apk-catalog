@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:16:45+09:00",
+  "updatedAt": "2026-12-10T06:39:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.8",
-      "latestVersionCode": 62,
-      "fileName": "ChargeClock-v1.6.8.apk",
-      "sizeBytes": 1959045,
-      "sha256": "5ead052d93c9241c271f12d83454820c426fc864ad125f624fdd7851fdd86917",
-      "updatedAt": "2026-12-09T18:16:45+09:00",
-      "releaseNotes": "歌詞まわりを3点直しました。①歌詞が無い曲に切り替えたとき、歌詞を取得し終わったあとに前の曲の歌詞が一瞬出ていたのを直しました（取得中は「歌詞取得中…」の表示のまま閉じるので、別の曲の歌詞は現れません）。②「Lyrics by 〜」の提供元を、曲名と同じ行から歌手名と同じ行の右端へ移しました。曲名は1行目を横幅いっぱいに使えるので、長い曲名が読みやすくなります。③カラオケ方式の歌詞で、色が変わった部分がほんの少し（約1.5dp）上へ浮き上がるようにしました。行は1本の文章のままなので、文字の間隔や折り返しは崩れません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1eY0XCdo3RYP3gi6bvI9MQoeYoTFJyEeg&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1eY0XCdo3RYP3gi6bvI9MQoeYoTFJyEeg/view?usp=drivesdk",
+      "latestVersionName": "1.6.9",
+      "latestVersionCode": 63,
+      "fileName": "ChargeClock-v1.6.9.apk",
+      "sizeBytes": 1959041,
+      "sha256": "3d3a739ec88a77800ba4e8c02aa10039f07409973a4c033671c4a98e8da926d8",
+      "updatedAt": "2026-12-10T06:39:00+09:00",
+      "releaseNotes": "歌詞の動きを2つ直しました。①カラオケ方式の歌詞で、色が変わった部分が上へずれるときの動きが「2段に切り替わる」ように見えてぎこちなかったのを、文字ごとに少しずつ持ち上がる動きに直しました（色の変わり目は今までどおり30dpのぼかしで滑らかです）。②歌詞のタイミングを曲より最大1秒ぶん早めたり遅らせたりできる「歌詞のタイミング調整」を、設定の「歌詞」カテゴリーに追加しました。0.05秒刻みのスライダーで、初期値は0.2秒早めます（シークバーや残り時間は変わりません）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1WacFJquXOTp34ARfdoDEqotXn2sydIHc&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1WacFJquXOTp34ARfdoDEqotXn2sydIHc/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.6.9",
+          "versionCode": 63,
+          "fileName": "ChargeClock-v1.6.9.apk",
+          "sizeBytes": 1959041,
+          "updatedAt": "2026-12-10T06:39:00+09:00",
+          "releaseNotes": "歌詞の動きを2つ直しました。①カラオケ方式の歌詞で、色が変わった部分が上へずれるときの動きが「2段に切り替わる」ように見えてぎこちなかったのを、文字ごとに少しずつ持ち上がる動きに直しました（色の変わり目は今までどおり30dpのぼかしで滑らかです）。②歌詞のタイミングを曲より最大1秒ぶん早めたり遅らせたりできる「歌詞のタイミング調整」を、設定の「歌詞」カテゴリーに追加しました。0.05秒刻みのスライダーで、初期値は0.2秒早めます（シークバーや残り時間は変わりません）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1WacFJquXOTp34ARfdoDEqotXn2sydIHc&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1WacFJquXOTp34ARfdoDEqotXn2sydIHc/view?usp=drivesdk",
+          "fileId": "1WacFJquXOTp34ARfdoDEqotXn2sydIHc",
+          "sha256": "3d3a739ec88a77800ba4e8c02aa10039f07409973a4c033671c4a98e8da926d8"
+        },
         {
           "versionName": "1.6.8",
           "versionCode": 62,
