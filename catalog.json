@@ -137,11 +137,11 @@
       "latestVersionCode": 69,
       "fileName": "ChargeClock-v1.7.3.apk",
       "sizeBytes": 2008197,
-      "sha256": "00bd944a927a9e294a8791618986e8677c6ad8a00e6252890b8164280f4578c3",
+      "sha256": "877bd734418b3ee7945e1d6540a2c5aed4596f30f640ee29b86aa3035b20e42b",
       "updatedAt": "2026-12-11T07:02:00+09:00",
       "releaseNotes": "プレーヤーモードの使い勝手を4点直しました。①画面全体を少し下げました。ヘッダー（閉じる・時刻・充電）がステータスバーやインカメラのすぐ際まで詰まっていたので、上端から中身までの余白を最低40dpにしています。②歌詞を左揃えにしたとき、どの段も左端がぴったり揃うようにしました。これまでは前後の行だけ中央を基準に縮んでいたため、下の段ほど字下げして見えていました。③音楽の操作バーをMaterial 3 1.5.0のExpressiveな見た目にしました。-10秒・前へ・次へ・タイミング調整が、ジャケットの色を薄く混ぜたトーナルな丸ボタンになり、押しているあいだだけ角丸四角に形が変わります（動きはこれまでどおり0.75倍速）。④歌詞のタイミング調整は、通知欄のスペースに被さるシートになりました。開いても歌詞や再生ボタンが押し縮められません。右上の⌄か、操作バーのボタンをもう一度押すと閉じます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1F1TCE540W7hNbiYnPCL8q--hK-204hLH&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1F1TCE540W7hNbiYnPCL8q--hK-204hLH/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -151,10 +151,10 @@
           "sizeBytes": 2008197,
           "updatedAt": "2026-12-11T07:02:00+09:00",
           "releaseNotes": "プレーヤーモードの使い勝手を4点直しました。①画面全体を少し下げました。ヘッダー（閉じる・時刻・充電）がステータスバーやインカメラのすぐ際まで詰まっていたので、上端から中身までの余白を最低40dpにしています。②歌詞を左揃えにしたとき、どの段も左端がぴったり揃うようにしました。これまでは前後の行だけ中央を基準に縮んでいたため、下の段ほど字下げして見えていました。③音楽の操作バーをMaterial 3 1.5.0のExpressiveな見た目にしました。-10秒・前へ・次へ・タイミング調整が、ジャケットの色を薄く混ぜたトーナルな丸ボタンになり、押しているあいだだけ角丸四角に形が変わります（動きはこれまでどおり0.75倍速）。④歌詞のタイミング調整は、通知欄のスペースに被さるシートになりました。開いても歌詞や再生ボタンが押し縮められません。右上の⌄か、操作バーのボタンをもう一度押すと閉じます。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1F1TCE540W7hNbiYnPCL8q--hK-204hLH&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1F1TCE540W7hNbiYnPCL8q--hK-204hLH/view?usp=drivesdk",
-          "fileId": "1F1TCE540W7hNbiYnPCL8q--hK-204hLH",
-          "sha256": "00bd944a927a9e294a8791618986e8677c6ad8a00e6252890b8164280f4578c3"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G/view?usp=drivesdk",
+          "fileId": "1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G",
+          "sha256": "877bd734418b3ee7945e1d6540a2c5aed4596f30f640ee29b86aa3035b20e42b"
         },
         {
           "versionName": "1.7.2",
