@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:02:00+09:00",
+  "updatedAt": "2026-12-11T07:55:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.3",
-      "latestVersionCode": 69,
-      "fileName": "ChargeClock-v1.7.3.apk",
+      "latestVersionName": "1.7.4",
+      "latestVersionCode": 70,
+      "fileName": "ChargeClock-v1.7.4.apk",
       "sizeBytes": 2008197,
-      "sha256": "877bd734418b3ee7945e1d6540a2c5aed4596f30f640ee29b86aa3035b20e42b",
-      "updatedAt": "2026-12-11T07:02:00+09:00",
-      "releaseNotes": "プレーヤーモードの使い勝手を4点直しました。①画面全体を少し下げました。ヘッダー（閉じる・時刻・充電）がステータスバーやインカメラのすぐ際まで詰まっていたので、上端から中身までの余白を最低40dpにしています。②歌詞を左揃えにしたとき、どの段も左端がぴったり揃うようにしました。これまでは前後の行だけ中央を基準に縮んでいたため、下の段ほど字下げして見えていました。③音楽の操作バーをMaterial 3 1.5.0のExpressiveな見た目にしました。-10秒・前へ・次へ・タイミング調整が、ジャケットの色を薄く混ぜたトーナルな丸ボタンになり、押しているあいだだけ角丸四角に形が変わります（動きはこれまでどおり0.75倍速）。④歌詞のタイミング調整は、通知欄のスペースに被さるシートになりました。開いても歌詞や再生ボタンが押し縮められません。右上の⌄か、操作バーのボタンをもう一度押すと閉じます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1jPdn2Mh7GYqQRWddAl-c-4DCm5BUgh_G/view?usp=drivesdk",
+      "sha256": "5b63d2235af4ac978c906970b19eed09d009cdf0e8029f942780a516d1ea58db",
+      "updatedAt": "2026-12-11T07:55:00+09:00",
+      "releaseNotes": "歌詞タブの見やすさを2点直しました。①いま歌っている行を、曲ヘッダーのすぐ下から少し下へ（34dp）ずらしました。これまでは上過ぎて、さらに画面上端のフェードにもかかって薄く見えていたので、フェードを抜けた位置に置いています。②「・・・」が出たり消えたりするとき、ガクッと切り替わっていたのを滑らかにしました。歌詞と「・・・」を重ねて濃さを0.75倍速で補間し、「・・・」は少し縮んだ所から伸びながら現れます。曲タブの1行プレビューも同じ動きです。また、前奏の「・・・」から1行目に入るときに歌詞が32dp飛んでいたのも直し、曲の途中の間奏でも行が飛ばずに滑るようにしました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.4",
+          "versionCode": 70,
+          "fileName": "ChargeClock-v1.7.4.apk",
+          "sizeBytes": 2008197,
+          "updatedAt": "2026-12-11T07:55:00+09:00",
+          "releaseNotes": "歌詞タブの見やすさを2点直しました。①いま歌っている行を、曲ヘッダーのすぐ下から少し下へ（34dp）ずらしました。これまでは上過ぎて、さらに画面上端のフェードにもかかって薄く見えていたので、フェードを抜けた位置に置いています。②「・・・」が出たり消えたりするとき、ガクッと切り替わっていたのを滑らかにしました。歌詞と「・・・」を重ねて濃さを0.75倍速で補間し、「・・・」は少し縮んだ所から伸びながら現れます。曲タブの1行プレビューも同じ動きです。また、前奏の「・・・」から1行目に入るときに歌詞が32dp飛んでいたのも直し、曲の途中の間奏でも行が飛ばずに滑るようにしました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk/view?usp=drivesdk",
+          "fileId": "1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk",
+          "sha256": "5b63d2235af4ac978c906970b19eed09d009cdf0e8029f942780a516d1ea58db"
+        },
         {
           "versionName": "1.7.3",
           "versionCode": 69,
