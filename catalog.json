@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:35:00+09:00",
+  "updatedAt": "2026-12-10T22:43:04+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.1",
-      "latestVersionCode": 67,
-      "fileName": "ChargeClock-v1.7.1.apk",
-      "sizeBytes": 2008197,
-      "sha256": "94cef38611f70441a2a81c63f103d367e614985ab98983e3c96fde44413207ca",
-      "updatedAt": "2026-12-10T20:35:00+09:00",
-      "releaseNotes": "歌詞の動きと、歌詞と歌詞の間の表示を直しました。①歌詞の行が変わるとき、歌詞ブロック全体がふわっと入れ替わる動きをやめ、行がそのまま1段ぶんだけスッと上へずれる動きにしました。現在行の文字サイズ・太さ・濃さも、ずれながら連続して変わるので、途中で跳ねません。一時停止中も、行をタップして別の場所へ飛んだときも崩れません。②歌詞と歌詞の間（間奏・前奏）に「・・・」を出すようにしました。「曲」タブの1行歌詞プレビューでも「歌詞」タブでも、通常画面と同じ、左から順に濃くなって息をするように動く3つの丸ドットです。これからの間奏や通り過ぎた間奏は、控えめに止まった3点で示します。③「♪」や「. . .」だけの行も間奏として扱い、崩れた文字ではなく3点で見せます。④設定の「間奏の「・・・」を表示」を切ると出ません（行の高さは保つので、下の行が詰まりません）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1zeI_S4hJqTb5CovvEl54ARPl60POXgdw&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1zeI_S4hJqTb5CovvEl54ARPl60POXgdw/view?usp=drivesdk",
+      "latestVersionName": "1.7.2",
+      "latestVersionCode": 68,
+      "fileName": "ChargeClock-v1.7.2.apk",
+      "sizeBytes": 2008193,
+      "sha256": "e5ae2bff13241157cc3c94e9534aac4ca88178757b4a657bff67ab8f541b3d74",
+      "updatedAt": "2026-12-10T22:43:04+09:00",
+      "releaseNotes": "音楽プレーヤーモードをMaterial 3 Expressive（M3E）に刷新し、歌詞タブの動きと見え方をまとめて直しました。①デザイン：設定画面と揃えたM3Eのトーンで、[曲|歌詞]はButtonGroup風（選択中がピル型に変わりトーナル色）、再生/一時停止ボタンは再生中＝角丸四角・一時停止中＝円に形が変わり押すと弾みます。シークバーはLinearWavyProgressIndicatorの波打つバー（再生中だけ波打ち、一時停止・ドラッグ中は真っ直ぐ）で、ツマミはドラッグで膨らみます。ミニ曲ヘッダー・歌詞プレビュー枠・タイミング調整パネル・通知カードも角丸とトーナルサーフェスで統一。背景のジャケット色グラデーションはそのままです。②歌詞タブ：段の切り替えのガクつきを解消しました。文字を組み直さず、位置・拡大縮小・濃さをgraphicsLayerだけで動かすので、行が変わるときは列全体が1段ぶんスッと上へずれます。2行に折り返す長い歌詞でも重なりません。③歌詞の現在行を画面の真ん中（38%）から歌詞エリアの一番上へ移し、下の歌詞エリアいっぱいに歌詞が並ぶようにしました（曲の頭で上半分が空かず、途中でも5行だけ、にならない）。下端のフェードも控えめにしました。④歌詞が左揃えのときは、間奏の「・・・」も歌詞と同じ左端から出ます。⑤「・・・」は、いまその間奏区間に入っているときだけ表示（歌詞を歌っているあいだは前後の間奏に何も出しません）。⑥通知が0件でも見出し＋カード1枚ぶんの高さを確保し、通知の有無でシークバー・再生コントロールの位置が上下に動かないようにしました（保留中だけのときも同じ高さ）。⑦セカンドオピニオン（Gemini）のレビューを受け、曲を切り替えたときに前の曲の位置から滑る問題、選択中ピルの文字色の判定、同じ長さの曲に切り替えたときのドラッグ位置の残り、保留中だけのときの高さを修正しました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1JLDoB1wzxJ_Rl3PfWUS1vKHrINGEm-Gj&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1JLDoB1wzxJ_Rl3PfWUS1vKHrINGEm-Gj/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.2",
+          "versionCode": 68,
+          "fileName": "ChargeClock-v1.7.2.apk",
+          "sizeBytes": 2008193,
+          "updatedAt": "2026-12-10T22:43:04+09:00",
+          "releaseNotes": "音楽プレーヤーモードをMaterial 3 Expressive（M3E）に刷新し、歌詞タブの動きと見え方をまとめて直しました。①デザイン：設定画面と揃えたM3Eのトーンで、[曲|歌詞]はButtonGroup風（選択中がピル型に変わりトーナル色）、再生/一時停止ボタンは再生中＝角丸四角・一時停止中＝円に形が変わり押すと弾みます。シークバーはLinearWavyProgressIndicatorの波打つバー（再生中だけ波打ち、一時停止・ドラッグ中は真っ直ぐ）で、ツマミはドラッグで膨らみます。ミニ曲ヘッダー・歌詞プレビュー枠・タイミング調整パネル・通知カードも角丸とトーナルサーフェスで統一。背景のジャケット色グラデーションはそのままです。②歌詞タブ：段の切り替えのガクつきを解消しました。文字を組み直さず、位置・拡大縮小・濃さをgraphicsLayerだけで動かすので、行が変わるときは列全体が1段ぶんスッと上へずれます。2行に折り返す長い歌詞でも重なりません。③歌詞の現在行を画面の真ん中（38%）から歌詞エリアの一番上へ移し、下の歌詞エリアいっぱいに歌詞が並ぶようにしました（曲の頭で上半分が空かず、途中でも5行だけ、にならない）。下端のフェードも控えめにしました。④歌詞が左揃えのときは、間奏の「・・・」も歌詞と同じ左端から出ます。⑤「・・・」は、いまその間奏区間に入っているときだけ表示（歌詞を歌っているあいだは前後の間奏に何も出しません）。⑥通知が0件でも見出し＋カード1枚ぶんの高さを確保し、通知の有無でシークバー・再生コントロールの位置が上下に動かないようにしました（保留中だけのときも同じ高さ）。⑦セカンドオピニオン（Gemini）のレビューを受け、曲を切り替えたときに前の曲の位置から滑る問題、選択中ピルの文字色の判定、同じ長さの曲に切り替えたときのドラッグ位置の残り、保留中だけのときの高さを修正しました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1JLDoB1wzxJ_Rl3PfWUS1vKHrINGEm-Gj&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1JLDoB1wzxJ_Rl3PfWUS1vKHrINGEm-Gj/view?usp=drivesdk",
+          "fileId": "1JLDoB1wzxJ_Rl3PfWUS1vKHrINGEm-Gj",
+          "sha256": "e5ae2bff13241157cc3c94e9534aac4ca88178757b4a657bff67ab8f541b3d74"
+        },
         {
           "versionName": "1.7.1",
           "versionCode": 67,
@@ -905,8 +917,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.7.0",
-      "versionCode": 66
+      "versionName": "1.7.2",
+      "versionCode": 68
     },
     {
       "id": "raildia",
