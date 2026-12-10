@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:19:02+09:00",
+  "updatedAt": "2026-12-10T19:31:30+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -137,11 +137,11 @@
       "latestVersionCode": 66,
       "fileName": "ChargeClock-v1.7.0.apk",
       "sizeBytes": 1991813,
-      "sha256": "327b2f70046324dcf3aa0bd6c801084b1ad194cbdc636a4a67d015689dece7d6",
-      "updatedAt": "2026-12-10T19:19:02+09:00",
+      "sha256": "f90a90fdd545b69ed2b6e07fff376d965bf4f1fbadab06d4083f58abf9bd1d7e",
+      "updatedAt": "2026-12-10T19:31:30+09:00",
       "releaseNotes": "アルバムジャケットをタップすると、音楽プレーヤーに展開するようになりました（YouTube Music風の画面を、Apple Musicのように上品な見た目に仕上げています）。①上段は1行で、左に閉じるボタンと時計、右に充電アイコンと「82% · 満充電まで 24分」のような残量表示。②中央の[曲|歌詞]ピル（左右スワイプでも切替）で、曲とカラオケ歌詞を見分けられます。③「曲」タブは、大きな角丸ジャケット（再生中はふわっと少し大きく、一時停止で少し縮む）、曲名・歌手名・歌詞の提供元、1行のライブ歌詞、6本のビジュアライザー、ドラッグで動かせる細いシークバー、-10秒・前へ・再生/一時停止・次へ・この曲の歌詞タイミング調整。ジャケットを左右に振ると前後の曲へ送れます。④「歌詞」タブは、ミニジャケット付きの曲ヘッダーと、大きくて行間ゆったりのカラオケ歌詞。現在行だけが白く浮かび、歌った文字から順に色づきます。過去・未来の行は薄く、上下の端は滑らかに消えます。行をタップするとその位置へシークします。⑤背景はジャケットから主色とアクセント色の2色を取り出し、AMOLEDの黒に溶かしたグラデーション。⑥画面下の通知は、初期状態で1件だけがちょうど収まり、「通知 · 1 / N件」「↓ スライドで他の通知」を表示。下にスライドすると他の通知も見られ、左スワイプ削除・右スワイプ保留・ダブルタップで開くは今までどおりです。通知が0件のときはプレーヤーを広く使えます。⑦戻る操作（予測型戻る）で指に合わせて縮みながら通常画面へ戻り、再生中の曲がなくなったときも自動で戻ります。アニメーションはアプリ共通の0.75倍速、焼き付き防止のピクセルシフトと夜間減光も効きます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1lgNsKNsWhTMsw4YmD6G7habORUAjnlMH&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1lgNsKNsWhTMsw4YmD6G7habORUAjnlMH/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -149,12 +149,12 @@
           "versionCode": 66,
           "fileName": "ChargeClock-v1.7.0.apk",
           "sizeBytes": 1991813,
-          "updatedAt": "2026-12-10T19:19:02+09:00",
+          "updatedAt": "2026-12-10T19:31:30+09:00",
           "releaseNotes": "アルバムジャケットをタップすると、音楽プレーヤーに展開するようになりました（YouTube Music風の画面を、Apple Musicのように上品な見た目に仕上げています）。①上段は1行で、左に閉じるボタンと時計、右に充電アイコンと「82% · 満充電まで 24分」のような残量表示。②中央の[曲|歌詞]ピル（左右スワイプでも切替）で、曲とカラオケ歌詞を見分けられます。③「曲」タブは、大きな角丸ジャケット（再生中はふわっと少し大きく、一時停止で少し縮む）、曲名・歌手名・歌詞の提供元、1行のライブ歌詞、6本のビジュアライザー、ドラッグで動かせる細いシークバー、-10秒・前へ・再生/一時停止・次へ・この曲の歌詞タイミング調整。ジャケットを左右に振ると前後の曲へ送れます。④「歌詞」タブは、ミニジャケット付きの曲ヘッダーと、大きくて行間ゆったりのカラオケ歌詞。現在行だけが白く浮かび、歌った文字から順に色づきます。過去・未来の行は薄く、上下の端は滑らかに消えます。行をタップするとその位置へシークします。⑤背景はジャケットから主色とアクセント色の2色を取り出し、AMOLEDの黒に溶かしたグラデーション。⑥画面下の通知は、初期状態で1件だけがちょうど収まり、「通知 · 1 / N件」「↓ スライドで他の通知」を表示。下にスライドすると他の通知も見られ、左スワイプ削除・右スワイプ保留・ダブルタップで開くは今までどおりです。通知が0件のときはプレーヤーを広く使えます。⑦戻る操作（予測型戻る）で指に合わせて縮みながら通常画面へ戻り、再生中の曲がなくなったときも自動で戻ります。アニメーションはアプリ共通の0.75倍速、焼き付き防止のピクセルシフトと夜間減光も効きます。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH/view?usp=drivesdk",
-          "fileId": "1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH",
-          "sha256": "327b2f70046324dcf3aa0bd6c801084b1ad194cbdc636a4a67d015689dece7d6"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1lgNsKNsWhTMsw4YmD6G7habORUAjnlMH&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1lgNsKNsWhTMsw4YmD6G7habORUAjnlMH/view?usp=drivesdk",
+          "fileId": "1lgNsKNsWhTMsw4YmD6G7habORUAjnlMH",
+          "sha256": "f90a90fdd545b69ed2b6e07fff376d965bf4f1fbadab06d4083f58abf9bd1d7e"
         },
         {
           "versionName": "1.6.11",
