@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:12:00+09:00",
+  "updatedAt": "2026-12-10T19:19:02+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.6.11",
-      "latestVersionCode": 65,
-      "fileName": "ChargeClock-v1.6.11.apk",
-      "sizeBytes": 1959053,
-      "sha256": "1e7e8d268034d18615f52f6b54fc4975959b0585ceb7010d58cab72cf444d9a2",
-      "updatedAt": "2026-12-10T08:12:00+09:00",
-      "releaseNotes": "歌詞まわりを3つ直しました。①「謎に暗いままになるときがある」を直しました。カラオケ歌詞の色を進める位置が、曲の切り替えやシークの直後に曲の頭（0秒）のまま残ることがあり、その行が最後まで薄暗いままになっていました。色を描くたびに時計から位置を計算し直し、万一ずれても「いま出している行」の範囲の位置で描き直すので、暗いまま固まりません。②長い行の左右が少し切れる問題を直しました。歌詞を左右に広げていたぶんが画面からはみ出して、行の頭と末尾の文字が欠けていたので、広げるのをやめて左右に余白を残すようにしました。③「この歌詞だけタイミングがズレる」曲のために、曲ごとのタイミング調整を追加しました。設定の「歌詞」に「この曲のタイミング調整」が出て、再生中の曲だけを-2.00秒〜+2.00秒（0.05秒刻み）で調整でき、曲名とアーティスト名で覚えておくので次に再生したときも自動で効きます。まだ設定していない曲は今までの共通の値（+0.20秒）を使い、「共通に戻す」で個別の設定を消せます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Pju_pf5ftla54_YAccTs4KxXJu-A4wRN/view?usp=drivesdk",
+      "latestVersionName": "1.7.0",
+      "latestVersionCode": 66,
+      "fileName": "ChargeClock-v1.7.0.apk",
+      "sizeBytes": 1991813,
+      "sha256": "327b2f70046324dcf3aa0bd6c801084b1ad194cbdc636a4a67d015689dece7d6",
+      "updatedAt": "2026-12-10T19:19:02+09:00",
+      "releaseNotes": "アルバムジャケットをタップすると、音楽プレーヤーに展開するようになりました（YouTube Music風の画面を、Apple Musicのように上品な見た目に仕上げています）。①上段は1行で、左に閉じるボタンと時計、右に充電アイコンと「82% · 満充電まで 24分」のような残量表示。②中央の[曲|歌詞]ピル（左右スワイプでも切替）で、曲とカラオケ歌詞を見分けられます。③「曲」タブは、大きな角丸ジャケット（再生中はふわっと少し大きく、一時停止で少し縮む）、曲名・歌手名・歌詞の提供元、1行のライブ歌詞、6本のビジュアライザー、ドラッグで動かせる細いシークバー、-10秒・前へ・再生/一時停止・次へ・この曲の歌詞タイミング調整。ジャケットを左右に振ると前後の曲へ送れます。④「歌詞」タブは、ミニジャケット付きの曲ヘッダーと、大きくて行間ゆったりのカラオケ歌詞。現在行だけが白く浮かび、歌った文字から順に色づきます。過去・未来の行は薄く、上下の端は滑らかに消えます。行をタップするとその位置へシークします。⑤背景はジャケットから主色とアクセント色の2色を取り出し、AMOLEDの黒に溶かしたグラデーション。⑥画面下の通知は、初期状態で1件だけがちょうど収まり、「通知 · 1 / N件」「↓ スライドで他の通知」を表示。下にスライドすると他の通知も見られ、左スワイプ削除・右スワイプ保留・ダブルタップで開くは今までどおりです。通知が0件のときはプレーヤーを広く使えます。⑦戻る操作（予測型戻る）で指に合わせて縮みながら通常画面へ戻り、再生中の曲がなくなったときも自動で戻ります。アニメーションはアプリ共通の0.75倍速、焼き付き防止のピクセルシフトと夜間減光も効きます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.0",
+          "versionCode": 66,
+          "fileName": "ChargeClock-v1.7.0.apk",
+          "sizeBytes": 1991813,
+          "updatedAt": "2026-12-10T19:19:02+09:00",
+          "releaseNotes": "アルバムジャケットをタップすると、音楽プレーヤーに展開するようになりました（YouTube Music風の画面を、Apple Musicのように上品な見た目に仕上げています）。①上段は1行で、左に閉じるボタンと時計、右に充電アイコンと「82% · 満充電まで 24分」のような残量表示。②中央の[曲|歌詞]ピル（左右スワイプでも切替）で、曲とカラオケ歌詞を見分けられます。③「曲」タブは、大きな角丸ジャケット（再生中はふわっと少し大きく、一時停止で少し縮む）、曲名・歌手名・歌詞の提供元、1行のライブ歌詞、6本のビジュアライザー、ドラッグで動かせる細いシークバー、-10秒・前へ・再生/一時停止・次へ・この曲の歌詞タイミング調整。ジャケットを左右に振ると前後の曲へ送れます。④「歌詞」タブは、ミニジャケット付きの曲ヘッダーと、大きくて行間ゆったりのカラオケ歌詞。現在行だけが白く浮かび、歌った文字から順に色づきます。過去・未来の行は薄く、上下の端は滑らかに消えます。行をタップするとその位置へシークします。⑤背景はジャケットから主色とアクセント色の2色を取り出し、AMOLEDの黒に溶かしたグラデーション。⑥画面下の通知は、初期状態で1件だけがちょうど収まり、「通知 · 1 / N件」「↓ スライドで他の通知」を表示。下にスライドすると他の通知も見られ、左スワイプ削除・右スワイプ保留・ダブルタップで開くは今までどおりです。通知が0件のときはプレーヤーを広く使えます。⑦戻る操作（予測型戻る）で指に合わせて縮みながら通常画面へ戻り、再生中の曲がなくなったときも自動で戻ります。アニメーションはアプリ共通の0.75倍速、焼き付き防止のピクセルシフトと夜間減光も効きます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH/view?usp=drivesdk",
+          "fileId": "1n14dmAeAf3a3yjRHqjdFY8SYqbRYvAPH",
+          "sha256": "327b2f70046324dcf3aa0bd6c801084b1ad194cbdc636a4a67d015689dece7d6"
+        },
         {
           "versionName": "1.6.11",
           "versionCode": 65,
@@ -881,8 +893,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.6.10",
-      "versionCode": 64
+      "versionName": "1.7.0",
+      "versionCode": 66
     },
     {
       "id": "raildia",
