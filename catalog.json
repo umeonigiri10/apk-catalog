@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:35:00+09:00",
+  "updatedAt": "2026-12-12T07:10:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.6",
-      "latestVersionCode": 72,
-      "fileName": "ChargeClock-v1.7.6.apk",
+      "latestVersionName": "1.7.7",
+      "latestVersionCode": 73,
+      "fileName": "ChargeClock-v1.7.7.apk",
       "sizeBytes": 2008193,
-      "sha256": "3399aafae4361b54746866e8716faca4b5981b0362a51888999d34285b2e0947",
-      "updatedAt": "2026-12-11T20:35:00+09:00",
-      "releaseNotes": "歌詞タブの2点を直しました。①2行に折り返す歌詞が、歌った所まで1行と同じ白さになりました。実機では2行の行だけ全体が3割ほどの濃さで描かれていて、行が現在行になった最初の1フレームだけ白く、次のフレームから薄くなっていました。原因は描画側の文字ペイント（Compose の AndroidTextPaint）の使い回しで、まだ歌っていない2行目を濃さ0.32の色で描いたときに文字ペイントの濃さが0.32のまま残り、以降のグラデーションまで0.32倍で描かれていたことです。描くたびに濃さを明示するようにしました。②間奏の「・・・」から次の歌詞に移るとき、抜けていく行が「・・・」を消して歌詞を生やし直し、上の行がガクッと生えて見えていました。「・・・」を出した行は、移ったあとも文字を出さずに上へ抜けるようにしました（「・・・」はクロスフェードでふわっと消えます）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Ji-SX8z3qNNPqAtHNviKwsEAGY2Hu9pb&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Ji-SX8z3qNNPqAtHNviKwsEAGY2Hu9pb/view?usp=drivesdk",
+      "sha256": "d4dc8d6ed537dd0ee5d88dd41e1221911129185969ade38a120c4ee033c98853",
+      "updatedAt": "2026-12-12T07:10:00+09:00",
+      "releaseNotes": "音楽プレーヤーモードの3点を直しました。①歌詞タブで歌詞の下の方が途中で切れていたのを直しました。歌詞の列が親の高さいっぱいの制約で測られていて、下の方の行ほど高さを縮められ、最後は高さ0になって消えていたのが原因です。列の制約を外して、歌詞が歌詞エリアの下端（シークバーのすぐ上）まで並ぶようにし、下端の34dpは薄くなって消えるフェードにしました。②歌詞タブの左上のミニジャケットをタップすると、「曲」タブ（大きなジャケット）へ戻るようにしました。戻るときは歌詞が下へ抜けながら消え、ジャケットが一回り小さい所からふわっと拡大して出てきます（0.75倍速）。③プレーヤーモードの何も無い所（背景）をタップすると、スクリーンセーバーを閉じてロック画面に戻るようにしました。これまではタップを吸い取るだけで何も起きませんでした。プレビューでは通常画面と同じく操作ボタンの表示切替です。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.7",
+          "versionCode": 73,
+          "fileName": "ChargeClock-v1.7.7.apk",
+          "sizeBytes": 2008193,
+          "updatedAt": "2026-12-12T07:10:00+09:00",
+          "releaseNotes": "音楽プレーヤーモードの3点を直しました。①歌詞タブで歌詞の下の方が途中で切れていたのを直しました。歌詞の列が親の高さいっぱいの制約で測られていて、下の方の行ほど高さを縮められ、最後は高さ0になって消えていたのが原因です。列の制約を外して、歌詞が歌詞エリアの下端（シークバーのすぐ上）まで並ぶようにし、下端の34dpは薄くなって消えるフェードにしました。②歌詞タブの左上のミニジャケットをタップすると、「曲」タブ（大きなジャケット）へ戻るようにしました。戻るときは歌詞が下へ抜けながら消え、ジャケットが一回り小さい所からふわっと拡大して出てきます（0.75倍速）。③プレーヤーモードの何も無い所（背景）をタップすると、スクリーンセーバーを閉じてロック画面に戻るようにしました。これまではタップを吸い取るだけで何も起きませんでした。プレビューでは通常画面と同じく操作ボタンの表示切替です。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya/view?usp=drivesdk",
+          "fileId": "1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya",
+          "sha256": "d4dc8d6ed537dd0ee5d88dd41e1221911129185969ade38a120c4ee033c98853"
+        },
         {
           "versionName": "1.7.6",
           "versionCode": 72,
@@ -151,7 +163,8 @@
           "sizeBytes": 2008193,
           "updatedAt": "2026-12-11T20:35:00+09:00",
           "releaseNotes": "歌詞タブの2点を直しました。①2行に折り返す歌詞が、歌った所まで1行と同じ白さになりました。実機では2行の行だけ全体が3割ほどの濃さで描かれていて、行が現在行になった最初の1フレームだけ白く、次のフレームから薄くなっていました。原因は描画側の文字ペイント（Compose の AndroidTextPaint）の使い回しで、まだ歌っていない2行目を濃さ0.32の色で描いたときに文字ペイントの濃さが0.32のまま残り、以降のグラデーションまで0.32倍で描かれていたことです。描くたびに濃さを明示するようにしました。②間奏の「・・・」から次の歌詞に移るとき、抜けていく行が「・・・」を消して歌詞を生やし直し、上の行がガクッと生えて見えていました。「・・・」を出した行は、移ったあとも文字を出さずに上へ抜けるようにしました（「・・・」はクロスフェードでふわっと消えます）。",
-          "sha256": "3399aafae4361b54746866e8716faca4b5981b0362a51888999d34285b2e0947"
+          "sha256": "3399aafae4361b54746866e8716faca4b5981b0362a51888999d34285b2e0947",
+          "fileId": "1Ji-SX8z3qNNPqAtHNviKwsEAGY2Hu9pb"
         },
         {
           "versionName": "1.7.5",
@@ -962,8 +975,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.7.5",
-      "versionCode": 71
+      "fileId": "1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya"
     },
     {
       "id": "raildia",
