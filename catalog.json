@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:20:00+09:00",
+  "updatedAt": "2026-12-11T20:35:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,25 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.5",
-      "latestVersionCode": 71,
-      "fileName": "ChargeClock-v1.7.5.apk",
-      "sizeBytes": 2008197,
-      "sha256": "80b49480793fc422702637752569c452665db301388a07a57bca2dae5a7aaacc",
-      "updatedAt": "2026-12-11T19:20:00+09:00",
-      "releaseNotes": "歌詞タブの見やすさを2点、操作バーの見た目を1点直しました。①2行に折り返す歌詞が、下の歌詞と被ったり上端で薄く見えたりするのを直しました。行の高さを測る条件と実際の描画が食い違っていて、2行になる行を1行と数えていたのが原因です。実描画と同じ幅・同じ文字の組み方で測り、浮き上がり分の余白も含めるようにしました。②歌詞とシークバーの間の不自然な隙間をなくしました。歌詞エリア下端のフェードを28dpから8dp、あいだを6dpから2dpにして、歌詞がシークバーのすぐ上まで並びます。③操作バーのシークバーをスクリーンセーバー画面と同じ縦長の棒にしました。ツマミは幅3.5dp・高さ14dp（ドラッグ中16dp）の角丸の棒で、再生済みの波線は棒の中心より右へ出ないようにクリップし、棒の下には透け防止の下地を敷いています。色も白一色からM3Eの色（Material Youがオンのときは端末のアクセント色）に合わせ、再生ボタンや選択中のタブと揃えました。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa/view?usp=drivesdk",
+      "latestVersionName": "1.7.6",
+      "latestVersionCode": 72,
+      "fileName": "ChargeClock-v1.7.6.apk",
+      "sizeBytes": 2008193,
+      "sha256": "c206729be1d243f8da0b07b8a870a29b6eee024c86029714804235032b982bfd",
+      "updatedAt": "2026-12-11T20:35:00+09:00",
+      "releaseNotes": "歌詞タブの2点を直しました。①2行に折り返す歌詞が、歌った所まで1行と同じ白さになりました。実機では2行の行だけ全体が3割ほどの濃さで描かれていて、行が現在行になった最初の1フレームだけ白く、次のフレームから薄くなっていました。原因は描画側の文字ペイント（Compose の AndroidTextPaint）の使い回しで、まだ歌っていない2行目を濃さ0.32の色で描いたときに文字ペイントの濃さが0.32のまま残り、以降のグラデーションまで0.32倍で描かれていたことです。描くたびに濃さを明示するようにしました。②間奏の「・・・」から次の歌詞に移るとき、抜けていく行が「・・・」を消して歌詞を生やし直し、上の行がガクッと生えて見えていました。「・・・」を出した行は、移ったあとも文字を出さずに上へ抜けるようにしました（「・・・」はクロスフェードでふわっと消えます）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Ji-SX8z3qNNPqAtHNviKwsEAGY2Hu9pb&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Ji-SX8z3qNNPqAtHNviKwsEAGY2Hu9pb/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.6",
+          "versionCode": 72,
+          "fileName": "ChargeClock-v1.7.6.apk",
+          "sizeBytes": 2008193,
+          "updatedAt": "2026-12-11T20:35:00+09:00",
+          "releaseNotes": "歌詞タブの2点を直しました。①2行に折り返す歌詞が、歌った所まで1行と同じ白さになりました。実機では2行の行だけ全体が3割ほどの濃さで描かれていて、行が現在行になった最初の1フレームだけ白く、次のフレームから薄くなっていました。原因は描画側の文字ペイント（Compose の AndroidTextPaint）の使い回しで、まだ歌っていない2行目を濃さ0.32の色で描いたときに文字ペイントの濃さが0.32のまま残り、以降のグラデーションまで0.32倍で描かれていたことです。描くたびに濃さを明示するようにしました。②間奏の「・・・」から次の歌詞に移るとき、抜けていく行が「・・・」を消して歌詞を生やし直し、上の行がガクッと生えて見えていました。「・・・」を出した行は、移ったあとも文字を出さずに上へ抜けるようにしました（「・・・」はクロスフェードでふわっと消えます）。"
+        },
         {
           "versionName": "1.7.5",
           "versionCode": 71,
