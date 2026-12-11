@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:10:00+09:00",
+  "updatedAt": "2026-12-12T08:25:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.7",
-      "latestVersionCode": 73,
-      "fileName": "ChargeClock-v1.7.7.apk",
-      "sizeBytes": 2008193,
-      "sha256": "d4dc8d6ed537dd0ee5d88dd41e1221911129185969ade38a120c4ee033c98853",
-      "updatedAt": "2026-12-12T07:10:00+09:00",
-      "releaseNotes": "音楽プレーヤーモードの3点を直しました。①歌詞タブで歌詞の下の方が途中で切れていたのを直しました。歌詞の列が親の高さいっぱいの制約で測られていて、下の方の行ほど高さを縮められ、最後は高さ0になって消えていたのが原因です。列の制約を外して、歌詞が歌詞エリアの下端（シークバーのすぐ上）まで並ぶようにし、下端の34dpは薄くなって消えるフェードにしました。②歌詞タブの左上のミニジャケットをタップすると、「曲」タブ（大きなジャケット）へ戻るようにしました。戻るときは歌詞が下へ抜けながら消え、ジャケットが一回り小さい所からふわっと拡大して出てきます（0.75倍速）。③プレーヤーモードの何も無い所（背景）をタップすると、スクリーンセーバーを閉じてロック画面に戻るようにしました。これまではタップを吸い取るだけで何も起きませんでした。プレビューでは通常画面と同じく操作ボタンの表示切替です。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya/view?usp=drivesdk",
+      "latestVersionName": "1.8.0",
+      "latestVersionCode": 74,
+      "fileName": "ChargeClock-v1.8.0.apk",
+      "sizeBytes": 2024581,
+      "sha256": "0b939db91c4b245760d01f529b6d60ced5ad0e68febc80c182dcbfa91d92547d",
+      "updatedAt": "2026-12-12T08:25:00+09:00",
+      "releaseNotes": "設定画面に「デザイン」タブを新しく追加しました（先頭）。「デザイン・時計」を「デザイン」と「時計・表示」に分け、色の調整をデザインタブにまとめています。①Material You のベースカラーを選べるようにしました。「壁紙ベース」（これまでどおり端末の壁紙から色を作る）と「ジャケット色ベース」（再生中のアルバムジャケットの色から色を作る）の2択です。ジャケットが無いとき・白黒のときは、端末の壁紙の色へ自動で戻ります。②「メイン画面のジャケット色アンビエント」を追加しました。ONにすると、通常のスクリーンセーバー画面の背景にも、再生中のジャケットから取り出した色のグラデーションがうっすら敷かれます（夜間減光・省電力の暗さもそのまま反映）。③ジャケット自体の色の見せ方（オリジナル／Material You／モノクロ）は、デザインタブの「アルバムアート」へ移動しました。どちらの設定も本番・疑似の両方に保存され、コピーにも乗ります。初期値はこれまでの見た目のまま（壁紙ベース・アンビエントOFF）です。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.0",
+          "versionCode": 74,
+          "fileName": "ChargeClock-v1.8.0.apk",
+          "sizeBytes": 2024581,
+          "updatedAt": "2026-12-12T08:25:00+09:00",
+          "releaseNotes": "設定画面に「デザイン」タブを新しく追加しました（先頭）。「デザイン・時計」を「デザイン」と「時計・表示」に分け、色の調整をデザインタブにまとめています。①Material You のベースカラーを選べるようにしました。「壁紙ベース」（これまでどおり端末の壁紙から色を作る）と「ジャケット色ベース」（再生中のアルバムジャケットの色から色を作る）の2択です。ジャケットが無いとき・白黒のときは、端末の壁紙の色へ自動で戻ります。②「メイン画面のジャケット色アンビエント」を追加しました。ONにすると、通常のスクリーンセーバー画面の背景にも、再生中のジャケットから取り出した色のグラデーションがうっすら敷かれます（夜間減光・省電力の暗さもそのまま反映）。③ジャケット自体の色の見せ方（オリジナル／Material You／モノクロ）は、デザインタブの「アルバムアート」へ移動しました。どちらの設定も本番・疑似の両方に保存され、コピーにも乗ります。初期値はこれまでの見た目のまま（壁紙ベース・アンビエントOFF）です。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz/view?usp=drivesdk",
+          "fileId": "1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz",
+          "sha256": "0b939db91c4b245760d01f529b6d60ced5ad0e68febc80c182dcbfa91d92547d"
+        },
         {
           "versionName": "1.7.7",
           "versionCode": 73,
@@ -975,7 +987,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1QY9sYs4-xxk49nMdyPyDVXIfeHGcimya"
+      "fileId": "1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz"
     },
     {
       "id": "raildia",
