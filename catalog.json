@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:55:00+09:00",
+  "updatedAt": "2026-12-11T19:20:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.7.4",
-      "latestVersionCode": 70,
-      "fileName": "ChargeClock-v1.7.4.apk",
+      "latestVersionName": "1.7.5",
+      "latestVersionCode": 71,
+      "fileName": "ChargeClock-v1.7.5.apk",
       "sizeBytes": 2008197,
-      "sha256": "5b63d2235af4ac978c906970b19eed09d009cdf0e8029f942780a516d1ea58db",
-      "updatedAt": "2026-12-11T07:55:00+09:00",
-      "releaseNotes": "歌詞タブの見やすさを2点直しました。①いま歌っている行を、曲ヘッダーのすぐ下から少し下へ（34dp）ずらしました。これまでは上過ぎて、さらに画面上端のフェードにもかかって薄く見えていたので、フェードを抜けた位置に置いています。②「・・・」が出たり消えたりするとき、ガクッと切り替わっていたのを滑らかにしました。歌詞と「・・・」を重ねて濃さを0.75倍速で補間し、「・・・」は少し縮んだ所から伸びながら現れます。曲タブの1行プレビューも同じ動きです。また、前奏の「・・・」から1行目に入るときに歌詞が32dp飛んでいたのも直し、曲の途中の間奏でも行が飛ばずに滑るようにしました。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1ktHoalSUAJ3MI_1L9DTlxDST7ZV_fgyk/view?usp=drivesdk",
+      "sha256": "80b49480793fc422702637752569c452665db301388a07a57bca2dae5a7aaacc",
+      "updatedAt": "2026-12-11T19:20:00+09:00",
+      "releaseNotes": "歌詞タブの見やすさを2点、操作バーの見た目を1点直しました。①2行に折り返す歌詞が、下の歌詞と被ったり上端で薄く見えたりするのを直しました。行の高さを測る条件と実際の描画が食い違っていて、2行になる行を1行と数えていたのが原因です。実描画と同じ幅・同じ文字の組み方で測り、浮き上がり分の余白も含めるようにしました。②歌詞とシークバーの間の不自然な隙間をなくしました。歌詞エリア下端のフェードを28dpから8dp、あいだを6dpから2dpにして、歌詞がシークバーのすぐ上まで並びます。③操作バーのシークバーをスクリーンセーバー画面と同じ縦長の棒にしました。ツマミは幅3.5dp・高さ14dp（ドラッグ中16dp）の角丸の棒で、再生済みの波線は棒の中心より右へ出ないようにクリップし、棒の下には透け防止の下地を敷いています。色も白一色からM3Eの色（Material Youがオンのときは端末のアクセント色）に合わせ、再生ボタンや選択中のタブと揃えました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.7.5",
+          "versionCode": 71,
+          "fileName": "ChargeClock-v1.7.5.apk",
+          "sizeBytes": 2008197,
+          "updatedAt": "2026-12-11T19:20:00+09:00",
+          "releaseNotes": "歌詞タブの見やすさを2点、操作バーの見た目を1点直しました。①2行に折り返す歌詞が、下の歌詞と被ったり上端で薄く見えたりするのを直しました。行の高さを測る条件と実際の描画が食い違っていて、2行になる行を1行と数えていたのが原因です。実描画と同じ幅・同じ文字の組み方で測り、浮き上がり分の余白も含めるようにしました。②歌詞とシークバーの間の不自然な隙間をなくしました。歌詞エリア下端のフェードを28dpから8dp、あいだを6dpから2dpにして、歌詞がシークバーのすぐ上まで並びます。③操作バーのシークバーをスクリーンセーバー画面と同じ縦長の棒にしました。ツマミは幅3.5dp・高さ14dp（ドラッグ中16dp）の角丸の棒で、再生済みの波線は棒の中心より右へ出ないようにクリップし、棒の下には透け防止の下地を敷いています。色も白一色からM3Eの色（Material Youがオンのときは端末のアクセント色）に合わせ、再生ボタンや選択中のタブと揃えました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa/view?usp=drivesdk",
+          "fileId": "1NIRckQiiMxgOiCDQNNLXhkidkl3_hHGa",
+          "sha256": "80b49480793fc422702637752569c452665db301388a07a57bca2dae5a7aaacc"
+        },
         {
           "versionName": "1.7.4",
           "versionCode": 70,
@@ -941,8 +953,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "versionName": "1.7.2",
-      "versionCode": 68
+      "versionName": "1.7.5",
+      "versionCode": 71
     },
     {
       "id": "raildia",
