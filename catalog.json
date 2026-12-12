@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:25:00+09:00",
+  "updatedAt": "2026-12-12T09:05:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.0",
-      "latestVersionCode": 74,
-      "fileName": "ChargeClock-v1.8.0.apk",
+      "latestVersionName": "1.8.1",
+      "latestVersionCode": 75,
+      "fileName": "ChargeClock-v1.8.1.apk",
       "sizeBytes": 2024581,
-      "sha256": "0b939db91c4b245760d01f529b6d60ced5ad0e68febc80c182dcbfa91d92547d",
-      "updatedAt": "2026-12-12T08:25:00+09:00",
-      "releaseNotes": "設定画面に「デザイン」タブを新しく追加しました（先頭）。「デザイン・時計」を「デザイン」と「時計・表示」に分け、色の調整をデザインタブにまとめています。①Material You のベースカラーを選べるようにしました。「壁紙ベース」（これまでどおり端末の壁紙から色を作る）と「ジャケット色ベース」（再生中のアルバムジャケットの色から色を作る）の2択です。ジャケットが無いとき・白黒のときは、端末の壁紙の色へ自動で戻ります。②「メイン画面のジャケット色アンビエント」を追加しました。ONにすると、通常のスクリーンセーバー画面の背景にも、再生中のジャケットから取り出した色のグラデーションがうっすら敷かれます（夜間減光・省電力の暗さもそのまま反映）。③ジャケット自体の色の見せ方（オリジナル／Material You／モノクロ）は、デザインタブの「アルバムアート」へ移動しました。どちらの設定も本番・疑似の両方に保存され、コピーにも乗ります。初期値はこれまでの見た目のまま（壁紙ベース・アンビエントOFF）です。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz/view?usp=drivesdk",
+      "sha256": "75a36c572163352cc16e68f2bb2332e94af3a3d5d917dad473af77da6313ab0f",
+      "updatedAt": "2026-12-12T09:05:00+09:00",
+      "releaseNotes": "①設定に「両方（自動反映）」を追加。本番（充電中に出る画面）と疑似（プレビュー）の設定を、本番／疑似／両方の3択で選べます。「両方」を選ぶと、どの設定を変えても本番と疑似の両方へ自動で保存され、バッジが「編集中 · 本番＋疑似」・説明も「両方に保存されます」に変わります。丸ごとコピーではなく変えた項目だけを両方へ当てるので、変えていない項目の違い（明るさなど）はそのまま残ります。曲ごとの歌詞タイミング調整や通知アプリの選択も両方に入り、既存のコピーボタンも残しています。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、行が変わるときにフェード＋縦スライドで滑らかに動かすようにしました。次の行へ進むときは下からスッと入って古い行が上へ抜け、シークで前に戻したときは逆向きになります（枠の外は切り取るので行からはみ出しません）。③アンビエントを強化し、音に合わせて動かすようにしました。「デザイン」タブに「音に合わせて動かす（オーディオ連動）」トグル（既定ON）と「アンビエントの強さ」（控えめ／標準／くっきり）を追加。再生中は低音に合わせて光の半径・濃さ・グラデーションの伸びが脈打ち、中高音と低音の差で光の位置がわずかに揺れます（フレームごとに滑らかに補間し、無音やビジュアライザーが取れないときは静止して点滅しません）。ベースのアンビエントも少しだけ濃くしました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.1",
+          "versionCode": 75,
+          "fileName": "ChargeClock-v1.8.1.apk",
+          "sizeBytes": 2024581,
+          "updatedAt": "2026-12-12T09:05:00+09:00",
+          "releaseNotes": "①設定に「両方（自動反映）」を追加。本番（充電中に出る画面）と疑似（プレビュー）の設定を、本番／疑似／両方の3択で選べます。「両方」を選ぶと、どの設定を変えても本番と疑似の両方へ自動で保存され、バッジが「編集中 · 本番＋疑似」・説明も「両方に保存されます」に変わります。丸ごとコピーではなく変えた項目だけを両方へ当てるので、変えていない項目の違い（明るさなど）はそのまま残ります。曲ごとの歌詞タイミング調整や通知アプリの選択も両方に入り、既存のコピーボタンも残しています。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、行が変わるときにフェード＋縦スライドで滑らかに動かすようにしました。次の行へ進むときは下からスッと入って古い行が上へ抜け、シークで前に戻したときは逆向きになります（枠の外は切り取るので行からはみ出しません）。③アンビエントを強化し、音に合わせて動かすようにしました。「デザイン」タブに「音に合わせて動かす（オーディオ連動）」トグル（既定ON）と「アンビエントの強さ」（控えめ／標準／くっきり）を追加。再生中は低音に合わせて光の半径・濃さ・グラデーションの伸びが脈打ち、中高音と低音の差で光の位置がわずかに揺れます（フレームごとに滑らかに補間し、無音やビジュアライザーが取れないときは静止して点滅しません）。ベースのアンビエントも少しだけ濃くしました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa/view?usp=drivesdk",
+          "fileId": "1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa",
+          "sha256": "75a36c572163352cc16e68f2bb2332e94af3a3d5d917dad473af77da6313ab0f"
+        },
         {
           "versionName": "1.8.0",
           "versionCode": 74,
@@ -987,7 +999,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz"
+      "fileId": "1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz",
+      "versionName": "1.8.1",
+      "versionCode": 75
     },
     {
       "id": "raildia",
