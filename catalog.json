@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:30:00+09:00",
+  "updatedAt": "2026-12-12T14:05:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.4",
-      "latestVersionCode": 78,
-      "fileName": "ChargeClock-v1.8.4.apk",
+      "latestVersionName": "1.8.5",
+      "latestVersionCode": 79,
+      "fileName": "ChargeClock-v1.8.5.apk",
       "sizeBytes": 2074149,
-      "sha256": "d95caf0cdf5df9c4a1c7fc52de5ccba6e40a70e7c665a6d1627406c3b63445a8",
-      "updatedAt": "2026-12-12T13:30:00+09:00",
-      "releaseNotes": "①音楽プレーヤーモードのアルバムジャケットを左右にスワイプしたときの動きを作り直しました。これまでは指の移動の16%しか動かず、手を離した瞬間にアニメーションなしで中央へ戻っていたため、ガクッと見えていました。今回は指にそのまま付いてきて、向きに合わせて最大8度傾き、動かすほど少し縮みます。しきい値（56dp）に届かずに離すと、ばねで滑らかに中央へ戻ります。しきい値を超えたら、そのままスワイプ方向へジャケット1枚ぶん以上送り出してから曲を切り替え、次のジャケットが反対側から入ってきます。曲の入れ替えは向きを持つスライド＋フェード＋少しの縮小で、次へ＝左へ抜けて右から入る／前へ＝右へ抜けて左から入る。曲名・歌手名も同じ向きに控えめにスライドし、操作バーの前へ／次へボタンでも同じ向きの動きになります。②「at Music」を「再生統計」に変更しました（設定の一覧・画面の見出し・共有画像のフッター・共有シート）。保存されている記録はそのまま読めます。③全体のアニメーションを強化しました。曲が変わったとき、背景のジャケット色アンビエントがパッと切り替わらず900msかけて溶け込みます（色は描画のときに読むので重くなりません）。メイン画面のジャケット色アンビエントも、設定OFFや再生終了で急に消えず黒へフェードします。再生／一時停止の記号は小さな所からばねで弾んで入れ替わり、再生統計の直近7日の棒グラフは下から伸び（期間を切り替えるとまた伸びる）、合計時間の「分」は小さくスライドして変わります。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=19k9m4CSgug2ddRFzmP_YyKogR6en-h5u&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/19k9m4CSgug2ddRFzmP_YyKogR6en-h5u/view?usp=drivesdk",
+      "sha256": "87b61e9e1082a08dfd1ec3dbbbc3649c75523f67350c4748c6eb50c55c6f37a2",
+      "updatedAt": "2026-12-12T14:05:00+09:00",
+      "releaseNotes": "歌詞のある曲とない曲で移り変わる時、空いたスペースを埋める動きがガクガクだったのを直しました。音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）で、これまでは歌詞（または「歌詞取得中…」）の有無が切り替わる瞬間に1行歌詞の枠と上の余白が1フレームで現れたり消えたりしていたため、ジャケット・曲名・ビジュアライザー・シークバー・再生ボタンがガクッと上下に飛んでいました。今回は枠を余白ごと伸縮（出るときは下へ開き、消えるときは上へ縮む）＋フェードで動かすようにして、下の段が滑らかに押し下げ／押し上げされます（すべてアプリ共通の0.75倍速）。あわせて「歌詞取得中…」から歌詞（または間奏の「・・・」）に変わるときもクロスフェードにして、読み込みが終わった瞬間に文字がパッと差し替わらないようにしました。消えるあいだは直前まで出ていた中身のまま縮むので、空の帯が縮んで見えることもありません。歌詞の行が変わるときの縦スライドと、対応曲で1文字ずつ塗る動きは今までどおりです（通常画面の歌詞パネルは元から滑らかなので変更なし）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.5",
+          "versionCode": 79,
+          "fileName": "ChargeClock-v1.8.5.apk",
+          "sizeBytes": 2074149,
+          "updatedAt": "2026-12-12T14:05:00+09:00",
+          "releaseNotes": "歌詞のある曲とない曲で移り変わる時、空いたスペースを埋める動きがガクガクだったのを直しました。音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）で、これまでは歌詞（または「歌詞取得中…」）の有無が切り替わる瞬間に1行歌詞の枠と上の余白が1フレームで現れたり消えたりしていたため、ジャケット・曲名・ビジュアライザー・シークバー・再生ボタンがガクッと上下に飛んでいました。今回は枠を余白ごと伸縮（出るときは下へ開き、消えるときは上へ縮む）＋フェードで動かすようにして、下の段が滑らかに押し下げ／押し上げされます（すべてアプリ共通の0.75倍速）。あわせて「歌詞取得中…」から歌詞（または間奏の「・・・」）に変わるときもクロスフェードにして、読み込みが終わった瞬間に文字がパッと差し替わらないようにしました。消えるあいだは直前まで出ていた中身のまま縮むので、空の帯が縮んで見えることもありません。歌詞の行が変わるときの縦スライドと、対応曲で1文字ずつ塗る動きは今までどおりです（通常画面の歌詞パネルは元から滑らかなので変更なし）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0/view?usp=drivesdk",
+          "fileId": "1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0",
+          "sha256": "87b61e9e1082a08dfd1ec3dbbbc3649c75523f67350c4748c6eb50c55c6f37a2"
+        },
         {
           "versionName": "1.8.4",
           "versionCode": 78,
@@ -1035,9 +1047,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "19k9m4CSgug2ddRFzmP_YyKogR6en-h5u",
-      "versionName": "1.8.4",
-      "versionCode": 78
+      "fileId": "1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0",
+      "versionName": "1.8.5",
+      "versionCode": 79
     },
     {
       "id": "raildia",
