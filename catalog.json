@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:40:00+09:00",
+  "updatedAt": "2026-12-12T13:30:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.3",
-      "latestVersionCode": 77,
-      "fileName": "ChargeClock-v1.8.3.apk",
-      "sizeBytes": 2057765,
-      "sha256": "45cfb0e4a0a10ff4bb80c3e6bcb223847ae619c3c8c1235b8259616e6fa5b7a7",
-      "updatedAt": "2026-12-12T12:40:00+09:00",
-      "releaseNotes": "①単語ごとのタイミングがある歌詞で、歌った文字が少し上に上がるモーションがガクガクしていたのを滑らかにしました。原因は計算ではなく描画で、Androidのテキスト描画は文字を焼くときに縦位置を1px単位へ丸めるため、1.5dp（約4px）の移動が数段の「カクッ」になっていました。そこで、動いている最中の文字だけをその幅に切り出した小さなテクスチャに描き、小数のYで置くようにしています（置くときにGPUが補間するので1pxずつ飛びません）。上がりきった文字・まだの文字は今までどおり一番くっきりした描き方のままで、色の30dpフェザーも同じ位置に保っています。あわせて、1文字が上がりきるまでの幅を1.4文字から2.4文字へ広げ、前後の文字と波のように連なって持ち上がるようにしました（通常画面・プレーヤーモードの歌詞タブ・曲タブの1行プレビューすべて）。②「at Music」の「よく聴いた曲」に、アルバムジャケットの小さなサムネイルを出せるようにしました。再生中に受け取ったジャケットを96px角のJPEG（数KB）にして曲ごとに保存し、上限200枚を超えたら古いものから消します。表示は設定の「at Music」→「表示」→「曲リストにジャケットを表示」（既定ON）で切り替えられ、OFFにすると保存もしません。統計カードの共有画像にはジャケットを入れません（外へ出る画像に他人のジャケットを焼き込まないため）。統計をすべて消すと、集めたジャケットも一緒に消えます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Anl2dUemhwR3A_OConluGhuP_6hKVzeD&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Anl2dUemhwR3A_OConluGhuP_6hKVzeD/view?usp=drivesdk",
+      "latestVersionName": "1.8.4",
+      "latestVersionCode": 78,
+      "fileName": "ChargeClock-v1.8.4.apk",
+      "sizeBytes": 2074149,
+      "sha256": "90871473cc6715ef5221652738aaf0b975b647b13d6a57ee1763f0d25ee9dbf8",
+      "updatedAt": "2026-12-12T13:30:00+09:00",
+      "releaseNotes": "①音楽プレーヤーモードのアルバムジャケットを左右にスワイプしたときの動きを作り直しました。これまでは指の移動の16%しか動かず、手を離した瞬間にアニメーションなしで中央へ戻っていたため、ガクッと見えていました。今回は指にそのまま付いてきて、向きに合わせて最大8度傾き、動かすほど少し縮みます。しきい値（56dp）に届かずに離すと、ばねで滑らかに中央へ戻ります。しきい値を超えたら、そのままスワイプ方向へジャケット1枚ぶん以上送り出してから曲を切り替え、次のジャケットが反対側から入ってきます。曲の入れ替えは向きを持つスライド＋フェード＋少しの縮小で、次へ＝左へ抜けて右から入る／前へ＝右へ抜けて左から入る。曲名・歌手名も同じ向きに控えめにスライドし、操作バーの前へ／次へボタンでも同じ向きの動きになります。②「at Music」を「再生統計」に変更しました（設定の一覧・画面の見出し・共有画像のフッター・共有シート）。保存されている記録はそのまま読めます。③全体のアニメーションを強化しました。曲が変わったとき、背景のジャケット色アンビエントがパッと切り替わらず900msかけて溶け込みます（色は描画のときに読むので重くなりません）。メイン画面のジャケット色アンビエントも、設定OFFや再生終了で急に消えず黒へフェードします。再生／一時停止の記号は小さな所からばねで弾んで入れ替わり、再生統計の直近7日の棒グラフは下から伸び（期間を切り替えるとまた伸びる）、合計時間の「分」は小さくスライドして変わります。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.4",
+          "versionCode": 78,
+          "fileName": "ChargeClock-v1.8.4.apk",
+          "sizeBytes": 2074149,
+          "updatedAt": "2026-12-12T13:30:00+09:00",
+          "releaseNotes": "①音楽プレーヤーモードのアルバムジャケットを左右にスワイプしたときの動きを作り直しました。これまでは指の移動の16%しか動かず、手を離した瞬間にアニメーションなしで中央へ戻っていたため、ガクッと見えていました。今回は指にそのまま付いてきて、向きに合わせて最大8度傾き、動かすほど少し縮みます。しきい値（56dp）に届かずに離すと、ばねで滑らかに中央へ戻ります。しきい値を超えたら、そのままスワイプ方向へジャケット1枚ぶん以上送り出してから曲を切り替え、次のジャケットが反対側から入ってきます。曲の入れ替えは向きを持つスライド＋フェード＋少しの縮小で、次へ＝左へ抜けて右から入る／前へ＝右へ抜けて左から入る。曲名・歌手名も同じ向きに控えめにスライドし、操作バーの前へ／次へボタンでも同じ向きの動きになります。②「at Music」を「再生統計」に変更しました（設定の一覧・画面の見出し・共有画像のフッター・共有シート）。保存されている記録はそのまま読めます。③全体のアニメーションを強化しました。曲が変わったとき、背景のジャケット色アンビエントがパッと切り替わらず900msかけて溶け込みます（色は描画のときに読むので重くなりません）。メイン画面のジャケット色アンビエントも、設定OFFや再生終了で急に消えず黒へフェードします。再生／一時停止の記号は小さな所からばねで弾んで入れ替わり、再生統計の直近7日の棒グラフは下から伸び（期間を切り替えるとまた伸びる）、合計時間の「分」は小さくスライドして変わります。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0/view?usp=drivesdk",
+          "fileId": "1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0",
+          "sha256": "90871473cc6715ef5221652738aaf0b975b647b13d6a57ee1763f0d25ee9dbf8"
+        },
         {
           "versionName": "1.8.3",
           "versionCode": 77,
@@ -1023,9 +1035,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1Anl2dUemhwR3A_OConluGhuP_6hKVzeD",
-      "versionName": "1.8.3",
-      "versionCode": 77
+      "fileId": "1UpN6RZS39QXHd0n3B7NIVFjjnT1btjd0",
+      "versionName": "1.8.4",
+      "versionCode": 78
     },
     {
       "id": "raildia",
