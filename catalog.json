@@ -137,11 +137,11 @@
       "latestVersionCode": 77,
       "fileName": "ChargeClock-v1.8.3.apk",
       "sizeBytes": 2057765,
-      "sha256": "cc827355f7d49c90d9784e267dc16b9403b407faecaa352787e3f303915c896b",
+      "sha256": "45cfb0e4a0a10ff4bb80c3e6bcb223847ae619c3c8c1235b8259616e6fa5b7a7",
       "updatedAt": "2026-12-12T12:40:00+09:00",
       "releaseNotes": "①単語ごとのタイミングがある歌詞で、歌った文字が少し上に上がるモーションがガクガクしていたのを滑らかにしました。原因は計算ではなく描画で、Androidのテキスト描画は文字を焼くときに縦位置を1px単位へ丸めるため、1.5dp（約4px）の移動が数段の「カクッ」になっていました。そこで、動いている最中の文字だけをその幅に切り出した小さなテクスチャに描き、小数のYで置くようにしています（置くときにGPUが補間するので1pxずつ飛びません）。上がりきった文字・まだの文字は今までどおり一番くっきりした描き方のままで、色の30dpフェザーも同じ位置に保っています。あわせて、1文字が上がりきるまでの幅を1.4文字から2.4文字へ広げ、前後の文字と波のように連なって持ち上がるようにしました（通常画面・プレーヤーモードの歌詞タブ・曲タブの1行プレビューすべて）。②「at Music」の「よく聴いた曲」に、アルバムジャケットの小さなサムネイルを出せるようにしました。再生中に受け取ったジャケットを96px角のJPEG（数KB）にして曲ごとに保存し、上限200枚を超えたら古いものから消します。表示は設定の「at Music」→「表示」→「曲リストにジャケットを表示」（既定ON）で切り替えられ、OFFにすると保存もしません。統計カードの共有画像にはジャケットを入れません（外へ出る画像に他人のジャケットを焼き込まないため）。統計をすべて消すと、集めたジャケットも一緒に消えます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1601lvcFtOG_NosiWFqFKgxeicwDX_vn4&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1601lvcFtOG_NosiWFqFKgxeicwDX_vn4/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Anl2dUemhwR3A_OConluGhuP_6hKVzeD&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Anl2dUemhwR3A_OConluGhuP_6hKVzeD/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -151,10 +151,10 @@
           "sizeBytes": 2057765,
           "updatedAt": "2026-12-12T12:40:00+09:00",
           "releaseNotes": "①単語ごとのタイミングがある歌詞で、歌った文字が少し上に上がるモーションがガクガクしていたのを滑らかにしました。原因は計算ではなく描画で、Androidのテキスト描画は文字を焼くときに縦位置を1px単位へ丸めるため、1.5dp（約4px）の移動が数段の「カクッ」になっていました。そこで、動いている最中の文字だけをその幅に切り出した小さなテクスチャに描き、小数のYで置くようにしています（置くときにGPUが補間するので1pxずつ飛びません）。上がりきった文字・まだの文字は今までどおり一番くっきりした描き方のままで、色の30dpフェザーも同じ位置に保っています。あわせて、1文字が上がりきるまでの幅を1.4文字から2.4文字へ広げ、前後の文字と波のように連なって持ち上がるようにしました（通常画面・プレーヤーモードの歌詞タブ・曲タブの1行プレビューすべて）。②「at Music」の「よく聴いた曲」に、アルバムジャケットの小さなサムネイルを出せるようにしました。再生中に受け取ったジャケットを96px角のJPEG（数KB）にして曲ごとに保存し、上限200枚を超えたら古いものから消します。表示は設定の「at Music」→「表示」→「曲リストにジャケットを表示」（既定ON）で切り替えられ、OFFにすると保存もしません。統計カードの共有画像にはジャケットを入れません（外へ出る画像に他人のジャケットを焼き込まないため）。統計をすべて消すと、集めたジャケットも一緒に消えます。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1601lvcFtOG_NosiWFqFKgxeicwDX_vn4&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1601lvcFtOG_NosiWFqFKgxeicwDX_vn4/view?usp=drivesdk",
-          "fileId": "1601lvcFtOG_NosiWFqFKgxeicwDX_vn4",
-          "sha256": "cc827355f7d49c90d9784e267dc16b9403b407faecaa352787e3f303915c896b"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Anl2dUemhwR3A_OConluGhuP_6hKVzeD&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Anl2dUemhwR3A_OConluGhuP_6hKVzeD/view?usp=drivesdk",
+          "fileId": "1Anl2dUemhwR3A_OConluGhuP_6hKVzeD",
+          "sha256": "45cfb0e4a0a10ff4bb80c3e6bcb223847ae619c3c8c1235b8259616e6fa5b7a7"
         },
         {
           "versionName": "1.8.2",
@@ -1023,7 +1023,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1601lvcFtOG_NosiWFqFKgxeicwDX_vn4",
+      "fileId": "1Anl2dUemhwR3A_OConluGhuP_6hKVzeD",
       "versionName": "1.8.3",
       "versionCode": 77
     },
