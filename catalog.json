@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:05:00+09:00",
+  "updatedAt": "2026-12-12T17:10:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.5",
-      "latestVersionCode": 79,
-      "fileName": "ChargeClock-v1.8.5.apk",
+      "latestVersionName": "1.8.6",
+      "latestVersionCode": 80,
+      "fileName": "ChargeClock-v1.8.6.apk",
       "sizeBytes": 2074149,
-      "sha256": "87b61e9e1082a08dfd1ec3dbbbc3649c75523f67350c4748c6eb50c55c6f37a2",
-      "updatedAt": "2026-12-12T14:05:00+09:00",
-      "releaseNotes": "歌詞のある曲とない曲で移り変わる時、空いたスペースを埋める動きがガクガクだったのを直しました。音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）で、これまでは歌詞（または「歌詞取得中…」）の有無が切り替わる瞬間に1行歌詞の枠と上の余白が1フレームで現れたり消えたりしていたため、ジャケット・曲名・ビジュアライザー・シークバー・再生ボタンがガクッと上下に飛んでいました。今回は枠を余白ごと伸縮（出るときは下へ開き、消えるときは上へ縮む）＋フェードで動かすようにして、下の段が滑らかに押し下げ／押し上げされます（すべてアプリ共通の0.75倍速）。あわせて「歌詞取得中…」から歌詞（または間奏の「・・・」）に変わるときもクロスフェードにして、読み込みが終わった瞬間に文字がパッと差し替わらないようにしました。消えるあいだは直前まで出ていた中身のまま縮むので、空の帯が縮んで見えることもありません。歌詞の行が変わるときの縦スライドと、対応曲で1文字ずつ塗る動きは今までどおりです（通常画面の歌詞パネルは元から滑らかなので変更なし）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0/view?usp=drivesdk",
+      "sha256": "4d97c62c7434616fcb0099e341128bba8b63ac3ff4e1dc780a50197c20b70ce1",
+      "updatedAt": "2026-12-12T17:10:00+09:00",
+      "releaseNotes": "歌詞の提供元に Unison を追加し、自分の歌詞ファイル（.lrc / .ttml）を曲に登録できるようにしました。\n\n【Unison 追加】コミュニティ提供の単語同期（TTML）の歌詞を、既定で AMLL の次に探します（設定で並べ替え・ON/OFF 可）。曲数はまだ少なめですが、邦楽の単語同期が増えます。利用条件（https://docs.betterlyrics.org/unison ）に合わせて、クレジットをOFFにしていても「Lyrics from Unison」は必ず表示します（投稿者名のクレジットは 2027-02-07 の猶予内に別途追加します）。\n\n【自分の歌詞ファイル】どの提供元にも無い曲は、設定の「自分の歌詞ファイル」から、いま再生している曲に自分の .lrc / .ttml を登録できます。ファイルは端末の中だけに保存し、どこにも送信しません。曲名・アーティスト・長さの組で結びつくので、同じ曲名の別バージョンには出ません。登録済みは一覧からいつでも消せます。取り込んだ歌詞はどの提供元よりも先に使われ、クレジットは「自分の歌詞ファイル」と出ます。\n\nあわせて、提供元が増えたときの設定画面の件数表示と、キャプチャ画像の保存先の2件の不具合を修正しました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.6",
+          "versionCode": 80,
+          "fileName": "ChargeClock-v1.8.6.apk",
+          "sizeBytes": 2074149,
+          "updatedAt": "2026-12-12T17:10:00+09:00",
+          "releaseNotes": "歌詞の提供元に Unison を追加し、自分の歌詞ファイル（.lrc / .ttml）を曲に登録できるようにしました。\n\n【Unison 追加】コミュニティ提供の単語同期（TTML）の歌詞を、既定で AMLL の次に探します（設定で並べ替え・ON/OFF 可）。曲数はまだ少なめですが、邦楽の単語同期が増えます。利用条件（https://docs.betterlyrics.org/unison ）に合わせて、クレジットをOFFにしていても「Lyrics from Unison」は必ず表示します（投稿者名のクレジットは 2027-02-07 の猶予内に別途追加します）。\n\n【自分の歌詞ファイル】どの提供元にも無い曲は、設定の「自分の歌詞ファイル」から、いま再生している曲に自分の .lrc / .ttml を登録できます。ファイルは端末の中だけに保存し、どこにも送信しません。曲名・アーティスト・長さの組で結びつくので、同じ曲名の別バージョンには出ません。登録済みは一覧からいつでも消せます。取り込んだ歌詞はどの提供元よりも先に使われ、クレジットは「自分の歌詞ファイル」と出ます。\n\nあわせて、提供元が増えたときの設定画面の件数表示と、キャプチャ画像の保存先の2件の不具合を修正しました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6/view?usp=drivesdk",
+          "fileId": "1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6",
+          "sha256": "4d97c62c7434616fcb0099e341128bba8b63ac3ff4e1dc780a50197c20b70ce1"
+        },
         {
           "versionName": "1.8.5",
           "versionCode": 79,
@@ -1047,9 +1059,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1c9akFJOSpgmXMrZYlwsvYlHTS4-GAwe0",
-      "versionName": "1.8.5",
-      "versionCode": 79
+      "fileId": "1QKXexHJkRKJ63xTNbviaLt-DPEWqqAH6",
+      "versionName": "1.8.6",
+      "versionCode": 80
     },
     {
       "id": "raildia",
@@ -1549,4 +1561,4 @@
       ]
     }
   ]
-}
+        }
