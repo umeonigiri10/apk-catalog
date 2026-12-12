@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:52:00+09:00",
+  "updatedAt": "2026-12-12T12:40:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.2",
-      "latestVersionCode": 76,
-      "fileName": "ChargeClock-v1.8.2.apk",
+      "latestVersionName": "1.8.3",
+      "latestVersionCode": 77,
+      "fileName": "ChargeClock-v1.8.3.apk",
       "sizeBytes": 2057765,
-      "sha256": "dd856b92720227a6fee3a5bd41cf727ca535992b3ce49f0fcefd5e7b74b28759",
-      "updatedAt": "2026-12-12T10:52:00+09:00",
-      "releaseNotes": "①設定の一番下に「at Music」タブを追加しました。再生中の曲を1秒ごとに見て、今月・過去の月・年間まとめの総再生時間と回数、よく聴いた曲トップ5、よく聴いたアーティストトップ5、直近7日のグラフを表示します。15秒以上（曲が短いときは曲の長さの40%以上）聴くと1回と数え、シーク・巻き戻し・一時停止では二重に数えません。月が変わっても過去の月の記録は残り、期間を切り替えて見られます。集計のON/OFF（最初からON）と、表示中の期間だけの記録リセット（確認ダイアログつき）があります。「統計カードを共有」で、期間・合計・グラフ・ランキングをまとめた画像を共有シートへ出せます（ジャケット画像は含みません）。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、単語ごとのタイミングがある曲では歌詞タブと同じように1文字ずつ左から白くしていく表示にしました（行単位の歌詞は今までどおり単色）。v1.8.1の行の入れ替わり（フェード＋縦スライド）はそのままです。③同じ画面のシークバーの動きを滑らかにしました。これまでは1秒ごとの画面更新に合わせて位置が飛んでいましたが、描画のたびに現在位置を進めるようにして、通常画面のシークバーと同じ波の速さ・波長でなめらかに追従します。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1nmLwpDkdL_9H9sgABQDcrSWAeOUkHNqk&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1nmLwpDkdL_9H9sgABQDcrSWAeOUkHNqk/view?usp=drivesdk",
+      "sha256": "cc827355f7d49c90d9784e267dc16b9403b407faecaa352787e3f303915c896b",
+      "updatedAt": "2026-12-12T12:40:00+09:00",
+      "releaseNotes": "①単語ごとのタイミングがある歌詞で、歌った文字が少し上に上がるモーションがガクガクしていたのを滑らかにしました。原因は計算ではなく描画で、Androidのテキスト描画は文字を焼くときに縦位置を1px単位へ丸めるため、1.5dp（約4px）の移動が数段の「カクッ」になっていました。そこで、動いている最中の文字だけをその幅に切り出した小さなテクスチャに描き、小数のYで置くようにしています（置くときにGPUが補間するので1pxずつ飛びません）。上がりきった文字・まだの文字は今までどおり一番くっきりした描き方のままで、色の30dpフェザーも同じ位置に保っています。あわせて、1文字が上がりきるまでの幅を1.4文字から2.4文字へ広げ、前後の文字と波のように連なって持ち上がるようにしました（通常画面・プレーヤーモードの歌詞タブ・曲タブの1行プレビューすべて）。②「at Music」の「よく聴いた曲」に、アルバムジャケットの小さなサムネイルを出せるようにしました。再生中に受け取ったジャケットを96px角のJPEG（数KB）にして曲ごとに保存し、上限200枚を超えたら古いものから消します。表示は設定の「at Music」→「表示」→「曲リストにジャケットを表示」（既定ON）で切り替えられ、OFFにすると保存もしません。統計カードの共有画像にはジャケットを入れません（外へ出る画像に他人のジャケットを焼き込まないため）。統計をすべて消すと、集めたジャケットも一緒に消えます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1601lvcFtOG_NosiWFqFKgxeicwDX_vn4&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1601lvcFtOG_NosiWFqFKgxeicwDX_vn4/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.3",
+          "versionCode": 77,
+          "fileName": "ChargeClock-v1.8.3.apk",
+          "sizeBytes": 2057765,
+          "updatedAt": "2026-12-12T12:40:00+09:00",
+          "releaseNotes": "①単語ごとのタイミングがある歌詞で、歌った文字が少し上に上がるモーションがガクガクしていたのを滑らかにしました。原因は計算ではなく描画で、Androidのテキスト描画は文字を焼くときに縦位置を1px単位へ丸めるため、1.5dp（約4px）の移動が数段の「カクッ」になっていました。そこで、動いている最中の文字だけをその幅に切り出した小さなテクスチャに描き、小数のYで置くようにしています（置くときにGPUが補間するので1pxずつ飛びません）。上がりきった文字・まだの文字は今までどおり一番くっきりした描き方のままで、色の30dpフェザーも同じ位置に保っています。あわせて、1文字が上がりきるまでの幅を1.4文字から2.4文字へ広げ、前後の文字と波のように連なって持ち上がるようにしました（通常画面・プレーヤーモードの歌詞タブ・曲タブの1行プレビューすべて）。②「at Music」の「よく聴いた曲」に、アルバムジャケットの小さなサムネイルを出せるようにしました。再生中に受け取ったジャケットを96px角のJPEG（数KB）にして曲ごとに保存し、上限200枚を超えたら古いものから消します。表示は設定の「at Music」→「表示」→「曲リストにジャケットを表示」（既定ON）で切り替えられ、OFFにすると保存もしません。統計カードの共有画像にはジャケットを入れません（外へ出る画像に他人のジャケットを焼き込まないため）。統計をすべて消すと、集めたジャケットも一緒に消えます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1601lvcFtOG_NosiWFqFKgxeicwDX_vn4&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1601lvcFtOG_NosiWFqFKgxeicwDX_vn4/view?usp=drivesdk",
+          "fileId": "1601lvcFtOG_NosiWFqFKgxeicwDX_vn4",
+          "sha256": "cc827355f7d49c90d9784e267dc16b9403b407faecaa352787e3f303915c896b"
+        },
         {
           "versionName": "1.8.2",
           "versionCode": 76,
@@ -1011,9 +1023,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1nmLwpDkdL_9H9sgABQDcrSWAeOUkHNqk",
-      "versionName": "1.8.2",
-      "versionCode": 76
+      "fileId": "1601lvcFtOG_NosiWFqFKgxeicwDX_vn4",
+      "versionName": "1.8.3",
+      "versionCode": 77
     },
     {
       "id": "raildia",
