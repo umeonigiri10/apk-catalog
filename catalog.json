@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:05:00+09:00",
+  "updatedAt": "2026-12-12T10:40:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。",
-      "latestVersionName": "1.8.1",
-      "latestVersionCode": 75,
-      "fileName": "ChargeClock-v1.8.1.apk",
-      "sizeBytes": 2024581,
-      "sha256": "75a36c572163352cc16e68f2bb2332e94af3a3d5d917dad473af77da6313ab0f",
-      "updatedAt": "2026-12-12T09:05:00+09:00",
-      "releaseNotes": "①設定に「両方（自動反映）」を追加。本番（充電中に出る画面）と疑似（プレビュー）の設定を、本番／疑似／両方の3択で選べます。「両方」を選ぶと、どの設定を変えても本番と疑似の両方へ自動で保存され、バッジが「編集中 · 本番＋疑似」・説明も「両方に保存されます」に変わります。丸ごとコピーではなく変えた項目だけを両方へ当てるので、変えていない項目の違い（明るさなど）はそのまま残ります。曲ごとの歌詞タイミング調整や通知アプリの選択も両方に入り、既存のコピーボタンも残しています。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、行が変わるときにフェード＋縦スライドで滑らかに動かすようにしました。次の行へ進むときは下からスッと入って古い行が上へ抜け、シークで前に戻したときは逆向きになります（枠の外は切り取るので行からはみ出しません）。③アンビエントを強化し、音に合わせて動かすようにしました。「デザイン」タブに「音に合わせて動かす（オーディオ連動）」トグル（既定ON）と「アンビエントの強さ」（控えめ／標準／くっきり）を追加。再生中は低音に合わせて光の半径・濃さ・グラデーションの伸びが脈打ち、中高音と低音の差で光の位置がわずかに揺れます（フレームごとに滑らかに補間し、無音やビジュアライザーが取れないときは静止して点滅しません）。ベースのアンビエントも少しだけ濃くしました。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1NdV-VItAxoBcD_gc3dmMvhED6Q-WytRa/view?usp=drivesdk",
+      "latestVersionName": "1.8.2",
+      "latestVersionCode": 76,
+      "fileName": "ChargeClock-v1.8.2.apk",
+      "sizeBytes": 2057765,
+      "sha256": "b6d4d545023de21df59cff9c33248e7b050a432eca94c4f36ebdcd753b9a1d03",
+      "updatedAt": "2026-12-12T10:40:00+09:00",
+      "releaseNotes": "①設定の一番下に「at Music」タブを追加しました。再生中の曲を1秒ごとに見て、今月・過去の月・年間まとめの総再生時間と回数、よく聴いた曲トップ5、よく聴いたアーティストトップ5、直近7日のグラフを表示します。15秒以上（曲が短いときは曲の長さの40%以上）聴くと1回と数え、シーク・巻き戻し・一時停止では二重に数えません。月が変わっても過去の月の記録は残り、期間を切り替えて見られます。集計のON/OFF（最初からON）と、表示中の期間だけの記録リセット（確認ダイアログつき）があります。「統計カードを共有」で、期間・合計・グラフ・ランキングをまとめた画像を共有シートへ出せます（ジャケット画像は含みません）。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、単語ごとのタイミングがある曲では歌詞タブと同じように1文字ずつ左から白くしていく表示にしました（行単位の歌詞は今までどおり単色）。v1.8.1の行の入れ替わり（フェード＋縦スライド）はそのままです。③同じ画面のシークバーの動きを滑らかにしました。これまでは1秒ごとの画面更新に合わせて位置が飛んでいましたが、描画のたびに現在位置を進めるようにして、通常画面のシークバーと同じ波の速さ・波長でなめらかに追従します。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.8.2",
+          "versionCode": 76,
+          "fileName": "ChargeClock-v1.8.2.apk",
+          "sizeBytes": 2057765,
+          "updatedAt": "2026-12-12T10:40:00+09:00",
+          "releaseNotes": "①設定の一番下に「at Music」タブを追加しました。再生中の曲を1秒ごとに見て、今月・過去の月・年間まとめの総再生時間と回数、よく聴いた曲トップ5、よく聴いたアーティストトップ5、直近7日のグラフを表示します。15秒以上（曲が短いときは曲の長さの40%以上）聴くと1回と数え、シーク・巻き戻し・一時停止では二重に数えません。月が変わっても過去の月の記録は残り、期間を切り替えて見られます。集計のON/OFF（最初からON）と、表示中の期間だけの記録リセット（確認ダイアログつき）があります。「統計カードを共有」で、期間・合計・グラフ・ランキングをまとめた画像を共有シートへ出せます（ジャケット画像は含みません）。②音楽プレーヤーモードの「曲」タブ（ジャケット拡大画面）の1行歌詞を、単語ごとのタイミングがある曲では歌詞タブと同じように1文字ずつ左から白くしていく表示にしました（行単位の歌詞は今までどおり単色）。v1.8.1の行の入れ替わり（フェード＋縦スライド）はそのままです。③同じ画面のシークバーの動きを滑らかにしました。これまでは1秒ごとの画面更新に合わせて位置が飛んでいましたが、描画のたびに現在位置を進めるようにして、通常画面のシークバーと同じ波の速さ・波長でなめらかに追従します。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b/view?usp=drivesdk",
+          "fileId": "1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b",
+          "sha256": "b6d4d545023de21df59cff9c33248e7b050a432eca94c4f36ebdcd753b9a1d03"
+        },
         {
           "versionName": "1.8.1",
           "versionCode": 75,
@@ -999,9 +1011,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1w9Y6SaOM_0L6sSlWKq3s3PdNBOl2sxvz",
-      "versionName": "1.8.1",
-      "versionCode": 75
+      "fileId": "1haZ19uMQhlH6AgNI5J6Y71I4p8YQ1W9b",
+      "versionName": "1.8.2",
+      "versionCode": 76
     },
     {
       "id": "raildia",
