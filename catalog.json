@@ -137,7 +137,7 @@
       "latestVersionCode": 81,
       "fileName": "ChargeClock-v1.9.0.apk",
       "sizeBytes": 2090533,
-      "sha256": "b2a66baf9d15d44faea63e11ed0605d3b3d1ab89adcee6afccbae9974e285411",
+      "sha256": "17f590a8e2c1dbc368238ff1aabf809fe543d4d010f03d060777986f276c26fb",
       "updatedAt": "2026-12-13T07:45:00+09:00",
       "releaseNotes": "設定に「横向きを許可する」を追加しました。ONにすると端末の向きに追従し、横向きのときは時計と再生中の音楽を左右2列で表示します。\n\n【通常の充電画面】左に充電状態・時計・日付・バッテリー残量・残り時間、右に再生中の音楽（ジャケット・曲名・シークバー・操作）・1行歌詞・通知一覧を並べます。縦向きの見た目はこれまでどおりです。\n\n【音楽プレーヤーモード】曲タブは左に大きな角丸ジャケット（左右スワイプで曲送り）、右にタブ切替・曲名/アーティスト・1行歌詞・ビジュアライザー・シークバー・再生/前後ボタン。歌詞タブは左にミニジャケット・曲名・シークバー・操作、右に上下フェードつきの歌詞一覧を置きます。\n\n【設定の場所】「時計・表示」に「画面の向き」を新設しました。これまでの「縦画面を維持」はこのスイッチに統合し、OFF（既定）は縦画面で固定、ONで横向きを許可します（前の版で「縦画面を維持」を切っていた場合は横向き許可を引き継ぎます）。\n\nOFFのときも、本番のスクリーンセーバーが端末の回転で横長になった場合は、縦向きの画面をそのまま縮めて中央に表示します（横向きの2列にはなりません）。プレビューで端末を回すと、その場で切り替わりを確かめられます。テスト1235件。",
       "downloadUrl": "https://drive.usercontent.google.com/download?id=1CUBEUgclpEe1UGrugw1gYs_qA9bc-e81&export=download&confirm=t",
@@ -154,7 +154,7 @@
           "downloadUrl": "https://drive.usercontent.google.com/download?id=1CUBEUgclpEe1UGrugw1gYs_qA9bc-e81&export=download&confirm=t",
           "driveViewUrl": "https://drive.google.com/file/d/1CUBEUgclpEe1UGrugw1gYs_qA9bc-e81/view?usp=drivesdk",
           "fileId": "1CUBEUgclpEe1UGrugw1gYs_qA9bc-e81",
-          "sha256": "b2a66baf9d15d44faea63e11ed0605d3b3d1ab89adcee6afccbae9974e285411"
+          "sha256": "17f590a8e2c1dbc368238ff1aabf809fe543d4d010f03d060777986f276c26fb"
         },
         {
           "versionName": "1.8.6",
