@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T09:12:00+09:00",
+  "updatedAt": "2026-12-13T17:29:06+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.1",
-      "latestVersionCode": 82,
-      "fileName": "ChargeClock-v1.9.1.apk",
-      "sizeBytes": 2106917,
-      "sha256": "9d40de0c57e47967a98702726ff3236567620db10497ff83fe9a3e56bce44e08",
-      "updatedAt": "2026-12-13T09:12:00+09:00",
-      "releaseNotes": "横向きのプレビューがすぐ設定画面に戻る不具合を修正（画面の回転でプレビューのまま保持）。間奏の「・・・」を歌詞の左寄せ位置に揃え、枠からはみ出さないように修正。ジャケットを左右にスライドするほど背景のアンビエントを薄くし、戻すと元の濃さに。曲ごとの歌詞タイミングは常に本番・疑似の両方へ保存し、プレーヤーと本番の画面にも即反映。曲⇄歌詞の切り替えで、ジャケット大⇄ミニジャケット・曲名/歌手名・シークバーと再生コントロールが、それぞれの位置と大きさへ滑らかに移動・変形（Shared Element Transition）。横向きは通知が無いとき左ペインいっぱいにジャケットを拡大し、通知が来たら縮みながら上へ。同じく横向きの曲タブでビジュアライザーを1行歌詞の下の中央へ、歌詞タブはUI全体を右へずらし、シークバーを7/8の長さに。テスト1261件。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1hC0C7Pdr-Eg770GO71PHfODKjeux8Xls&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1hC0C7Pdr-Eg770GO71PHfODKjeux8Xls/view?usp=drivesdk",
+      "latestVersionName": "1.9.2",
+      "latestVersionCode": 83,
+      "fileName": "ChargeClock-v1.9.2.apk",
+      "sizeBytes": 2123301,
+      "sha256": "6ee6762ea9106599b2b21b03d9911c908465c498bd07a34a81746ffc09b80883",
+      "updatedAt": "2026-12-13T17:29:06+09:00",
+      "releaseNotes": "設定画面の既定を「両方（本番・疑似）」に変更（変えた設定が本番と疑似の両方へ）。縦横を切り替えても、プレーヤーモード・曲/歌詞タブ・歌詞の開閉をそのまま保持。曲⇄歌詞の切り替えは選択カプセル1枚が横にスライド（2つ同時に色づく不具合の修正）。横向きでもシークバー・再生コントロールと曲名が左右ペイン間を移動・変形。アンビエントをジャケットの同系色に寄せ、明るく広く。通常の充電時計画面で黒い層に隠れていたアンビエントを修正（既定ON・既存端末は一度だけONへ）。歌詞の行送りを滑らかなイージングに。歌詞の大きさを80〜140%で調整（両方／プレーヤー／通常画面・その場プレビュー付き）。テスト1289件。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.2",
+          "versionCode": 83,
+          "fileName": "ChargeClock-v1.9.2.apk",
+          "sizeBytes": 2123301,
+          "updatedAt": "2026-12-13T17:29:06+09:00",
+          "releaseNotes": "設定画面の既定を「両方（本番・疑似）」に変更（変えた設定が本番と疑似の両方へ）。縦横を切り替えても、プレーヤーモード・曲/歌詞タブ・歌詞の開閉をそのまま保持。曲⇄歌詞の切り替えは選択カプセル1枚が横にスライド（2つ同時に色づく不具合の修正）。横向きでもシークバー・再生コントロールと曲名が左右ペイン間を移動・変形。アンビエントをジャケットの同系色に寄せ、明るく広く。通常の充電時計画面で黒い層に隠れていたアンビエントを修正（既定ON・既存端末は一度だけONへ）。歌詞の行送りを滑らかなイージングに。歌詞の大きさを80〜140%で調整（両方／プレーヤー／通常画面・その場プレビュー付き）。テスト1289件。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7/view?usp=drivesdk",
+          "fileId": "1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7",
+          "sha256": "6ee6762ea9106599b2b21b03d9911c908465c498bd07a34a81746ffc09b80883"
+        },
         {
           "versionName": "1.9.1",
           "versionCode": 82,
@@ -1083,7 +1095,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1hC0C7Pdr-Eg770GO71PHfODKjeux8Xls",
+      "fileId": "1mewTMLW6iNEHwJiJqKKACzLWYRqFpoR7",
       "versionName": "1.8.6",
       "versionCode": 80
     },
