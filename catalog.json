@@ -137,11 +137,11 @@
       "latestVersionCode": 86,
       "fileName": "ChargeClock-v1.9.5.apk",
       "sizeBytes": 2123301,
-      "sha256": "58776529c7786d19e3014bbd3ecf7d4a6bc3414ec5e6f568fc7a2dfe0cc77416",
+      "sha256": "e8e7ebdad0bb6af4a8ad2652dff9e8bee06326785d7b8f8ac3278269a886d987",
       "updatedAt": "2026-12-14T08:30:00+09:00",
       "releaseNotes": "通常画面⇄音楽プレーヤーモードの開閉アニメーションを作り直しました。実機の動画で、開く瞬間と閉じる瞬間にジャケットが画面の右下へ吹き飛び、曲名やシークバーが2重に重なってカクカクしていたためです。原因は2つで、①通常画面とプレーヤーを別々のアニメーション（AnimatedVisibility 2つ）で動かしていたため、共有部品が互いの位置へ同時に飛んでいたこと、②移動中のたびにレイアウトを測り直す設定（RemeasureToBounds）が残っていて、毎フレームの組み直しでフレームが落ちていたことです。今回は画面の切り替えを1つのアニメーション（AnimatedContent）にまとめ、通常画面が先に消えてからプレーヤーが少し大きくなりながら出るようにしました（閉じるときは逆）。ジャケット・曲名・操作バーを開閉で動かす動きは、移動中に元の場所と次の場所の2枚が同時に描かれて2重に見えるため、やめました。曲⇄歌詞のタブ切り替えでの部品の移動はそのまま残し、こちらも測り直しをやめて軽くしています。\n\nテスト1318件。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1nfpaOQ4okRut30PbQOp6BIur1L73uvQr&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1nfpaOQ4okRut30PbQOp6BIur1L73uvQr/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -151,10 +151,10 @@
           "sizeBytes": 2123301,
           "updatedAt": "2026-12-14T08:30:00+09:00",
           "releaseNotes": "通常画面⇄音楽プレーヤーモードの開閉アニメーションを作り直しました。実機の動画で、開く瞬間と閉じる瞬間にジャケットが画面の右下へ吹き飛び、曲名やシークバーが2重に重なってカクカクしていたためです。原因は2つで、①通常画面とプレーヤーを別々のアニメーション（AnimatedVisibility 2つ）で動かしていたため、共有部品が互いの位置へ同時に飛んでいたこと、②移動中のたびにレイアウトを測り直す設定（RemeasureToBounds）が残っていて、毎フレームの組み直しでフレームが落ちていたことです。今回は画面の切り替えを1つのアニメーション（AnimatedContent）にまとめ、通常画面が先に消えてからプレーヤーが少し大きくなりながら出るようにしました（閉じるときは逆）。ジャケット・曲名・操作バーを開閉で動かす動きは、移動中に元の場所と次の場所の2枚が同時に描かれて2重に見えるため、やめました。曲⇄歌詞のタブ切り替えでの部品の移動はそのまま残し、こちらも測り直しをやめて軽くしています。\n\nテスト1318件。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5/view?usp=drivesdk",
-          "fileId": "1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5",
-          "sha256": "58776529c7786d19e3014bbd3ecf7d4a6bc3414ec5e6f568fc7a2dfe0cc77416"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1nfpaOQ4okRut30PbQOp6BIur1L73uvQr&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1nfpaOQ4okRut30PbQOp6BIur1L73uvQr/view?usp=drivesdk",
+          "fileId": "1nfpaOQ4okRut30PbQOp6BIur1L73uvQr",
+          "sha256": "e8e7ebdad0bb6af4a8ad2652dff9e8bee06326785d7b8f8ac3278269a886d987"
         },
         {
           "versionName": "1.9.4",
@@ -1131,7 +1131,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1qfjBoutqXsUQqG6k2jAh2sdxR7k1PYx5",
+      "fileId": "1nfpaOQ4okRut30PbQOp6BIur1L73uvQr",
       "versionName": "1.9.5",
       "versionCode": 86
     },
