@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:44:19+09:00",
+  "updatedAt": "2026-12-14T06:55:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.3",
-      "latestVersionCode": 84,
-      "fileName": "ChargeClock-v1.9.3.apk",
+      "latestVersionName": "1.9.4",
+      "latestVersionCode": 85,
+      "fileName": "ChargeClock-v1.9.4.apk",
       "sizeBytes": 2123301,
-      "sha256": "d67d46f0f72551303d668432c5d2c144c7cb3012cbcaa7d6e0438a2d15bb6728",
-      "updatedAt": "2026-12-13T18:44:19+09:00",
-      "releaseNotes": "通常画面⇄プレーヤーモードで、ジャケット・操作バー・曲名/歌手名が画面上の元の場所からスッと移動・変形（1つの SharedTransitionLayout、曲⇄歌詞の切り替えとは別キー。プレーヤーの幕はフェードのみ）。ジャケットを横にスライドすると、すりガラス風に曇る（ぼかし0→14dp・白い霞み0→0.20、離して戻せば晴れ、送り出すと曇ったまま飛ぶ）。テスト1302件。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1YhXrAWiguCQ8_Nt24gbI4A9UDZUClqNB&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1YhXrAWiguCQ8_Nt24gbI4A9UDZUClqNB/view?usp=drivesdk",
+      "sha256": "2baea192f294e2eaf69cbf0bf100da5441dcf9db5a74aa237461dd365c1ddbe0",
+      "updatedAt": "2026-12-14T06:55:00+09:00",
+      "releaseNotes": "横向きの通常画面で、歌詞と通知の間にできていた大きな空白を解消しました（通知が歌詞のすぐ下に続きます）。アンビエントの色が、ジャケットの小さな差し色（黄色メインに小さなピンクの×など）に引っ張られないようにしました（面積のある色だけをアクセントに使います）。音楽プレーヤーモードが一回り小さく縮んでいたのを直し、画面の端から端まで使えるようにしました。通常画面⇄プレーヤーモードの移動で、曲名・歌手名が引き伸ばされて2重に重なったり位置がズレたりするのを直しました。\n\nテスト1311件。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.4",
+          "versionCode": 85,
+          "fileName": "ChargeClock-v1.9.4.apk",
+          "sizeBytes": 2123301,
+          "updatedAt": "2026-12-14T06:55:00+09:00",
+          "releaseNotes": "横向きの通常画面で、歌詞と通知の間にできていた大きな空白を解消しました（通知が歌詞のすぐ下に続きます）。アンビエントの色が、ジャケットの小さな差し色（黄色メインに小さなピンクの×など）に引っ張られないようにしました（面積のある色だけをアクセントに使います）。音楽プレーヤーモードが一回り小さく縮んでいたのを直し、画面の端から端まで使えるようにしました。通常画面⇄プレーヤーモードの移動で、曲名・歌手名が引き伸ばされて2重に重なったり位置がズレたりするのを直しました。\n\nテスト1311件。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW/view?usp=drivesdk",
+          "fileId": "1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW",
+          "sha256": "2baea192f294e2eaf69cbf0bf100da5441dcf9db5a74aa237461dd365c1ddbe0"
+        },
         {
           "versionName": "1.9.3",
           "versionCode": 84,
@@ -1107,9 +1119,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1YhXrAWiguCQ8_Nt24gbI4A9UDZUClqNB",
-      "versionName": "1.9.3",
-      "versionCode": 84
+      "fileId": "1YulF3D24i6wW3Enw_psV8Cch6CuVxvJW",
+      "versionName": "1.9.4",
+      "versionCode": 85
     },
     {
       "id": "raildia",
