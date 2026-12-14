@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:30:00+09:00",
+  "updatedAt": "2026-12-14T17:41:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,28 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.5",
-      "latestVersionCode": 86,
-      "fileName": "ChargeClock-v1.9.5.apk",
+      "latestVersionName": "1.9.6",
+      "latestVersionCode": 87,
+      "fileName": "ChargeClock-v1.9.6.apk",
       "sizeBytes": 2123301,
-      "sha256": "e8e7ebdad0bb6af4a8ad2652dff9e8bee06326785d7b8f8ac3278269a886d987",
-      "updatedAt": "2026-12-14T08:30:00+09:00",
-      "releaseNotes": "通常画面⇄音楽プレーヤーモードの開閉アニメーションを作り直しました。実機の動画で、開く瞬間と閉じる瞬間にジャケットが画面の右下へ吹き飛び、曲名やシークバーが2重に重なってカクカクしていたためです。原因は2つで、①通常画面とプレーヤーを別々のアニメーション（AnimatedVisibility 2つ）で動かしていたため、共有部品が互いの位置へ同時に飛んでいたこと、②移動中のたびにレイアウトを測り直す設定（RemeasureToBounds）が残っていて、毎フレームの組み直しでフレームが落ちていたことです。今回は画面の切り替えを1つのアニメーション（AnimatedContent）にまとめ、通常画面が先に消えてからプレーヤーが少し大きくなりながら出るようにしました（閉じるときは逆）。ジャケット・曲名・操作バーを開閉で動かす動きは、移動中に元の場所と次の場所の2枚が同時に描かれて2重に見えるため、やめました。曲⇄歌詞のタブ切り替えでの部品の移動はそのまま残し、こちらも測り直しをやめて軽くしています。\n\nテスト1318件。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1nfpaOQ4okRut30PbQOp6BIur1L73uvQr&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1nfpaOQ4okRut30PbQOp6BIur1L73uvQr/view?usp=drivesdk",
+      "sha256": "0ac6bf7c6462886b7441b0fe27298869534fc958d2baece65aaad4221ab591fb",
+      "updatedAt": "2026-12-14T17:41:00+09:00",
+      "releaseNotes": "通常画面⇄音楽プレーヤーモードのあいだで、ジャケットが「2重に表示されず、1枚のまま滑らかに移動・拡大縮小」するよう作り直しました。これまでは Compose の共有要素アニメーション（sharedBounds）を使っていたため、移動のあいだ元の場所と次の場所の2枚が同時に描かれ、ジャケットや文字が2重に重なって見えていました（移動をやめてフェードにすると、今度は移動そのものが無くなっていました）。\\n\\n今回は sharedBounds をやめ、①通常画面側とプレーヤー側それぞれのジャケットの位置（画面上の矩形と角丸）を onGloballyPositioned で記録し、②切り替えのあいだは両側の実物のジャケットを alpha 0 にして場所だけ確保し、③最前面に置いた1枚のジャケットだけを、開始の矩形から到着の矩形へ360ms（0.75倍速で約270ms）で補間して移動・拡大縮小します。着地と同時にオーバーレイを外して実物を表示するので、移動の最後の位置にそのまま収まります。到着側がまだ計測できていないときは、画面外へ飛ばさずフェードにフォールバックします。\\n\\n周りの時計・曲名・操作バーは、これまでどおり1つの AnimatedContent によるフェード切り替えのままです（画面全体の拡大／縮小は、移動が二重になるのと、ジャケットの画面上の位置がフレームごとに動いて到着先が定まらないため、やめました）。曲⇄歌詞のタブ切り替えのアニメーション、横向き2列、すりガラス風スワイプ、アンビエント色抽出、歌詞サイズ設定などの既存機能はそのままです。\\n\\nテスト1339件（v1.9.5 の1318件から+21。移動中はジャケットが常に1枚＝画素の塊が1つであること、画面外へ飛ばないこと、着地で位置が飛ばないことを縦・横・開く・閉じるで確認）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.6",
+          "versionCode": 87,
+          "fileName": "ChargeClock-v1.9.6.apk",
+          "sizeBytes": 2123301,
+          "updatedAt": "2026-12-14T17:41:00+09:00",
+          "releaseNotes": "通常画面⇄音楽プレーヤーモードのあいだで、ジャケットが「2重に表示されず、1枚のまま滑らかに移動・拡大縮小」するよう作り直しました。これまでは Compose の共有要素アニメーション（sharedBounds）を使っていたため、移動のあいだ元の場所と次の場所の2枚が同時に描かれ、ジャケットや文字が2重に重なって見えていました（移動をやめてフェードにすると、今度は移動そのものが無くなっていました）。\\n\\n今回は sharedBounds をやめ、①通常画面側とプレーヤー側それぞれのジャケットの位置（画面上の矩形と角丸）を onGloballyPositioned で記録し、②切り替えのあいだは両側の実物のジャケットを alpha 0 にして場所だけ確保し、③最前面に置いた1枚のジャケットだけを、開始の矩形から到着の矩形へ360ms（0.75倍速で約270ms）で補間して移動・拡大縮小します。着地と同時にオーバーレイを外して実物を表示するので、移動の最後の位置にそのまま収まります。到着側がまだ計測できていないときは、画面外へ飛ばさずフェードにフォールバックします。\\n\\n周りの時計・曲名・操作バーは、これまでどおり1つの AnimatedContent によるフェード切り替えのままです（画面全体の拡大／縮小は、移動が二重になるのと、ジャケットの画面上の位置がフレームごとに動いて到着先が定まらないため、やめました）。曲⇄歌詞のタブ切り替えのアニメーション、横向き2列、すりガラス風スワイプ、アンビエント色抽出、歌詞サイズ設定などの既存機能はそのままです。\\n\\nテスト1339件（v1.9.5 の1318件から+21。移動中はジャケットが常に1枚＝画素の塊が1つであること、画面外へ飛ばないこと、着地で位置が飛ばないことを縦・横・開く・閉じるで確認）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B/view?usp=drivesdk",
+          "fileId": "1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B"
+        },
         {
           "versionName": "1.9.5",
           "versionCode": 86,
@@ -1131,9 +1142,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1nfpaOQ4okRut30PbQOp6BIur1L73uvQr",
-      "versionName": "1.9.5",
-      "versionCode": 86
+      "fileId": "1VFTH-cQOLmzct7BYfbhMRUB0mUGfNT1B",
+      "versionName": "1.9.6",
+      "versionCode": 87
     },
     {
       "id": "raildia",
