@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:35:00+09:00",
+  "updatedAt": "2026-12-16T06:49:25+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.11",
-      "latestVersionCode": 92,
-      "fileName": "ChargeClock-v1.9.11.apk",
-      "sizeBytes": 2139681,
-      "sha256": "9d6f5308d49a8655180691d49a0171251f1943436466bbe37fd2e12dd1dca612",
-      "updatedAt": "2026-12-15T17:35:00+09:00",
+      "latestVersionName": "1.9.12",
+      "latestVersionCode": 93,
+      "fileName": "ChargeClock-v1.9.12.apk",
+      "sizeBytes": 2140837,
+      "sha256": "bf0c3b97c79c9f8c633a03b7987872ac17bbf0a81d8065985093e0cdcf6a7836",
+      "updatedAt": "2026-12-16T06:49:25+09:00",
       "releaseNotes": "プレーヤーから通常画面に戻る時に、曲名・歌手名の大きさが急に変わるのを直しました。\n\n【画面の切り替え】音楽プレーヤーモードから通常画面へ戻る時、曲名がいったん大きく育ってから、到着した瞬間に小さくなる（＝文字の大きさが急に変わる）状態でした。画面の移動アニメーションが「通常画面 → プレーヤー」の向きだけを想定していて、**戻る時は始まりと到着の大きさが入れ替わって**いたためです。曲名・歌手名の大きさだけでなく、前へ／次へ・再生ボタンの記号の大きさ、再生ボタンの角丸、文字とボタンの色の移り変わりも、戻る時だけ逆向きになっていました。移動の向きに合わせて始まり側と到着側を選ぶようにして、**出発も到着も実物と同じ大きさ**でつながるようにしました。途中で文字の組み方が切り替わる所も、行の高さが飛ばないようにしています。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。\n\nテスト1413件（v1.9.10 の1409件から+4）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.12",
+          "versionCode": 93,
+          "fileName": "ChargeClock-v1.9.12.apk",
+          "sizeBytes": 2140837,
+          "sha256": "bf0c3b97c79c9f8c633a03b7987872ac17bbf0a81d8065985093e0cdcf6a7836",
+          "updatedAt": "2026-12-16T06:49:25+09:00",
+          "releaseNotes": "背景ボーカル（コーラス）の歌詞を、メインの歌詞の下に小さく表示するようにしました。動画の歌詞のように、メインの歌詞とは別に「（You put the load）」のような短い歌詞が下に出て、その区間のタイミングで歌った所から白くなります。背景ボーカルかどうかは TTML の ttm:role=\"x-bg\" で明示されているものだけを対象にし、role が無い歌詞を勝手に下へ動かすことはしません。通常画面とプレーヤーモードの歌詞タブの両方に出ます。\n\nあわせて、全体レビューで見つかった所を直しました。歌詞の通信で、応答が大きすぎる場合に 2MB までしか読まないようにし（読み込み過ぎで固まらないように）、User-Agent に含めていた連絡先メールアドレスは、それを求めている lrc.red と LRCLIB にだけ送るようにしました。歌詞のキャッシュを読む処理を裏のスレッドへ移し、画面を開いた瞬間にメインスレッドでファイルを読まないようにしました。曲送りのボタンは、同じアプリのセッションが複数見えるときに二重に曲が飛ばないよう1つにだけ送り、効かなかったときの送り直しも1回までに制限しました（別のアプリの曲が飛ぶのを防ぐため）。再生統計（at Music）は、集計をOFFからONに戻した時点ですでに再生中の曲でも数え直し、統計のリセットと同時に終わったジャケット保存がサムネイルを復活させないようにし、音楽を聴いていないときの無駄な保存も止めました。バックアップは、Android 12 以降の端末間コピーも含めてアプリのデータを対象外にしました（どれも端末内で作り直せるデータで、失うものはありません）。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。\n\nテスト1443件（v1.9.11 の1413件から+30）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI/view?usp=drivesdk",
+          "fileId": "16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI"
+        },
         {
           "versionName": "1.9.11",
           "versionCode": 92,
@@ -1199,8 +1211,8 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q",
-      "versionName": "1.9.11",
+      "fileId": "16Zt59Vz-LyQ5h5v3NXxezH7E5smWQ5EI",
+      "versionName": "1.9.12",
       "versionCode": 92
     },
     {
