@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:55:00+09:00",
+  "updatedAt": "2026-12-15T17:35:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.10",
-      "latestVersionCode": 91,
-      "fileName": "ChargeClock-v1.9.10.apk",
+      "latestVersionName": "1.9.11",
+      "latestVersionCode": 92,
+      "fileName": "ChargeClock-v1.9.11.apk",
       "sizeBytes": 2139681,
-      "sha256": "bf2bd7a8463db896efb8a4d2c7337d39034877bd297792c95e3393e59a58a9b2",
-      "updatedAt": "2026-12-15T08:55:00+09:00",
-      "releaseNotes": "歌詞の色付けと画面の切り替えの2点を直しました。\n\n【歌詞の色付け】カラオケ風に白くなる所が、**白・薄い・白** と虫食いになっていました（「謎に白くなってないところがある」）。歌った文字が少し浮き上がる演出のための切り出し描画の中だけ、色の境目が1文字ぶん左へずれていて、いま歌っている文字が薄いまま取り残されていたためです。切り出しの中でも色を同じ座標で塗るようにして、**いま歌っている文字まで正しく白く**なりました。（v1.9.9で入れた「色が後ろへ戻らない」処理はそのまま効いています）\n\n【画面の切り替え】通常画面⇄プレーヤーモードの移行で、到着した瞬間に曲名・歌手名がガクッと飛ぶのを直しました。移動中の文字を実物と同じ組み方（行の高さ・太さ）で組み、**歌手名の位置は記録した塊の下端から**置くようにしたので、出発・到着とも実物とぴたりと重なります。途中で組み方が切り替わる所も、文字の幅が常に補間した値になるよう補正しました。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。\n\nテスト1409件（v1.9.9 の1406件から+3）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1MSddZgjwPdlx0msNJ2MGLZFdFNO91YkC&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1MSddZgjwPdlx0msNJ2MGLZFdFNO91YkC/view?usp=drivesdk",
+      "sha256": "9d6f5308d49a8655180691d49a0171251f1943436466bbe37fd2e12dd1dca612",
+      "updatedAt": "2026-12-15T17:35:00+09:00",
+      "releaseNotes": "プレーヤーから通常画面に戻る時に、曲名・歌手名の大きさが急に変わるのを直しました。\n\n【画面の切り替え】音楽プレーヤーモードから通常画面へ戻る時、曲名がいったん大きく育ってから、到着した瞬間に小さくなる（＝文字の大きさが急に変わる）状態でした。画面の移動アニメーションが「通常画面 → プレーヤー」の向きだけを想定していて、**戻る時は始まりと到着の大きさが入れ替わって**いたためです。曲名・歌手名の大きさだけでなく、前へ／次へ・再生ボタンの記号の大きさ、再生ボタンの角丸、文字とボタンの色の移り変わりも、戻る時だけ逆向きになっていました。移動の向きに合わせて始まり側と到着側を選ぶようにして、**出発も到着も実物と同じ大きさ**でつながるようにしました。途中で文字の組み方が切り替わる所も、行の高さが飛ばないようにしています。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。\n\nテスト1413件（v1.9.10 の1409件から+4）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.11",
+          "versionCode": 92,
+          "fileName": "ChargeClock-v1.9.11.apk",
+          "sizeBytes": 2139681,
+          "sha256": "9d6f5308d49a8655180691d49a0171251f1943436466bbe37fd2e12dd1dca612",
+          "updatedAt": "2026-12-15T17:35:00+09:00",
+          "releaseNotes": "プレーヤーから通常画面に戻る時に、曲名・歌手名の大きさが急に変わるのを直しました。\n\n【画面の切り替え】音楽プレーヤーモードから通常画面へ戻る時、曲名がいったん大きく育ってから、到着した瞬間に小さくなる（＝文字の大きさが急に変わる）状態でした。画面の移動アニメーションが「通常画面 → プレーヤー」の向きだけを想定していて、**戻る時は始まりと到着の大きさが入れ替わって**いたためです。曲名・歌手名の大きさだけでなく、前へ／次へ・再生ボタンの記号の大きさ、再生ボタンの角丸、文字とボタンの色の移り変わりも、戻る時だけ逆向きになっていました。移動の向きに合わせて始まり側と到着側を選ぶようにして、**出発も到着も実物と同じ大きさ**でつながるようにしました。途中で文字の組み方が切り替わる所も、行の高さが飛ばないようにしています。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。\n\nテスト1413件（v1.9.10 の1409件から+4）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q/view?usp=drivesdk",
+          "fileId": "1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q"
+        },
         {
           "versionName": "1.9.10",
           "versionCode": 91,
@@ -1187,9 +1199,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1MSddZgjwPdlx0msNJ2MGLZFdFNO91YkC",
-      "versionName": "1.9.10",
-      "versionCode": 91
+      "fileId": "1gyAniDqibWUwcnjHPSBsr2bp7mLwo28q",
+      "versionName": "1.9.11",
+      "versionCode": 92
     },
     {
       "id": "raildia",
