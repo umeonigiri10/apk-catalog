@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T09:30:00+09:00",
+  "updatedAt": "2026-12-16T18:55:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -1349,16 +1349,28 @@
       "name": "英語マスター",
       "packageName": "com.umeonigiri.englishmaster",
       "description": "Vision Quest 70問・LEAP 2,300語・英文法Scramble 217問を1本にまとめた英語学習アプリ。四択／打ち込みクイズ・模擬試験・おふざけのドパガキモードつき。",
-      "latestVersionName": "1.2.1",
-      "latestVersionCode": 6,
-      "fileName": "EnglishMaster-v1.2.1.apk",
-      "sizeBytes": 1687977,
-      "updatedAt": "2026-12-05T19:16:00+09:00",
-      "releaseNotes": "アニメーション速度を0.75倍（所要時間4/3倍）に調整。全体の速度を決めるMOTION_SPEED_SCALE定数と、Material 3のMotionSchemeをまとめて減速するScaledMotionSchemeの追加。ドパガキモードの虹色回転・コンボの光・文字の跳ね・選択肢カードの色変化も同じ比率に統一。バネは減衰比を保ったまま剛性を0.5625倍にし、跳ね方はそのままにゆっくり化。出題・採点・学習記録は不変。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1InpAfJDVb4aGmBO7wihq5skjkXGB5yhG&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1InpAfJDVb4aGmBO7wihq5skjkXGB5yhG/view?usp=drivesdk",
+      "latestVersionName": "1.2.2",
+      "latestVersionCode": 7,
+      "fileName": "EnglishMaster-v1.2.2.apk",
+      "sizeBytes": 1687733,
+      "updatedAt": "2026-12-16T18:55:00+09:00",
+      "releaseNotes": "LEAP問題データを新しいもの（全2,300語・語義3,979件・多義語1,201語）に差し替えました。旧データで1つにまとまっていた語義（21語）を分割し、語義番号が飛んでいた5語（way・sort・craft・stake・token）も1からの連番に整理。語義本文の表記（半角括弧・読点など）も統一しています。UI・出題ロジック・学習記録・バックアップ形式は変更ありません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1xtKVl2KVzc-WWO973AT6-AWzdGNlBVto&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1xtKVl2KVzc-WWO973AT6-AWzdGNlBVto/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/englishmaster.png",
       "versions": [
+        {
+          "versionName": "1.2.2",
+          "versionCode": 7,
+          "fileName": "EnglishMaster-v1.2.2.apk",
+          "sizeBytes": 1687733,
+          "sha256": "254a56e2bab36b748d6087dbf19846703b33998fd3c3909ccf2cf478f7db95bb",
+          "updatedAt": "2026-12-16T18:55:00+09:00",
+          "releaseNotes": "LEAP問題データを新しいもの（全2,300語・語義3,979件・多義語1,201語）に差し替えました。旧データで1つにまとまっていた語義（21語）を分割し、語義番号が飛んでいた5語（way・sort・craft・stake・token）も1からの連番に整理。語義本文の表記（半角括弧・読点など）も統一しています。UI・出題ロジック・学習記録・バックアップ形式は変更ありません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1xtKVl2KVzc-WWO973AT6-AWzdGNlBVto&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1xtKVl2KVzc-WWO973AT6-AWzdGNlBVto/view?usp=drivesdk",
+          "fileId": "1xtKVl2KVzc-WWO973AT6-AWzdGNlBVto"
+        },
         {
           "versionName": "1.2.1",
           "versionCode": 6,
@@ -1425,7 +1437,8 @@
           "driveViewUrl": "https://drive.google.com/file/d/1anmdIf7ObQ3JhKWL6EUaYXDNO_3bVdPC/view?usp=drivesdk",
           "fileId": "1anmdIf7ObQ3JhKWL6EUaYXDNO_3bVdPC"
         }
-      ]
+      ],
+      "sha256": "254a56e2bab36b748d6087dbf19846703b33998fd3c3909ccf2cf478f7db95bb"
     },
     {
       "id": "tapshare",
