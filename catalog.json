@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:56:40+09:00",
+  "updatedAt": "2026-12-16T19:33:31+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.15",
-      "latestVersionCode": 96,
-      "fileName": "ChargeClock-v1.9.15.apk",
+      "latestVersionName": "1.9.16",
+      "latestVersionCode": 97,
+      "fileName": "ChargeClock-v1.9.16.apk",
       "sizeBytes": 2157221,
-      "sha256": "eaaf345bfd524139e68b822dd5bcd4119dcced1dc09c016a9d89176016a11a8a",
-      "updatedAt": "2026-12-16T18:56:40+09:00",
-      "releaseNotes": "背景ボーカルが始まる前の空白と、間奏の「・・・」が表示されていないときの空白をなくしました。\n\n【背景ボーカル】これまでは歌い始めより前も高さを確保していて空白になっていましたが、表示するときだけ行の高さが滑らかに展開するようにしました。現れるときはフェード＋下からの持ち上がり＋高さの展開、消えるときはその逆で、唐突に切り替わりません。プレーヤーの歌詞タブと通常画面の両方に反映しています。\n\n【間奏】「・・・」を表示していない区間では高さを持たないようにし、間奏に入ったときだけ自然に現れて、終わると収まります。「・・・」を表示しない設定のときの空白もなくしました。\n\n【LRCLIB】LRCLIB の Lyricsfile（YAML）に単語同期があれば、行同期の LRC より優先してカラオケ表示に使うようにしました。単語同期がない・解析できない場合は従来どおり LRC / プレーン歌詞にフォールバックします。\n\n【レビュー修正】ジャケット削除と保存の競合を修正、取り込み歌詞のファイル名を SHA-256 に変更（既存の保存歌詞はそのまま読めます）、開発環境の不要ファイルを Git 管理から除外、連絡先メールアドレスの送信先を lrc.red のみに整理しました。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD/view?usp=drivesdk",
+      "sha256": "eca0d06d7c7c6c5e7f749165fbb9900e4af39538d413cb7c6b240722a5ce5a5c",
+      "updatedAt": "2026-12-16T19:33:31+09:00",
+      "releaseNotes": "カラオケ型の歌詞の改行が遅れて見える問題を修正しました。\n\n【行切り替えの判定】歌詞の行切り替えを判定する更新間隔を250msから50msに短縮し、行の開始時刻を過ぎてから改行が始まるまでの待ちをなくしました。通常画面の歌詞パネル、プレーヤーの歌詞タブ（縦向き・横向き）、曲タブの1行歌詞プレビューに反映しています。横向きの歌詞タブと1行プレビューはこれまで1秒ごとの位置更新で行を切り替えていたため、改行が最大1秒ほど遅れることがありましたが、これも50msごとに判定するようにしました。カラオケの塗り位置自体は従来どおり正規の同期位置（60fps）のままです。\n\n【改行アニメーション】歌詞タブの段移動を420ms→290ms（アプリ共通の0.75倍速で560→387ms）に短縮しました。通常画面の行切り替えもフェード/スライドを320/360/240/300ms→220/260/180/220msに短縮し、キビキビと次の行が収まるようにしました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.16",
+          "versionCode": 97,
+          "fileName": "ChargeClock-v1.9.16.apk",
+          "sizeBytes": 2157221,
+          "sha256": "eca0d06d7c7c6c5e7f749165fbb9900e4af39538d413cb7c6b240722a5ce5a5c",
+          "updatedAt": "2026-12-16T19:33:31+09:00",
+          "releaseNotes": "カラオケ型の歌詞の改行が遅れて見える問題を修正しました。\n\n【行切り替えの判定】歌詞の行切り替えを判定する更新間隔を250msから50msに短縮し、行の開始時刻を過ぎてから改行が始まるまでの待ちをなくしました。通常画面の歌詞パネル、プレーヤーの歌詞タブ（縦向き・横向き）、曲タブの1行歌詞プレビューに反映しています。横向きの歌詞タブと1行プレビューはこれまで1秒ごとの位置更新で行を切り替えていたため、改行が最大1秒ほど遅れることがありましたが、これも50msごとに判定するようにしました。カラオケの塗り位置自体は従来どおり正規の同期位置（60fps）のままです。\n\n【改行アニメーション】歌詞タブの段移動を420ms→290ms（アプリ共通の0.75倍速で560→387ms）に短縮しました。通常画面の行切り替えもフェード/スライドを320/360/240/300ms→220/260/180/220msに短縮し、キビキビと次の行が収まるようにしました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD/view?usp=drivesdk",
+          "fileId": "1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD"
+        },
         {
           "versionName": "1.9.15",
           "versionCode": 96,
@@ -1247,9 +1259,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD",
-      "versionName": "1.9.15",
-      "versionCode": 96
+      "fileId": "1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD",
+      "versionName": "1.9.16",
+      "versionCode": 97
     },
     {
       "id": "raildia",
