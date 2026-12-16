@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:27:57+09:00",
+  "updatedAt": "2026-12-17T06:49:54+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.17",
-      "latestVersionCode": 98,
-      "fileName": "ChargeClock-v1.9.17.apk",
+      "latestVersionName": "1.9.18",
+      "latestVersionCode": 99,
+      "fileName": "ChargeClock-v1.9.18.apk",
       "sizeBytes": 2173605,
-      "sha256": "4a4bb316d0eb90478cd9d8c66c705be231ff710b95f07587763350895f8ebcc3",
-      "updatedAt": "2026-12-17T06:27:57+09:00",
-      "releaseNotes": "歌詞表示の3点を改善しました。\n\n【間奏・前奏の「・・・」】前奏は最初の歌詞が始まるまでの空白が2秒以上、間奏は前の歌詞の終了から次の歌詞の開始までの空白が5秒以上の場合のみ「・・・」を表示するようにしました。しきい値未満の区間では表示せず、直前の歌詞をそのまま出して余分な行高・空白を残しません。表示対象の区間内だけ表示し、背景ボーカルの表示中は間奏にしません。\n\n【行切り替えアニメーション】通常画面の歌詞の切り替えをゆったりした動きに変更しました（fadeIn 500ms／slideIn 650ms／fadeOut 400ms／slideOut 520ms、基準時間・0.75倍速、FastOutSlowInEasing）。プレーヤーモードの段移動も通常画面と同じ基準時間（650ms）に揃えました。歌詞の同期タイミング自体は変更していません。\n\n【手動スクロール】歌詞を上下にスワイプして曲全体の歌詞を閲覧できる機能を追加しました。歌詞行をタップするとその行の開始時刻へシークします（タイミング調整値と整合）。手動スクロール中は自動追従を停止し、最後の手動操作から5秒操作がなければ現在の再生位置の歌詞へ滑らかに戻ります。曲の切り替えで状態をリセットします。通常画面とプレーヤーモードの両方で動作します。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh/view?usp=drivesdk",
+      "sha256": "1ffa2c467dcbdb5f63a645c880e34246f0e3ae31283a6ad2797f28d304bb5a50",
+      "updatedAt": "2026-12-17T06:49:54+09:00",
+      "releaseNotes": "歌詞の行切り替えアニメーションだけを v1.9.17 より1.25倍速にしました。通常画面の歌詞切り替えは fadeIn 400ms／slideIn 520ms／fadeOut 320ms／slideOut 416ms（基準時間・0.75倍速、FastOutSlowInEasing）、プレーヤーモードの段移動も 650ms → 520ms に短縮して通常画面と基準時間を揃えました。アプリ全体の0.75倍速（MOTION_SPEED_SCALE）や、歌詞の同期タイミング・前奏/間奏の「・・・」条件・手動スクロールの仕様は変更していません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1u924-OQob0OjpZlR8pPKI0xFde5vrpju&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1u924-OQob0OjpZlR8pPKI0xFde5vrpju/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.18",
+          "versionCode": 99,
+          "fileName": "ChargeClock-v1.9.18.apk",
+          "sizeBytes": 2173605,
+          "sha256": "1ffa2c467dcbdb5f63a645c880e34246f0e3ae31283a6ad2797f28d304bb5a50",
+          "updatedAt": "2026-12-17T06:49:54+09:00",
+          "releaseNotes": "歌詞の行切り替えアニメーションだけを v1.9.17 より1.25倍速にしました。通常画面の歌詞切り替えは fadeIn 400ms／slideIn 520ms／fadeOut 320ms／slideOut 416ms（基準時間・0.75倍速、FastOutSlowInEasing）、プレーヤーモードの段移動も 650ms → 520ms に短縮して通常画面と基準時間を揃えました。アプリ全体の0.75倍速（MOTION_SPEED_SCALE）や、歌詞の同期タイミング・前奏/間奏の「・・・」条件・手動スクロールの仕様は変更していません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1u924-OQob0OjpZlR8pPKI0xFde5vrpju&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1u924-OQob0OjpZlR8pPKI0xFde5vrpju/view?usp=drivesdk",
+          "fileId": "1u924-OQob0OjpZlR8pPKI0xFde5vrpju"
+        },
         {
           "versionName": "1.9.17",
           "versionCode": 98,
@@ -1271,9 +1283,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh",
-      "versionName": "1.9.17",
-      "versionCode": 98
+      "fileId": "1u924-OQob0OjpZlR8pPKI0xFde5vrpju",
+      "versionName": "1.9.18",
+      "versionCode": 99
     },
     {
       "id": "raildia",
