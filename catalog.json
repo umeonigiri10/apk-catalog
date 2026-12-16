@@ -137,11 +137,11 @@
       "latestVersionCode": 95,
       "fileName": "ChargeClock-v1.9.14.apk",
       "sizeBytes": 2140837,
-      "sha256": "06e6d63157e1fe2bfaeb4c2a6bb6539d7eb4f19a89e9daa2d3c031af9653d82f",
+      "sha256": "c5e6a0dd5ba886017211915c572edc86993757e231676fb87819bac63154fa8f",
       "updatedAt": "2026-12-16T09:30:00+09:00",
       "releaseNotes": "背景ボーカル（コーラス）の出し方を「次のメイン歌詞に切り替わるまで」に直しました。\n\n【背景ボーカル】コーラスの文字は、その区間の歌い始め（単語のタイミングがあれば最初の単語）に達するまで出しません。表示が始まったあとは、メインの歌唱が終わっても、次のメイン歌詞に切り替わるまで出したままにします。これまでは区間自身の歌い終わりで消していたため、次の歌詞に移る前にコーラスが消えることがありました。次のメイン歌詞に切り替わるタイミングで前の歌詞のコーラスを消し、次の歌詞にコーラスがあればその開始時刻から出します。\n\n【間奏】背景ボーカルが表示対象として残っているあいだは、間奏の「・・・」に切り替えません。メインの歌唱が終わったことだけを理由に間奏扱いにしません。間奏の空行や歌詞と歌詞の長い空白に入っても、コーラスの親のメイン歌詞を出したままにします。\n\n【プレーヤー画面】プレーヤーの歌詞タブは、行ごとの表示可否を覚えておくのをやめて再生位置から直接決めるようにしたので、一時停止・シーク・再生速度変更でも位置どおりに同期します。曲タブの1行プレビューも、コーラスが残っているあいだは「・・・」ではなくメイン歌詞の行のままです。\n\nアプリ全体の動きは0.75倍速のまま、アンビエント・横向き2列・再生統計などは今までどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG/view?usp=drivesdk",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
         {
@@ -149,12 +149,12 @@
           "versionCode": 95,
           "fileName": "ChargeClock-v1.9.14.apk",
           "sizeBytes": 2140837,
-          "sha256": "06e6d63157e1fe2bfaeb4c2a6bb6539d7eb4f19a89e9daa2d3c031af9653d82f",
+          "sha256": "c5e6a0dd5ba886017211915c572edc86993757e231676fb87819bac63154fa8f",
           "updatedAt": "2026-12-16T09:30:00+09:00",
           "releaseNotes": "背景ボーカル（コーラス）の出し方を「次のメイン歌詞に切り替わるまで」に直しました。\n\n【背景ボーカル】コーラスの文字は、その区間の歌い始め（単語のタイミングがあれば最初の単語）に達するまで出しません。表示が始まったあとは、メインの歌唱が終わっても、次のメイン歌詞に切り替わるまで出したままにします。これまでは区間自身の歌い終わりで消していたため、次の歌詞に移る前にコーラスが消えることがありました。次のメイン歌詞に切り替わるタイミングで前の歌詞のコーラスを消し、次の歌詞にコーラスがあればその開始時刻から出します。\n\n【間奏】背景ボーカルが表示対象として残っているあいだは、間奏の「・・・」に切り替えません。メインの歌唱が終わったことだけを理由に間奏扱いにしません。間奏の空行や歌詞と歌詞の長い空白に入っても、コーラスの親のメイン歌詞を出したままにします。\n\n【プレーヤー画面】プレーヤーの歌詞タブは、行ごとの表示可否を覚えておくのをやめて再生位置から直接決めるようにしたので、一時停止・シーク・再生速度変更でも位置どおりに同期します。曲タブの1行プレビューも、コーラスが残っているあいだは「・・・」ではなくメイン歌詞の行のままです。\n\nアプリ全体の動きは0.75倍速のまま、アンビエント・横向き2列・再生統計などは今までどおりです。",
-          "downloadUrl": "https://drive.usercontent.google.com/download?id=1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG&export=download&confirm=t",
-          "driveViewUrl": "https://drive.google.com/file/d/1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG/view?usp=drivesdk",
-          "fileId": "1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG"
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH/view?usp=drivesdk",
+          "fileId": "1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH"
         },
         {
           "versionName": "1.9.13",
@@ -1235,7 +1235,7 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG",
+      "fileId": "1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH",
       "versionName": "1.9.14",
       "versionCode": 95
     },
