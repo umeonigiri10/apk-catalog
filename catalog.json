@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:55:00+09:00",
+  "updatedAt": "2026-12-16T18:56:40+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.14",
-      "latestVersionCode": 95,
-      "fileName": "ChargeClock-v1.9.14.apk",
-      "sizeBytes": 2140837,
-      "sha256": "c5e6a0dd5ba886017211915c572edc86993757e231676fb87819bac63154fa8f",
-      "updatedAt": "2026-12-16T09:30:00+09:00",
-      "releaseNotes": "背景ボーカル（コーラス）の出し方を「次のメイン歌詞に切り替わるまで」に直しました。\n\n【背景ボーカル】コーラスの文字は、その区間の歌い始め（単語のタイミングがあれば最初の単語）に達するまで出しません。表示が始まったあとは、メインの歌唱が終わっても、次のメイン歌詞に切り替わるまで出したままにします。これまでは区間自身の歌い終わりで消していたため、次の歌詞に移る前にコーラスが消えることがありました。次のメイン歌詞に切り替わるタイミングで前の歌詞のコーラスを消し、次の歌詞にコーラスがあればその開始時刻から出します。\n\n【間奏】背景ボーカルが表示対象として残っているあいだは、間奏の「・・・」に切り替えません。メインの歌唱が終わったことだけを理由に間奏扱いにしません。間奏の空行や歌詞と歌詞の長い空白に入っても、コーラスの親のメイン歌詞を出したままにします。\n\n【プレーヤー画面】プレーヤーの歌詞タブは、行ごとの表示可否を覚えておくのをやめて再生位置から直接決めるようにしたので、一時停止・シーク・再生速度変更でも位置どおりに同期します。曲タブの1行プレビューも、コーラスが残っているあいだは「・・・」ではなくメイン歌詞の行のままです。\n\nアプリ全体の動きは0.75倍速のまま、アンビエント・横向き2列・再生統計などは今までどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH/view?usp=drivesdk",
+      "latestVersionName": "1.9.15",
+      "latestVersionCode": 96,
+      "fileName": "ChargeClock-v1.9.15.apk",
+      "sizeBytes": 2157221,
+      "sha256": "eaaf345bfd524139e68b822dd5bcd4119dcced1dc09c016a9d89176016a11a8a",
+      "updatedAt": "2026-12-16T18:56:40+09:00",
+      "releaseNotes": "背景ボーカルが始まる前の空白と、間奏の「・・・」が表示されていないときの空白をなくしました。\n\n【背景ボーカル】これまでは歌い始めより前も高さを確保していて空白になっていましたが、表示するときだけ行の高さが滑らかに展開するようにしました。現れるときはフェード＋下からの持ち上がり＋高さの展開、消えるときはその逆で、唐突に切り替わりません。プレーヤーの歌詞タブと通常画面の両方に反映しています。\n\n【間奏】「・・・」を表示していない区間では高さを持たないようにし、間奏に入ったときだけ自然に現れて、終わると収まります。「・・・」を表示しない設定のときの空白もなくしました。\n\n【LRCLIB】LRCLIB の Lyricsfile（YAML）に単語同期があれば、行同期の LRC より優先してカラオケ表示に使うようにしました。単語同期がない・解析できない場合は従来どおり LRC / プレーン歌詞にフォールバックします。\n\n【レビュー修正】ジャケット削除と保存の競合を修正、取り込み歌詞のファイル名を SHA-256 に変更（既存の保存歌詞はそのまま読めます）、開発環境の不要ファイルを Git 管理から除外、連絡先メールアドレスの送信先を lrc.red のみに整理しました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.15",
+          "versionCode": 96,
+          "fileName": "ChargeClock-v1.9.15.apk",
+          "sizeBytes": 2157221,
+          "sha256": "eaaf345bfd524139e68b822dd5bcd4119dcced1dc09c016a9d89176016a11a8a",
+          "updatedAt": "2026-12-16T18:56:40+09:00",
+          "releaseNotes": "背景ボーカルが始まる前の空白と、間奏の「・・・」が表示されていないときの空白をなくしました。\n\n【背景ボーカル】これまでは歌い始めより前も高さを確保していて空白になっていましたが、表示するときだけ行の高さが滑らかに展開するようにしました。現れるときはフェード＋下からの持ち上がり＋高さの展開、消えるときはその逆で、唐突に切り替わりません。プレーヤーの歌詞タブと通常画面の両方に反映しています。\n\n【間奏】「・・・」を表示していない区間では高さを持たないようにし、間奏に入ったときだけ自然に現れて、終わると収まります。「・・・」を表示しない設定のときの空白もなくしました。\n\n【LRCLIB】LRCLIB の Lyricsfile（YAML）に単語同期があれば、行同期の LRC より優先してカラオケ表示に使うようにしました。単語同期がない・解析できない場合は従来どおり LRC / プレーン歌詞にフォールバックします。\n\n【レビュー修正】ジャケット削除と保存の競合を修正、取り込み歌詞のファイル名を SHA-256 に変更（既存の保存歌詞はそのまま読めます）、開発環境の不要ファイルを Git 管理から除外、連絡先メールアドレスの送信先を lrc.red のみに整理しました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD/view?usp=drivesdk",
+          "fileId": "1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD"
+        },
         {
           "versionName": "1.9.14",
           "versionCode": 95,
@@ -1235,9 +1247,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1aAqsbG8whzEU4Y3SrLBJLdTJHhg5PSKH",
-      "versionName": "1.9.14",
-      "versionCode": 95
+      "fileId": "1e5cxS2Jf8cUgQD5jF1kcemGZdHu-XCZD",
+      "versionName": "1.9.15",
+      "versionCode": 96
     },
     {
       "id": "raildia",
