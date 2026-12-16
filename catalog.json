@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:33:31+09:00",
+  "updatedAt": "2026-12-17T06:27:57+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.16",
-      "latestVersionCode": 97,
-      "fileName": "ChargeClock-v1.9.16.apk",
-      "sizeBytes": 2157221,
-      "sha256": "eca0d06d7c7c6c5e7f749165fbb9900e4af39538d413cb7c6b240722a5ce5a5c",
-      "updatedAt": "2026-12-16T19:33:31+09:00",
-      "releaseNotes": "カラオケ型の歌詞の改行が遅れて見える問題を修正しました。\n\n【行切り替えの判定】歌詞の行切り替えを判定する更新間隔を250msから50msに短縮し、行の開始時刻を過ぎてから改行が始まるまでの待ちをなくしました。通常画面の歌詞パネル、プレーヤーの歌詞タブ（縦向き・横向き）、曲タブの1行歌詞プレビューに反映しています。横向きの歌詞タブと1行プレビューはこれまで1秒ごとの位置更新で行を切り替えていたため、改行が最大1秒ほど遅れることがありましたが、これも50msごとに判定するようにしました。カラオケの塗り位置自体は従来どおり正規の同期位置（60fps）のままです。\n\n【改行アニメーション】歌詞タブの段移動を420ms→290ms（アプリ共通の0.75倍速で560→387ms）に短縮しました。通常画面の行切り替えもフェード/スライドを320/360/240/300ms→220/260/180/220msに短縮し、キビキビと次の行が収まるようにしました。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD/view?usp=drivesdk",
+      "latestVersionName": "1.9.17",
+      "latestVersionCode": 98,
+      "fileName": "ChargeClock-v1.9.17.apk",
+      "sizeBytes": 2173605,
+      "sha256": "4a4bb316d0eb90478cd9d8c66c705be231ff710b95f07587763350895f8ebcc3",
+      "updatedAt": "2026-12-17T06:27:57+09:00",
+      "releaseNotes": "歌詞表示の3点を改善しました。\n\n【間奏・前奏の「・・・」】前奏は最初の歌詞が始まるまでの空白が2秒以上、間奏は前の歌詞の終了から次の歌詞の開始までの空白が5秒以上の場合のみ「・・・」を表示するようにしました。しきい値未満の区間では表示せず、直前の歌詞をそのまま出して余分な行高・空白を残しません。表示対象の区間内だけ表示し、背景ボーカルの表示中は間奏にしません。\n\n【行切り替えアニメーション】通常画面の歌詞の切り替えをゆったりした動きに変更しました（fadeIn 500ms／slideIn 650ms／fadeOut 400ms／slideOut 520ms、基準時間・0.75倍速、FastOutSlowInEasing）。プレーヤーモードの段移動も通常画面と同じ基準時間（650ms）に揃えました。歌詞の同期タイミング自体は変更していません。\n\n【手動スクロール】歌詞を上下にスワイプして曲全体の歌詞を閲覧できる機能を追加しました。歌詞行をタップするとその行の開始時刻へシークします（タイミング調整値と整合）。手動スクロール中は自動追従を停止し、最後の手動操作から5秒操作がなければ現在の再生位置の歌詞へ滑らかに戻ります。曲の切り替えで状態をリセットします。通常画面とプレーヤーモードの両方で動作します。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.17",
+          "versionCode": 98,
+          "fileName": "ChargeClock-v1.9.17.apk",
+          "sizeBytes": 2173605,
+          "sha256": "4a4bb316d0eb90478cd9d8c66c705be231ff710b95f07587763350895f8ebcc3",
+          "updatedAt": "2026-12-17T06:27:57+09:00",
+          "releaseNotes": "歌詞表示の3点を改善しました。\n\n【間奏・前奏の「・・・」】前奏は最初の歌詞が始まるまでの空白が2秒以上、間奏は前の歌詞の終了から次の歌詞の開始までの空白が5秒以上の場合のみ「・・・」を表示するようにしました。しきい値未満の区間では表示せず、直前の歌詞をそのまま出して余分な行高・空白を残しません。表示対象の区間内だけ表示し、背景ボーカルの表示中は間奏にしません。\n\n【行切り替えアニメーション】通常画面の歌詞の切り替えをゆったりした動きに変更しました（fadeIn 500ms／slideIn 650ms／fadeOut 400ms／slideOut 520ms、基準時間・0.75倍速、FastOutSlowInEasing）。プレーヤーモードの段移動も通常画面と同じ基準時間（650ms）に揃えました。歌詞の同期タイミング自体は変更していません。\n\n【手動スクロール】歌詞を上下にスワイプして曲全体の歌詞を閲覧できる機能を追加しました。歌詞行をタップするとその行の開始時刻へシークします（タイミング調整値と整合）。手動スクロール中は自動追従を停止し、最後の手動操作から5秒操作がなければ現在の再生位置の歌詞へ滑らかに戻ります。曲の切り替えで状態をリセットします。通常画面とプレーヤーモードの両方で動作します。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh/view?usp=drivesdk",
+          "fileId": "1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh"
+        },
         {
           "versionName": "1.9.16",
           "versionCode": 97,
@@ -1259,9 +1271,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1qkPDCR3SR64qYHaEqKQStg5li0t4qhrD",
-      "versionName": "1.9.16",
-      "versionCode": 97
+      "fileId": "1Crv_bWzdahJVShHcwurIaZfYiVzK-Wnh",
+      "versionName": "1.9.17",
+      "versionCode": 98
     },
     {
       "id": "raildia",
