@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:45:00+09:00",
+  "updatedAt": "2026-12-16T09:30:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.13",
-      "latestVersionCode": 94,
-      "fileName": "ChargeClock-v1.9.13.apk",
+      "latestVersionName": "1.9.14",
+      "latestVersionCode": 95,
+      "fileName": "ChargeClock-v1.9.14.apk",
       "sizeBytes": 2140837,
-      "sha256": "917c411b964a34962666b9164642e6013c24d3b475d5091369155ee87df38e0b",
-      "updatedAt": "2026-12-16T07:45:00+09:00",
-      "releaseNotes": "背景ボーカル（コーラス）の歌詞を「歌っているあいだだけ」出すように直し、音楽プレーヤーの縦画面を作り直しました。\n\n【背景ボーカル】歌っていない時間にもコーラスの文字が薄く出ていたのを直しました。区間ごとの単語のタイミング（無ければ区間の始まりと終わり）で判定して、歌い始めから歌い終わりまでだけ出ます。背景ボーカルは行ではなく時刻で拾うので、メインの歌詞が次の行に変わった直後や間奏に入っても、まだ歌われていれば途切れずに出ます。プレーヤーの歌詞タブでは、行の高さはそのままに、まだ歌っていない区間だけ透明にしているので、歌い始めに段が跳ねません。行を離れたコーラスは、そのときの見え方のまま上へ流れて薄くなります。\n\n【プレーヤー（縦画面）】ジャケットは、通知が来ても来なくても常にいちばん大きい大きさにしました（これまでは通知が来るたびに少し縮んでいました）。ビジュアライザーは曲名・歌手名の右横（同じ行）へ移し、空いた縦の場所ぶん操作バーを上げて、その下に通知を1件出します。全体は少し上へ寄せました。横向きの2列は今までどおりです。\n\nアプリ全体の動きは0.75倍速のまま、歌詞・アンビエント・横向き2列・再生統計などは今までどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1-6JZri-uHc5NZNs9g9wSInmrhNUoP6Sb&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1-6JZri-uHc5NZNs9g9wSInmrhNUoP6Sb/view?usp=drivesdk",
+      "sha256": "06e6d63157e1fe2bfaeb4c2a6bb6539d7eb4f19a89e9daa2d3c031af9653d82f",
+      "updatedAt": "2026-12-16T09:30:00+09:00",
+      "releaseNotes": "背景ボーカル（コーラス）の出し方を「次のメイン歌詞に切り替わるまで」に直しました。\n\n【背景ボーカル】コーラスの文字は、その区間の歌い始め（単語のタイミングがあれば最初の単語）に達するまで出しません。表示が始まったあとは、メインの歌唱が終わっても、次のメイン歌詞に切り替わるまで出したままにします。これまでは区間自身の歌い終わりで消していたため、次の歌詞に移る前にコーラスが消えることがありました。次のメイン歌詞に切り替わるタイミングで前の歌詞のコーラスを消し、次の歌詞にコーラスがあればその開始時刻から出します。\n\n【間奏】背景ボーカルが表示対象として残っているあいだは、間奏の「・・・」に切り替えません。メインの歌唱が終わったことだけを理由に間奏扱いにしません。間奏の空行や歌詞と歌詞の長い空白に入っても、コーラスの親のメイン歌詞を出したままにします。\n\n【プレーヤー画面】プレーヤーの歌詞タブは、行ごとの表示可否を覚えておくのをやめて再生位置から直接決めるようにしたので、一時停止・シーク・再生速度変更でも位置どおりに同期します。曲タブの1行プレビューも、コーラスが残っているあいだは「・・・」ではなくメイン歌詞の行のままです。\n\nアプリ全体の動きは0.75倍速のまま、アンビエント・横向き2列・再生統計などは今までどおりです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.14",
+          "versionCode": 95,
+          "fileName": "ChargeClock-v1.9.14.apk",
+          "sizeBytes": 2140837,
+          "sha256": "06e6d63157e1fe2bfaeb4c2a6bb6539d7eb4f19a89e9daa2d3c031af9653d82f",
+          "updatedAt": "2026-12-16T09:30:00+09:00",
+          "releaseNotes": "背景ボーカル（コーラス）の出し方を「次のメイン歌詞に切り替わるまで」に直しました。\n\n【背景ボーカル】コーラスの文字は、その区間の歌い始め（単語のタイミングがあれば最初の単語）に達するまで出しません。表示が始まったあとは、メインの歌唱が終わっても、次のメイン歌詞に切り替わるまで出したままにします。これまでは区間自身の歌い終わりで消していたため、次の歌詞に移る前にコーラスが消えることがありました。次のメイン歌詞に切り替わるタイミングで前の歌詞のコーラスを消し、次の歌詞にコーラスがあればその開始時刻から出します。\n\n【間奏】背景ボーカルが表示対象として残っているあいだは、間奏の「・・・」に切り替えません。メインの歌唱が終わったことだけを理由に間奏扱いにしません。間奏の空行や歌詞と歌詞の長い空白に入っても、コーラスの親のメイン歌詞を出したままにします。\n\n【プレーヤー画面】プレーヤーの歌詞タブは、行ごとの表示可否を覚えておくのをやめて再生位置から直接決めるようにしたので、一時停止・シーク・再生速度変更でも位置どおりに同期します。曲タブの1行プレビューも、コーラスが残っているあいだは「・・・」ではなくメイン歌詞の行のままです。\n\nアプリ全体の動きは0.75倍速のまま、アンビエント・横向き2列・再生統計などは今までどおりです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG/view?usp=drivesdk",
+          "fileId": "1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG"
+        },
         {
           "versionName": "1.9.13",
           "versionCode": 94,
@@ -1223,9 +1235,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1-6JZri-uHc5NZNs9g9wSInmrhNUoP6Sb",
-      "versionName": "1.9.13",
-      "versionCode": 94
+      "fileId": "1vpHu5M2kScfkoDhr9bSEzdRveC-QEHRG",
+      "versionName": "1.9.14",
+      "versionCode": 95
     },
     {
       "id": "raildia",
