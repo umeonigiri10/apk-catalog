@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:49:54+09:00",
+  "updatedAt": "2026-12-17T17:18:44+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.18",
-      "latestVersionCode": 99,
-      "fileName": "ChargeClock-v1.9.18.apk",
+      "latestVersionName": "1.9.19",
+      "latestVersionCode": 100,
+      "fileName": "ChargeClock-v1.9.19.apk",
       "sizeBytes": 2173605,
-      "sha256": "1ffa2c467dcbdb5f63a645c880e34246f0e3ae31283a6ad2797f28d304bb5a50",
-      "updatedAt": "2026-12-17T06:49:54+09:00",
-      "releaseNotes": "歌詞の行切り替えアニメーションだけを v1.9.17 より1.25倍速にしました。通常画面の歌詞切り替えは fadeIn 400ms／slideIn 520ms／fadeOut 320ms／slideOut 416ms（基準時間・0.75倍速、FastOutSlowInEasing）、プレーヤーモードの段移動も 650ms → 520ms に短縮して通常画面と基準時間を揃えました。アプリ全体の0.75倍速（MOTION_SPEED_SCALE）や、歌詞の同期タイミング・前奏/間奏の「・・・」条件・手動スクロールの仕様は変更していません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1u924-OQob0OjpZlR8pPKI0xFde5vrpju&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1u924-OQob0OjpZlR8pPKI0xFde5vrpju/view?usp=drivesdk",
+      "sha256": "90710be4fecc61114472089b549190a6ee5721df976dbf0f8f0c9f1413d86126",
+      "updatedAt": "2026-12-17T17:18:44+09:00",
+      "releaseNotes": "短い間奏でも「・・・」が表示される問題を修正しました。間奏の長さを「歌い終わり」から「次の歌詞の頭」までで数え、5秒未満（2秒・4秒・4.9秒）では表示せず、5秒以上（5秒・8秒）で表示します。歌い終わりは本当の終了時刻（TTML・YRC・Lyricsfile・キャッシュ）だけを使い、v1.9.18 まで行っていた「歌詞の開始時刻を終了時刻として代用する」処理をやめました。終了時刻を持たない行同期の LRC は、タイムスタンプだけの間奏行の時刻を「ここから間奏」の印に使い、どちらも無く長さが判定できないときは誤表示を防ぐため「・・・」を出しません。前奏の2秒条件、背景ボーカルが残っているあいだ間奏にしない処理、行切り替えアニメ、手動スクロールはそのままです。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.19",
+          "versionCode": 100,
+          "fileName": "ChargeClock-v1.9.19.apk",
+          "sizeBytes": 2173605,
+          "sha256": "90710be4fecc61114472089b549190a6ee5721df976dbf0f8f0c9f1413d86126",
+          "updatedAt": "2026-12-17T17:18:44+09:00",
+          "releaseNotes": "短い間奏でも「・・・」が表示される問題を修正しました。間奏の長さを「歌い終わり」から「次の歌詞の頭」までで数え、5秒未満（2秒・4秒・4.9秒）では表示せず、5秒以上（5秒・8秒）で表示します。歌い終わりは本当の終了時刻（TTML・YRC・Lyricsfile・キャッシュ）だけを使い、v1.9.18 まで行っていた「歌詞の開始時刻を終了時刻として代用する」処理をやめました。終了時刻を持たない行同期の LRC は、タイムスタンプだけの間奏行の時刻を「ここから間奏」の印に使い、どちらも無く長さが判定できないときは誤表示を防ぐため「・・・」を出しません。前奏の2秒条件、背景ボーカルが残っているあいだ間奏にしない処理、行切り替えアニメ、手動スクロールはそのままです。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445/view?usp=drivesdk",
+          "fileId": "16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445"
+        },
         {
           "versionName": "1.9.18",
           "versionCode": 99,
@@ -1283,9 +1295,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1u924-OQob0OjpZlR8pPKI0xFde5vrpju",
-      "versionName": "1.9.18",
-      "versionCode": 99
+      "fileId": "16M9uqbEbA5b4IfVAwEk3P_k8cZeNc445",
+      "versionName": "1.9.19",
+      "versionCode": 100
     },
     {
       "id": "raildia",
