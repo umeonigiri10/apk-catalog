@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:35:00+09:00",
+  "updatedAt": "2026-12-18T06:44:17+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.25",
-      "latestVersionCode": 106,
-      "fileName": "ChargeClock-v1.9.25.apk",
-      "sizeBytes": 2190049,
-      "sha256": "0042f3352df8795f6a208742d2d81d2d67b08c81dfe13078d8276effdea401cc",
-      "updatedAt": "2026-12-18T06:35:00+09:00",
-      "releaseNotes": "歌詞のロングトーン（長く伸ばすところが浮き上がって光る演出）の判定を、2秒以上から5秒以上に変えました。2〜5秒ほど伸ばす語では演出が付かず、しっかり5秒以上伸ばす語・文節だけが浮き上がって光ります。前奏・間奏の「・・・」のしきい値（前奏2秒・間奏5秒）はこれまでどおりで、変更していません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk/view?usp=drivesdk",
+      "latestVersionName": "1.9.26",
+      "latestVersionCode": 107,
+      "fileName": "ChargeClock-v1.9.26.apk",
+      "sizeBytes": 2190053,
+      "sha256": "b9171166c1e276ef49ab1b903b62f9167b373a89c3f9ee164dc396d95deedad5",
+      "updatedAt": "2026-12-18T06:44:17+09:00",
+      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）を本家Apple Music（AMLL）に寄せました。しきい値を5秒→1秒以上に広げ、英語などの語は1秒以上・2〜7文字だけを対象にします。「上がってキープ」の台形をやめ、約0.6秒でふわっと上がって頂点からゆるやかに降りる山型の波に。浮き上がりに合わせて最大1.08倍のわずかな拡大も加えました。強さは長さで変わり、2秒を基準に1秒台はごく控えめ、3秒以上でしっかり効きます（上限1.25）。ロングトーンの無い行の見た目は変わりません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1AqbFuqpCtLvXMQrpl3hQq0OJistonF0j&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1AqbFuqpCtLvXMQrpl3hQq0OJistonF0j/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.26",
+          "versionCode": 107,
+          "fileName": "ChargeClock-v1.9.26.apk",
+          "sizeBytes": 2190053,
+          "sha256": "b9171166c1e276ef49ab1b903b62f9167b373a89c3f9ee164dc396d95deedad5",
+          "updatedAt": "2026-12-18T06:44:17+09:00",
+          "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）を本家Apple Music（AMLL）に寄せました。しきい値を5秒→1秒以上に広げ、英語などの語は1秒以上・2〜7文字だけを対象にします。「上がってキープ」の台形をやめ、約0.6秒でふわっと上がって頂点からゆるやかに降りる山型の波に。浮き上がりに合わせて最大1.08倍のわずかな拡大も加えました。強さは長さで変わり、2秒を基準に1秒台はごく控えめ、3秒以上でしっかり効きます（上限1.25）。ロングトーンの無い行の見た目は変わりません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1AqbFuqpCtLvXMQrpl3hQq0OJistonF0j&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1AqbFuqpCtLvXMQrpl3hQq0OJistonF0j/view?usp=drivesdk",
+          "fileId": "1AqbFuqpCtLvXMQrpl3hQq0OJistonF0j"
+        },
         {
           "versionName": "1.9.25",
           "versionCode": 106,
