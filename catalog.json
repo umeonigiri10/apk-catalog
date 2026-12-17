@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:36:00+09:00",
+  "updatedAt": "2026-12-17T20:55:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.20",
-      "latestVersionCode": 101,
-      "fileName": "ChargeClock-v1.9.20.apk",
+      "latestVersionName": "1.9.21",
+      "latestVersionCode": 102,
+      "fileName": "ChargeClock-v1.9.21.apk",
       "sizeBytes": 2173605,
-      "sha256": "66bd7574fac37c729297fb0825a16907d4dcb5add5e8ddfff96feaabb8fbb23d",
-      "updatedAt": "2026-12-17T20:36:00+09:00",
-      "releaseNotes": "間奏の「・・・」が早く出る問題を修正しました。空行（タイムスタンプだけの間奏行）の時刻が直前の歌詞の実際の歌い終わりより前にある曲で、再生位置が歌い終わりに達するまで「・・・」にせず、直前の歌詞を表示し続けます（例: 直前の歌詞10〜22秒・空行20秒の曲は、20〜22秒も歌詞のまま）。歌い終わりに達した時点で「・・・」に切り替わり、ドットの濃さもその時刻から進みます。空行の無い間奏、前奏の2秒条件、5秒未満の間奏を出さない仕様、背景ボーカルの扱いはこれまでどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1NUOSr5d5afwk4ymu9G5_UcLDT9LZfnwq&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1NUOSr5d5afwk4ymu9G5_UcLDT9LZfnwq/view?usp=drivesdk",
+      "sha256": "5ccb1a6c7521ded42526c81cb405b7ee65fe6917bf7619072da468b4e986975a",
+      "updatedAt": "2026-12-17T20:55:00+09:00",
+      "releaseNotes": "Apple Music 本家風のロングトーン演出を追加しました。単語ごとのタイミングがある歌詞で、1つの語・文節を2秒以上伸ばすところでは、その歌詞がいつもより少し上まで浮き上がり、柔らかく光ります。歌い終わりに向けてスッと元の高さ・光なしに戻り、立ち上がりも滑らかです。ロングトーンの無い行の見た目・高さは変わりません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1pv_7cIv1Gpa6StUmPsXqhFv1md9JXKwh&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1pv_7cIv1Gpa6StUmPsXqhFv1md9JXKwh/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.21",
+          "versionCode": 102,
+          "fileName": "ChargeClock-v1.9.21.apk",
+          "sizeBytes": 2173605,
+          "sha256": "5ccb1a6c7521ded42526c81cb405b7ee65fe6917bf7619072da468b4e986975a",
+          "updatedAt": "2026-12-17T20:55:00+09:00",
+          "releaseNotes": "Apple Music 本家風のロングトーン演出を追加しました。単語ごとのタイミングがある歌詞で、1つの語・文節を2秒以上伸ばすところでは、その歌詞がいつもより少し上まで浮き上がり、柔らかく光ります。歌い終わりに向けてスッと元の高さ・光なしに戻り、立ち上がりも滑らかです。ロングトーンの無い行の見た目・高さは変わりません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1pv_7cIv1Gpa6StUmPsXqhFv1md9JXKwh&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1pv_7cIv1Gpa6StUmPsXqhFv1md9JXKwh/view?usp=drivesdk",
+          "fileId": "1pv_7cIv1Gpa6StUmPsXqhFv1md9JXKwh"
+        },
         {
           "versionName": "1.9.20",
           "versionCode": 101,
