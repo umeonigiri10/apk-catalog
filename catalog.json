@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:12:00+09:00",
+  "updatedAt": "2026-12-18T06:35:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.24",
-      "latestVersionCode": 105,
-      "fileName": "ChargeClock-v1.9.24.apk",
+      "latestVersionName": "1.9.25",
+      "latestVersionCode": 106,
+      "fileName": "ChargeClock-v1.9.25.apk",
       "sizeBytes": 2190049,
-      "sha256": "9aeb7d9d342c75afb134aa9d98e222f73f341966793477dfe6fc4dbeabfb79a0",
-      "updatedAt": "2026-12-18T06:12:00+09:00",
-      "releaseNotes": "歌詞のロングトーン（2秒以上伸ばすところ）の演出を、文節全体が一斉に上がる動きから、文字ごとに時間差で動く動きに変えました。伸ばし始めは先頭の文字から順に少しずつ滑らかに上がり、歌い終わった文字から順に元の高さへ戻ります。光（グロー）も、いま歌っている文字に追従します。文節の判定では、1文字の助詞（「の」「が」「は」など）が助動詞と誤って扱われないようにしました（「立ってる」「ここに」「だけで」などの分割は従来どおり）。\n\n設定の「動作」タブに、照度センサー連動の自動輝度を追加しました。「手動／自動」を切り替えられ、自動では周囲の明るさに合わせてアプリ内の画面だけを明るく／暗くします（OS全体の明るさは変えません）。自動でも最低輝度・最高輝度を設定でき、その範囲から外れません。設定は再起動後も残り、手動へ戻しても手動の明るさは上書きされません。明るさは滑らかに変化し、急に変わっても画面が瞬時に切り替わりません。照度センサーは画面を表示しているあいだだけ使います（センサーの無い端末では自動を選べません）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1M-rZAVoRjMdIsLL94gTpgpdIfg-e8yqX&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1M-rZAVoRjMdIsLL94gTpgpdIfg-e8yqX/view?usp=drivesdk",
+      "sha256": "0042f3352df8795f6a208742d2d81d2d67b08c81dfe13078d8276effdea401cc",
+      "updatedAt": "2026-12-18T06:35:00+09:00",
+      "releaseNotes": "歌詞のロングトーン（長く伸ばすところが浮き上がって光る演出）の判定を、2秒以上から5秒以上に変えました。2〜5秒ほど伸ばす語では演出が付かず、しっかり5秒以上伸ばす語・文節だけが浮き上がって光ります。前奏・間奏の「・・・」のしきい値（前奏2秒・間奏5秒）はこれまでどおりで、変更していません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.25",
+          "versionCode": 106,
+          "fileName": "ChargeClock-v1.9.25.apk",
+          "sizeBytes": 2190049,
+          "sha256": "0042f3352df8795f6a208742d2d81d2d67b08c81dfe13078d8276effdea401cc",
+          "updatedAt": "2026-12-18T06:35:00+09:00",
+          "releaseNotes": "歌詞のロングトーン（長く伸ばすところが浮き上がって光る演出）の判定を、2秒以上から5秒以上に変えました。2〜5秒ほど伸ばす語では演出が付かず、しっかり5秒以上伸ばす語・文節だけが浮き上がって光ります。前奏・間奏の「・・・」のしきい値（前奏2秒・間奏5秒）はこれまでどおりで、変更していません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk/view?usp=drivesdk",
+          "fileId": "1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk"
+        },
         {
           "versionName": "1.9.24",
           "versionCode": 105,
@@ -1355,9 +1367,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1M-rZAVoRjMdIsLL94gTpgpdIfg-e8yqX",
-      "versionName": "1.9.24",
-      "versionCode": 105
+      "fileId": "1F3VMiFUXXPPz5xM5O1ekzC4dWaKFkEgk",
+      "versionName": "1.9.25",
+      "versionCode": 106
     },
     {
       "id": "raildia",
