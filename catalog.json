@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:23:14+09:00",
+  "updatedAt": "2026-12-18T07:42:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.28",
-      "latestVersionCode": 109,
-      "fileName": "ChargeClock-v1.9.28.apk",
+      "latestVersionName": "1.9.29",
+      "latestVersionCode": 110,
+      "fileName": "ChargeClock-v1.9.29.apk",
       "sizeBytes": 2190049,
-      "sha256": "5c257c55ec91c3cec07a8fc5b627549a3f4a16a1b3c3fb85e195365ebbb079b1",
-      "updatedAt": "2026-12-18T07:23:14+09:00",
-      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の二段上がりを解消しました。今までは通常の小浮き（1.5dp前後）が先に上がってから追加の持ち上がりが乗っていたのを、ロングトーンの文節では通常の小浮きを先に乗せず、0から頂点（通常の浮き上がり＋追加の持ち上がり）まで1本の余弦カーブで一気に上がるようにしました。戻りは文節の終わりの450msで通常の歌い終わった文字と同じ高さへ滑らかに着地します。光も文字とまったく同じ持ち上がり量を使い、1pxもズレません。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy/view?usp=drivesdk",
+      "sha256": "3f832138c21d301c92001e8db61f00638a873869beb8b3432e2daa8370c76b37",
+      "updatedAt": "2026-12-18T07:42:00+09:00",
+      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）を本家Apple Music風の「構え→1文字ずつ上昇→余韻→着地」の1つの波にまとめました。①歌う部分に来たら、最初の文字が歌われる250ms前から文節全体がほんの少しだけ（約1dp）ふわっと上がり（構え）、②歌い始めたら各文字がその文字自身の歌唱開始時刻から400msかけて構えの高さから頂点まで1本の余弦カーブで順に上がって光り、③頂点に着いた文字はすぐには下がらず文節の終わりの450ms前まで余韻を保ち、最後の450msで文節全体が通常の歌い終わった文字の高さへ滑らかに着地します。光も文字と同じ持ち上がり量で追従し、真上のみ・全行なめらか描画です。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1cudu4N1f9zI5IlkpXssavUY40Spuctq6&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1cudu4N1f9zI5IlkpXssavUY40Spuctq6/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.29",
+          "versionCode": 110,
+          "fileName": "ChargeClock-v1.9.29.apk",
+          "sizeBytes": 2190049,
+          "sha256": "3f832138c21d301c92001e8db61f00638a873869beb8b3432e2daa8370c76b37",
+          "updatedAt": "2026-12-18T07:42:00+09:00",
+          "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）を本家Apple Music風の「構え→1文字ずつ上昇→余韻→着地」の1つの波にまとめました。①歌う部分に来たら、最初の文字が歌われる250ms前から文節全体がほんの少しだけ（約1dp）ふわっと上がり（構え）、②歌い始めたら各文字がその文字自身の歌唱開始時刻から400msかけて構えの高さから頂点まで1本の余弦カーブで順に上がって光り、③頂点に着いた文字はすぐには下がらず文節の終わりの450ms前まで余韻を保ち、最後の450msで文節全体が通常の歌い終わった文字の高さへ滑らかに着地します。光も文字と同じ持ち上がり量で追従し、真上のみ・全行なめらか描画です。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1cudu4N1f9zI5IlkpXssavUY40Spuctq6&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1cudu4N1f9zI5IlkpXssavUY40Spuctq6/view?usp=drivesdk",
+          "fileId": "1cudu4N1f9zI5IlkpXssavUY40Spuctq6"
+        },
         {
           "versionName": "1.9.28",
           "versionCode": 109,
@@ -1403,9 +1415,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1SkWBDNWbdLJ1clJD8wBC4oF_TlrMBc_3",
-      "versionName": "1.9.25",
-      "versionCode": 106
+      "fileId": "1cudu4N1f9zI5IlkpXssavUY40Spuctq6",
+      "versionName": "1.9.29",
+      "versionCode": 110
     },
     {
       "id": "raildia",
