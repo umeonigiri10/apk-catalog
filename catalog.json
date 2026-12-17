@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:02:20+09:00",
+  "updatedAt": "2026-12-18T07:23:14+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.27",
-      "latestVersionCode": 108,
-      "fileName": "ChargeClock-v1.9.27.apk",
+      "latestVersionName": "1.9.28",
+      "latestVersionCode": 109,
+      "fileName": "ChargeClock-v1.9.28.apk",
       "sizeBytes": 2190049,
-      "sha256": "a8503da7c1f665af5a861fe55ab0eeed6cecc77017a33a2c0bbda803d2416e80",
-      "updatedAt": "2026-12-18T07:02:20+09:00",
-      "releaseNotes": "ロングトーンの横の拡大をやめて、左にずれて見える問題を解消しました。2行目以降も小数Yのなめらかな描画を使うようにして、ガクガクをなくしました。演出のしきい値は2秒以上に戻し、先頭から時間差で600msかけてゆっくり上がり、文節の終わり近くまで上で余韻を保ってから、最後の450msで全員がいっしょにふわっと戻ります。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1SkWBDNWbdLJ1clJD8wBC4oF_TlrMBc_3&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1SkWBDNWbdLJ1clJD8wBC4oF_TlrMBc_3/view?usp=drivesdk",
+      "sha256": "5c257c55ec91c3cec07a8fc5b627549a3f4a16a1b3c3fb85e195365ebbb079b1",
+      "updatedAt": "2026-12-18T07:23:14+09:00",
+      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の二段上がりを解消しました。今までは通常の小浮き（1.5dp前後）が先に上がってから追加の持ち上がりが乗っていたのを、ロングトーンの文節では通常の小浮きを先に乗せず、0から頂点（通常の浮き上がり＋追加の持ち上がり）まで1本の余弦カーブで一気に上がるようにしました。戻りは文節の終わりの450msで通常の歌い終わった文字と同じ高さへ滑らかに着地します。光も文字とまったく同じ持ち上がり量を使い、1pxもズレません。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.28",
+          "versionCode": 109,
+          "fileName": "ChargeClock-v1.9.28.apk",
+          "sizeBytes": 2190049,
+          "sha256": "5c257c55ec91c3cec07a8fc5b627549a3f4a16a1b3c3fb85e195365ebbb079b1",
+          "updatedAt": "2026-12-18T07:23:14+09:00",
+          "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の二段上がりを解消しました。今までは通常の小浮き（1.5dp前後）が先に上がってから追加の持ち上がりが乗っていたのを、ロングトーンの文節では通常の小浮きを先に乗せず、0から頂点（通常の浮き上がり＋追加の持ち上がり）まで1本の余弦カーブで一気に上がるようにしました。戻りは文節の終わりの450msで通常の歌い終わった文字と同じ高さへ滑らかに着地します。光も文字とまったく同じ持ち上がり量を使い、1pxもズレません。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy/view?usp=drivesdk",
+          "fileId": "1782hLY2UgG5YI2B9257j9xOVRD9A-1Yy"
+        },
         {
           "versionName": "1.9.27",
           "versionCode": 108,
