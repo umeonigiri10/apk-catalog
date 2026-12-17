@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:55:00+09:00",
+  "updatedAt": "2026-12-17T21:52:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.22",
-      "latestVersionCode": 103,
-      "fileName": "ChargeClock-v1.9.22.apk",
+      "latestVersionName": "1.9.23",
+      "latestVersionCode": 104,
+      "fileName": "ChargeClock-v1.9.23.apk",
       "sizeBytes": 2173605,
-      "sha256": "cc431208c65365739b69f72a62b59d76e26336c1db635c291f28499b116c26b8",
-      "updatedAt": "2026-12-17T21:23:00+09:00",
-      "releaseNotes": "ロングトーン演出の3つの不具合を直しました。(1) 伸ばす文字を持ち上げたときに隣の文字（「だけで」の「け」の縦棒）まで一緒に上がって見える問題を修正。伸ばす文字だけを組み直して描くように変えました。(2) 光が伸ばす語だけでなく行全体にかかってしまう問題を修正。光も伸ばす文字だけを描き、範囲の外へはみ出さないようにしました。(3) 伸ばす文字が光りすぎて白飛びする問題を修正。文字本体は二重に描かず、柔らかい光だけを控えめ（濃さ0.30・ぼかし5dp）に当てます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=14v6elWskf2UBgwEmsgfzGMZYwoDEba2a&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/14v6elWskf2UBgwEmsgfzGMZYwoDEba2a/view?usp=drivesdk",
+      "sha256": "263fd373439f9cd670143df20361d49acf9628bd7a6bf2e019ed867276fad20c",
+      "updatedAt": "2026-12-17T21:52:00+09:00",
+      "releaseNotes": "ロングトーン（2秒以上伸ばす語）の判定を単語から文節に変えました。カラオケ歌詞が「だ」「け」「で」のように1文字ずつ時刻を持っていても、伸ばすところは文節のまとまり（例：「立ってるだけで」→「だけで」全体）が浮き上がって光ります。浮き上がりと光の立ち上がりは約0.6秒でゆっくり、戻りは約0.42秒で滑らかにしました。ひらがなだけの行など辞書が1塊で返す行は、伸ばしている語のまわり6文字までに絞って行全体が持ち上がらないようにしています。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.23",
+          "versionCode": 104,
+          "fileName": "ChargeClock-v1.9.23.apk",
+          "sizeBytes": 2173605,
+          "sha256": "263fd373439f9cd670143df20361d49acf9628bd7a6bf2e019ed867276fad20c",
+          "updatedAt": "2026-12-17T21:52:00+09:00",
+          "releaseNotes": "ロングトーン（2秒以上伸ばす語）の判定を単語から文節に変えました。カラオケ歌詞が「だ」「け」「で」のように1文字ずつ時刻を持っていても、伸ばすところは文節のまとまり（例：「立ってるだけで」→「だけで」全体）が浮き上がって光ります。浮き上がりと光の立ち上がりは約0.6秒でゆっくり、戻りは約0.42秒で滑らかにしました。ひらがなだけの行など辞書が1塊で返す行は、伸ばしている語のまわり6文字までに絞って行全体が持ち上がらないようにしています。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3/view?usp=drivesdk",
+          "fileId": "1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3"
+        },
         {
           "versionName": "1.9.22",
           "versionCode": 103,
@@ -1331,9 +1343,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1NUOSr5d5afwk4ymu9G5_UcLDT9LZfnwq",
-      "versionName": "1.9.20",
-      "versionCode": 101
+      "fileId": "1RtXwEPAcZ4luBGbv-9ZTCiRAG7J41CW3",
+      "versionName": "1.9.23",
+      "versionCode": 104
     },
     {
       "id": "raildia",
