@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:25:00+09:00",
+  "updatedAt": "2026-12-18T19:04:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.31",
-      "latestVersionCode": 112,
-      "fileName": "ChargeClock-v1.9.31.apk",
-      "sizeBytes": 2190049,
-      "sha256": "105bcba52a18ce206fb6b1aa112bc6550d29b8d771729e2ff2640f1e5c2d9dde",
-      "updatedAt": "2026-12-18T14:25:00+09:00",
-      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の歌詞アニメーションを改善しました。上昇前の予備動作（構え）を廃止し、各文字は自分の歌唱開始タイミングから直接上昇します。英語などの単語も1文字ずつに分けて時刻を配分し、日本語・英語ともに同じ1文字単位のアニメーションに統一しました。上昇と発光は同じ進行度の余弦カーブで同期し、グローは1文字ずつ組んで描くので周囲へ漏れません。下降は文節全体ではなく歌い終わった文字から順に行い、まだ歌っている文字は頂点を維持します。文字ごとの時刻が不足している場合も文節全体の時間を等分して文字単位で自然に動きます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p/view?usp=drivesdk",
+      "latestVersionName": "1.9.32",
+      "latestVersionCode": 113,
+      "fileName": "ChargeClock-v1.9.32.apk",
+      "sizeBytes": 2190053,
+      "sha256": "7a0a2130342db15c9c1383f8e5327a25e7b4d4f4a0d00f9e62abf11d49b84e4a",
+      "updatedAt": "2026-12-18T19:04:00+09:00",
+      "releaseNotes": "歌詞の浮き上がりを Apple Music 本家のバネ物理に合わせて刷新しました。上がる高さを下げ（通常1.25dp＋ロングトーン追加最大2.5dp、合計ピーク3.75dp）、日本語は減衰バネ（stiffness=14, damping=7）、英語などは臨界減衰スプリングで、ふわっと立ち上がって落ち着きます。1秒以上のロングトーンは呼吸するように膨らんで数秒かけて沈むバネの山になり、1文字ずつ順に伝播します。グローは本家のキーフレームで自然に光って消えます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.32",
+          "versionCode": 113,
+          "fileName": "ChargeClock-v1.9.32.apk",
+          "sizeBytes": 2190053,
+          "sha256": "7a0a2130342db15c9c1383f8e5327a25e7b4d4f4a0d00f9e62abf11d49b84e4a",
+          "updatedAt": "2026-12-18T19:04:00+09:00",
+          "releaseNotes": "歌詞の浮き上がりを Apple Music 本家のバネ物理に合わせて刷新しました。上がる高さを下げ（通常1.25dp＋ロングトーン追加最大2.5dp、合計ピーク3.75dp）、日本語は減衰バネ（stiffness=14, damping=7）、英語などは臨界減衰スプリングで、ふわっと立ち上がって落ち着きます。1秒以上のロングトーンは呼吸するように膨らんで数秒かけて沈むバネの山になり、1文字ずつ順に伝播します。グローは本家のキーフレームで自然に光って消えます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf/view?usp=drivesdk",
+          "fileId": "1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf"
+        },
         {
           "versionName": "1.9.31",
           "versionCode": 112,
