@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:12:22+09:00",
+  "updatedAt": "2026-12-19T07:39:10+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.3",
-      "latestVersionCode": 118,
-      "fileName": "ChargeClock-v2.0.3.apk",
+      "latestVersionName": "2.0.4",
+      "latestVersionCode": 119,
+      "fileName": "ChargeClock-v2.0.4.apk",
       "sizeBytes": 2321125,
-      "sha256": "6428ec60e3e2789596914ea12e7d3adf4d19eb5ab7bccd50c316f9497d1fcd37",
-      "updatedAt": "2026-12-19T07:12:22+09:00",
-      "releaseNotes": "v2.0.3の大型アップデート。レイアウトの自由度を大幅に拡張しました。どのプリセットからでもプレビュー左上の鉛筆1タップでCustom（自由配置）へ引き継いで編集モードに入れます。編集モードでは選択中ウィジェットをそのままドラッグで移動でき（未選択は長押し）、中央・画面端・他のウィジェットに吸着するスナップガイド線と触覚フィードバック、1手戻す（元に戻す）に対応。選択中は下部クイックパネルで文字サイズ（50〜200%）・幅（30〜100%）・透明度・左/中央/右の整列・重なり順（背面へ/前面へ）・表示ON/OFF・リセットを操作できます。編集中は通知カードを隠して枠だけにし、非表示ウィジェットも目印表示で再表示可能。カスタムレイアウトの保存（スロット）を追加し、最大8個まで名前を付けて保存・適用・名前変更・削除できます（縦横の配置をセットで保持・自動同期）。縦画面⇄横画面の位置コピー、音楽・ニュースカードの文字サイズ調整、歌詞・テロップの幅調整、各ウィジェットの初期値リセットにも対応。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae/view?usp=drivesdk",
+      "sha256": "effc6e142918c32cd11ef2d96fded08f4a9c223cbef652d69be7979b1ad93e02",
+      "updatedAt": "2026-12-19T07:39:10+09:00",
+      "releaseNotes": "v2.0.4。プレビュー・編集モードで、再生中でなくても音楽カード・歌詞・通知カードを本番と同じサイズの仮（ダミー）カードで表示するようにしました。音楽カードは曲名・アーティスト名・84dpジャケット枠・シークバー・再生操作まで、歌詞は仮の歌詞3行を本番と同じLyricsPanelで、通知カードは実際に端末に入っているアプリのランチャーアイコンとアプリ名を使ったタイトル・本文入りのダミーを本番と同じ1枚サイズで描きます。編集モードの非表示ウィジェット・通知カードは小さな「（非表示）」チップや空枠ではなく、本番と同じサイズの中身を半透明＋「（非表示）」バッジで表示。設定画面の各ウィジェットから「上へ」「下へ」ボタンを削除し「調整」ボタンに整理（並び順・重なり順はプレビュー編集モードのクイックパネルに一本化）。編集モード上部のガイド文字が操作ボタンと重ならないよう位置を調整。横画面にも仮カードを適用。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=124veuk5iZG_RGPHG56xFh4q_-rhQeGjI&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/124veuk5iZG_RGPHG56xFh4q_-rhQeGjI/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.4",
+          "versionCode": 119,
+          "fileName": "ChargeClock-v2.0.4.apk",
+          "sizeBytes": 2321125,
+          "sha256": "effc6e142918c32cd11ef2d96fded08f4a9c223cbef652d69be7979b1ad93e02",
+          "updatedAt": "2026-12-19T07:39:10+09:00",
+          "releaseNotes": "v2.0.4。プレビュー・編集モードで、再生中でなくても音楽カード・歌詞・通知カードを本番と同じサイズの仮（ダミー）カードで表示するようにしました。音楽カードは曲名・アーティスト名・84dpジャケット枠・シークバー・再生操作まで、歌詞は仮の歌詞3行を本番と同じLyricsPanelで、通知カードは実際に端末に入っているアプリのランチャーアイコンとアプリ名を使ったタイトル・本文入りのダミーを本番と同じ1枚サイズで描きます。編集モードの非表示ウィジェット・通知カードは小さな「（非表示）」チップや空枠ではなく、本番と同じサイズの中身を半透明＋「（非表示）」バッジで表示。設定画面の各ウィジェットから「上へ」「下へ」ボタンを削除し「調整」ボタンに整理（並び順・重なり順はプレビュー編集モードのクイックパネルに一本化）。編集モード上部のガイド文字が操作ボタンと重ならないよう位置を調整。横画面にも仮カードを適用。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=124veuk5iZG_RGPHG56xFh4q_-rhQeGjI&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/124veuk5iZG_RGPHG56xFh4q_-rhQeGjI/view?usp=drivesdk",
+          "fileId": "124veuk5iZG_RGPHG56xFh4q_-rhQeGjI"
+        },
         {
           "versionName": "2.0.3",
           "versionCode": 118,
@@ -1511,9 +1523,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae",
-      "versionName": "2.0.3",
-      "versionCode": 118
+      "fileId": "124veuk5iZG_RGPHG56xFh4q_-rhQeGjI",
+      "versionName": "2.0.4",
+      "versionCode": 119
     },
     {
       "id": "raildia",
