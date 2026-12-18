@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:00:00+09:00",
+  "updatedAt": "2026-12-18T14:25:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.30",
-      "latestVersionCode": 111,
-      "fileName": "ChargeClock-v1.9.30.apk",
+      "latestVersionName": "1.9.31",
+      "latestVersionCode": 112,
+      "fileName": "ChargeClock-v1.9.31.apk",
       "sizeBytes": 2190049,
-      "sha256": "7775e1b04b0c335f3a741150451fcb88780ce0099adbf21c23e2260e69ede7ad",
-      "updatedAt": "2026-12-18T13:00:00+09:00",
-      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）で、歌い出し前の「構え」が文節全体で一斉に浮いて見える問題を修正しました。以前は構えと待機だけが文節共通の時刻を使っていたため、2文字目・3文字目も1文字目と同じタイミングで浮き上がっていましたが、各文字が「その文字自身の歌唱開始時刻の250ms前」（前の文節と重ならないよう文節の構え開始より前にはしない）から、通常の小浮きの約7割の高さへ余弦カーブで個別にふわっと構え、自分の歌唱開始から400msかけて頂点まで上昇するようにしました。文節単位の判定・余韻・文節末尾450msの着地・グローと文字の高さ同期・通常のカラオケ表示や折り返し・なめらかな小数Y描画などはこれまでどおりです。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1cr927Tz95elu_H6T_0kg-Yeu__L6LfB2&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1cr927Tz95elu_H6T_0kg-Yeu__L6LfB2/view?usp=drivesdk",
+      "sha256": "105bcba52a18ce206fb6b1aa112bc6550d29b8d771729e2ff2640f1e5c2d9dde",
+      "updatedAt": "2026-12-18T14:25:00+09:00",
+      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の歌詞アニメーションを改善しました。上昇前の予備動作（構え）を廃止し、各文字は自分の歌唱開始タイミングから直接上昇します。英語などの単語も1文字ずつに分けて時刻を配分し、日本語・英語ともに同じ1文字単位のアニメーションに統一しました。上昇と発光は同じ進行度の余弦カーブで同期し、グローは1文字ずつ組んで描くので周囲へ漏れません。下降は文節全体ではなく歌い終わった文字から順に行い、まだ歌っている文字は頂点を維持します。文字ごとの時刻が不足している場合も文節全体の時間を等分して文字単位で自然に動きます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.31",
+          "versionCode": 112,
+          "fileName": "ChargeClock-v1.9.31.apk",
+          "sizeBytes": 2190049,
+          "sha256": "105bcba52a18ce206fb6b1aa112bc6550d29b8d771729e2ff2640f1e5c2d9dde",
+          "updatedAt": "2026-12-18T14:25:00+09:00",
+          "releaseNotes": "ロングトーン（歌詞を長く伸ばすところの浮き上がり・光）の歌詞アニメーションを改善しました。上昇前の予備動作（構え）を廃止し、各文字は自分の歌唱開始タイミングから直接上昇します。英語などの単語も1文字ずつに分けて時刻を配分し、日本語・英語ともに同じ1文字単位のアニメーションに統一しました。上昇と発光は同じ進行度の余弦カーブで同期し、グローは1文字ずつ組んで描くので周囲へ漏れません。下降は文節全体ではなく歌い終わった文字から順に行い、まだ歌っている文字は頂点を維持します。文字ごとの時刻が不足している場合も文節全体の時間を等分して文字単位で自然に動きます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p/view?usp=drivesdk",
+          "fileId": "1sE6To-pzGMZEyeYQsKeE2rMaklmeg50p"
+        },
         {
           "versionName": "1.9.30",
           "versionCode": 111,
