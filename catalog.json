@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:13:49+09:00",
+  "updatedAt": "2026-12-19T06:47:07+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -132,18 +132,30 @@
       "id": "chargeclock",
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
-      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.1",
-      "latestVersionCode": 116,
-      "fileName": "ChargeClock-v2.0.1.apk",
-      "sizeBytes": 2271973,
-      "sha256": "54e28f8dc1dcef1cfd540b02d92c7026d4e6d0deea97d65bae08a7b58560e57d",
-      "updatedAt": "2026-12-19T06:13:49+09:00",
-      "releaseNotes": "v2.0.1の改善アップデート。ニューステロップのスクロール速度（10〜150 dp/秒・1刻み・初期46）と表示件数（1〜20件）を設定画面から変更でき、設定内のプレビューに即時反映します（速度は記事の件数・文字数・フレームレートに依存しない時間ベースで、流れは途切れません）。RSSに画像情報がない記事は記事ページのOGP画像（og:image）を裏で補完し、ニュースカードの画像取得を改善しました。Customレイアウトではプレビュー上でウィジェットを長押し→ドラッグで直接配置でき、位置は割合（%）で自動保存されます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo/view?usp=drivesdk",
+      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・サイズ変更）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
+      "latestVersionName": "2.0.2",
+      "latestVersionCode": 117,
+      "fileName": "ChargeClock-v2.0.2.apk",
+      "sizeBytes": 2288357,
+      "sha256": "dddf1ad30f757313e9ff99c5bad099ef61573c9f28aeb6864d7b917ca3ae01fc",
+      "updatedAt": "2026-12-19T06:47:07+09:00",
+      "releaseNotes": "v2.0.2の改善アップデート。横画面のプレビューでもCustomの自由配置編集（長押し→ドラッグ移動）ができ、位置は縦画面と横画面で別々に保存されます。編集モード中はウィジェットをタップして選択し、右下ハンドルのドラッグまたは−／＋で大きさ（文字サイズ／幅）をリアルタイム変更・自動保存できます。充電関連は1枠に統合され、左に大きなバッテリー残量（%とプログレスバー）、右に充電情報を整理して表示します（設定「充電」でv1.xの配置にも切り替え可能）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.2",
+          "versionCode": 117,
+          "fileName": "ChargeClock-v2.0.2.apk",
+          "sizeBytes": 2288357,
+          "sha256": "dddf1ad30f757313e9ff99c5bad099ef61573c9f28aeb6864d7b917ca3ae01fc",
+          "updatedAt": "2026-12-19T06:47:07+09:00",
+          "releaseNotes": "v2.0.2の改善アップデート。横画面のプレビューでもCustomの自由配置編集（長押し→ドラッグ移動）ができ、位置は縦画面と横画面で別々に保存されます。編集モード中はウィジェットをタップして選択し、右下ハンドルのドラッグまたは−／＋で大きさ（文字サイズ／幅）をリアルタイム変更・自動保存できます。充電関連は1枠に統合され、左に大きなバッテリー残量（%とプログレスバー）、右に充電情報を整理して表示します（設定「充電」でv1.xの配置にも切り替え可能）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5/view?usp=drivesdk",
+          "fileId": "1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5"
+        },
         {
           "versionName": "2.0.1",
           "versionCode": 116,
@@ -1487,9 +1499,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo",
-      "versionName": "2.0.1",
-      "versionCode": 116
+      "fileId": "1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5",
+      "versionName": "2.0.2",
+      "versionCode": 117
     },
     {
       "id": "raildia",
