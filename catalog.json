@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:48:23+09:00",
+  "updatedAt": "2026-12-19T06:13:49+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.0",
-      "latestVersionCode": 115,
-      "fileName": "ChargeClock-v2.0.0.apk",
-      "sizeBytes": 2255585,
-      "sha256": "b8a210089db0f5442fbde3737cdf4da623e2cf1fe980af8254f3b6f9d6bd0b9a",
-      "updatedAt": "2026-12-18T20:48:23+09:00",
-      "releaseNotes": "v2.0.0の大型アップデート。時計・バッテリー・充電情報・音楽・歌詞・ニュースを独立したウィジェットとして整理し、Standard/Music/Dashboard/Minimal/CustomのレイアウトプリセットとCustomの自由配置（画面に対する割合%で保存）を追加しました。RSS 2.0/RDF/Atom対応のニュース機能（ニュースカード・横スクロールのニューステロップ・複数フィード管理・オフラインキャッシュ・独立ON/OFF）を搭載し、充電情報は状態・速度・温度・電圧・電力・予測を1つの枠にまとめて表示します。設定は画面・時計・音楽・歌詞・ニュース・通知・充電・自動化・システム・再生統計の10カテゴリに再整理。初回起動時は旧設定をバックアップしてから移行します。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=19QmIpMwZegP9ZYF_qRWAcmd_aCfZxAgv&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/19QmIpMwZegP9ZYF_qRWAcmd_aCfZxAgv/view?usp=drivesdk",
+      "latestVersionName": "2.0.1",
+      "latestVersionCode": 116,
+      "fileName": "ChargeClock-v2.0.1.apk",
+      "sizeBytes": 2271973,
+      "sha256": "54e28f8dc1dcef1cfd540b02d92c7026d4e6d0deea97d65bae08a7b58560e57d",
+      "updatedAt": "2026-12-19T06:13:49+09:00",
+      "releaseNotes": "v2.0.1の改善アップデート。ニューステロップのスクロール速度（10〜150 dp/秒・1刻み・初期46）と表示件数（1〜20件）を設定画面から変更でき、設定内のプレビューに即時反映します（速度は記事の件数・文字数・フレームレートに依存しない時間ベースで、流れは途切れません）。RSSに画像情報がない記事は記事ページのOGP画像（og:image）を裏で補完し、ニュースカードの画像取得を改善しました。Customレイアウトではプレビュー上でウィジェットを長押し→ドラッグで直接配置でき、位置は割合（%）で自動保存されます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.1",
+          "versionCode": 116,
+          "fileName": "ChargeClock-v2.0.1.apk",
+          "sizeBytes": 2271973,
+          "sha256": "54e28f8dc1dcef1cfd540b02d92c7026d4e6d0deea97d65bae08a7b58560e57d",
+          "updatedAt": "2026-12-19T06:13:49+09:00",
+          "releaseNotes": "v2.0.1の改善アップデート。ニューステロップのスクロール速度（10〜150 dp/秒・1刻み・初期46）と表示件数（1〜20件）を設定画面から変更でき、設定内のプレビューに即時反映します（速度は記事の件数・文字数・フレームレートに依存しない時間ベースで、流れは途切れません）。RSSに画像情報がない記事は記事ページのOGP画像（og:image）を裏で補完し、ニュースカードの画像取得を改善しました。Customレイアウトではプレビュー上でウィジェットを長押し→ドラッグで直接配置でき、位置は割合（%）で自動保存されます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo/view?usp=drivesdk",
+          "fileId": "10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo"
+        },
         {
           "versionName": "2.0.0",
           "versionCode": 115,
@@ -1475,9 +1487,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "19QmIpMwZegP9ZYF_qRWAcmd_aCfZxAgv",
-      "versionName": "2.0.0",
-      "versionCode": 115
+      "fileId": "10NN3cO7GzT-wINLJT7HJsJHKR1OAYXXo",
+      "versionName": "2.0.1",
+      "versionCode": 116
     },
     {
       "id": "raildia",
