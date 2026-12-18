@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:47:07+09:00",
+  "updatedAt": "2026-12-19T07:12:22+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -132,18 +132,30 @@
       "id": "chargeclock",
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
-      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・サイズ変更）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.2",
-      "latestVersionCode": 117,
-      "fileName": "ChargeClock-v2.0.2.apk",
-      "sizeBytes": 2288357,
-      "sha256": "dddf1ad30f757313e9ff99c5bad099ef61573c9f28aeb6864d7b917ca3ae01fc",
-      "updatedAt": "2026-12-19T06:47:07+09:00",
-      "releaseNotes": "v2.0.2の改善アップデート。横画面のプレビューでもCustomの自由配置編集（長押し→ドラッグ移動）ができ、位置は縦画面と横画面で別々に保存されます。編集モード中はウィジェットをタップして選択し、右下ハンドルのドラッグまたは−／＋で大きさ（文字サイズ／幅）をリアルタイム変更・自動保存できます。充電関連は1枠に統合され、左に大きなバッテリー残量（%とプログレスバー）、右に充電情報を整理して表示します（設定「充電」でv1.xの配置にも切り替え可能）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5/view?usp=drivesdk",
+      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
+      "latestVersionName": "2.0.3",
+      "latestVersionCode": 118,
+      "fileName": "ChargeClock-v2.0.3.apk",
+      "sizeBytes": 2321125,
+      "sha256": "6428ec60e3e2789596914ea12e7d3adf4d19eb5ab7bccd50c316f9497d1fcd37",
+      "updatedAt": "2026-12-19T07:12:22+09:00",
+      "releaseNotes": "v2.0.3の大型アップデート。レイアウトの自由度を大幅に拡張しました。どのプリセットからでもプレビュー左上の鉛筆1タップでCustom（自由配置）へ引き継いで編集モードに入れます。編集モードでは選択中ウィジェットをそのままドラッグで移動でき（未選択は長押し）、中央・画面端・他のウィジェットに吸着するスナップガイド線と触覚フィードバック、1手戻す（元に戻す）に対応。選択中は下部クイックパネルで文字サイズ（50〜200%）・幅（30〜100%）・透明度・左/中央/右の整列・重なり順（背面へ/前面へ）・表示ON/OFF・リセットを操作できます。編集中は通知カードを隠して枠だけにし、非表示ウィジェットも目印表示で再表示可能。カスタムレイアウトの保存（スロット）を追加し、最大8個まで名前を付けて保存・適用・名前変更・削除できます（縦横の配置をセットで保持・自動同期）。縦画面⇄横画面の位置コピー、音楽・ニュースカードの文字サイズ調整、歌詞・テロップの幅調整、各ウィジェットの初期値リセットにも対応。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.3",
+          "versionCode": 118,
+          "fileName": "ChargeClock-v2.0.3.apk",
+          "sizeBytes": 2321125,
+          "sha256": "6428ec60e3e2789596914ea12e7d3adf4d19eb5ab7bccd50c316f9497d1fcd37",
+          "updatedAt": "2026-12-19T07:12:22+09:00",
+          "releaseNotes": "v2.0.3の大型アップデート。レイアウトの自由度を大幅に拡張しました。どのプリセットからでもプレビュー左上の鉛筆1タップでCustom（自由配置）へ引き継いで編集モードに入れます。編集モードでは選択中ウィジェットをそのままドラッグで移動でき（未選択は長押し）、中央・画面端・他のウィジェットに吸着するスナップガイド線と触覚フィードバック、1手戻す（元に戻す）に対応。選択中は下部クイックパネルで文字サイズ（50〜200%）・幅（30〜100%）・透明度・左/中央/右の整列・重なり順（背面へ/前面へ）・表示ON/OFF・リセットを操作できます。編集中は通知カードを隠して枠だけにし、非表示ウィジェットも目印表示で再表示可能。カスタムレイアウトの保存（スロット）を追加し、最大8個まで名前を付けて保存・適用・名前変更・削除できます（縦横の配置をセットで保持・自動同期）。縦画面⇄横画面の位置コピー、音楽・ニュースカードの文字サイズ調整、歌詞・テロップの幅調整、各ウィジェットの初期値リセットにも対応。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae/view?usp=drivesdk",
+          "fileId": "1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae"
+        },
         {
           "versionName": "2.0.2",
           "versionCode": 117,
@@ -1499,9 +1511,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1YXWga5VtN025ZFsHUq5qFX6BJZAneVf5",
-      "versionName": "2.0.2",
-      "versionCode": 117
+      "fileId": "1qEJ7-eEbTu4XEeVj2qiTbCj_6USA7Bae",
+      "versionName": "2.0.3",
+      "versionCode": 118
     },
     {
       "id": "raildia",
