@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:57:34+09:00",
+  "updatedAt": "2026-12-19T08:14:32+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.5",
-      "latestVersionCode": 120,
-      "fileName": "ChargeClock-v2.0.5.apk",
+      "latestVersionName": "2.0.6",
+      "latestVersionCode": 121,
+      "fileName": "ChargeClock-v2.0.6.apk",
       "sizeBytes": 2321125,
-      "sha256": "aabbf933903cf996deb03b3bb232cfb65f67b8d589859cc00d5c25f21a31738e",
-      "updatedAt": "2026-12-19T07:57:34+09:00",
-      "releaseNotes": "v2.0.5。統合充電枠（1枠）の右側セルから「状態」を削除し、左側の残量%と充電状態（「バッテリー駆動」「AC充電」など）との重複をなくしました（v1.xの分割配置では従来どおり状態セルを表示）。通知カードを独立ウィジェット（WidgetId.NOTIFICATION）にして、Custom自由配置・編集モードでタップ選択・ドラッグ移動・リサイズ（幅／文字サイズ）・透明度・整列・前面へ/背面へ・表示ON/OFF・初期位置リセットに対応。既定位置は下部中央・表示ONで、JSONにNOTIFICATIONが無い旧保存データも既定値で自然に読み込みます。既存のプリセット（Standard/Music/Dashboard/Minimal）・横画面2列では従来どおり画面下部に通知カードを表示し、通知ウィジェットの設定も反映。編集モード中に実通知が無いときは仮の通知カード（本番と同じ実サイズ）をそのまま使って編集でき、選択中の通知カードが下部クイックパネルに隠れるときはパネルを選択中ウィジェットの上へ表示します。編集モード上部の案内カード（「レイアウト編集：タップで選択…」）に「×」ボタンを付け、タップで閉じられるようにしました（編集モードに入り直すと再表示）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1vvpDXECELEEyKoP4veprdA2cgUTV6wS2&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1vvpDXECELEEyKoP4veprdA2cgUTV6wS2/view?usp=drivesdk",
+      "sha256": "aef098fa33e2868a5cd57d563a678dd3b4953290334297383eb4779a50f1c58c",
+      "updatedAt": "2026-12-19T08:14:32+09:00",
+      "releaseNotes": "v2.0.6。編集モード中（layoutEditMode）以外の通常プレビューでは仮の通知カードを表示しないようにしました（実通知が無ければ通知カードを出さない。横画面2列レイアウトも同様）。仮の通知カードは端末の実アプリ（LINE・Gmailなど）の名前・アイコンを使うのをやめ、アプリ名「サンプルアプリ」・ChargeClock自身のアイコンによる汎用表示に変更しました。横画面2列レイアウト（Standard等）ではニュースカードを右列から左列の充電情報（BATTERY/CHARGING）の下へ移動し、左列の余白と右列の詰まりを解消しました。プレビュー左上の鉛筆（編集）ボタンはCustomプリセットのときだけ表示し、Standard/Music/Dashboard/Minimalでは表示しないようにしました（設定画面の「いまのプリセットをCustomにコピーしてプレビューで編集」はそのまま利用できます）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.6",
+          "versionCode": 121,
+          "fileName": "ChargeClock-v2.0.6.apk",
+          "sizeBytes": 2321125,
+          "sha256": "aef098fa33e2868a5cd57d563a678dd3b4953290334297383eb4779a50f1c58c",
+          "updatedAt": "2026-12-19T08:14:32+09:00",
+          "releaseNotes": "v2.0.6。編集モード中（layoutEditMode）以外の通常プレビューでは仮の通知カードを表示しないようにしました（実通知が無ければ通知カードを出さない。横画面2列レイアウトも同様）。仮の通知カードは端末の実アプリ（LINE・Gmailなど）の名前・アイコンを使うのをやめ、アプリ名「サンプルアプリ」・ChargeClock自身のアイコンによる汎用表示に変更しました。横画面2列レイアウト（Standard等）ではニュースカードを右列から左列の充電情報（BATTERY/CHARGING）の下へ移動し、左列の余白と右列の詰まりを解消しました。プレビュー左上の鉛筆（編集）ボタンはCustomプリセットのときだけ表示し、Standard/Music/Dashboard/Minimalでは表示しないようにしました（設定画面の「いまのプリセットをCustomにコピーしてプレビューで編集」はそのまま利用できます）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi/view?usp=drivesdk",
+          "fileId": "1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi"
+        },
         {
           "versionName": "2.0.5",
           "versionCode": 120,
@@ -1535,9 +1547,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1vvpDXECELEEyKoP4veprdA2cgUTV6wS2",
-      "versionName": "2.0.5",
-      "versionCode": 120
+      "fileId": "1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi",
+      "versionName": "2.0.6",
+      "versionCode": 121
     },
     {
       "id": "raildia",
