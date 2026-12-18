@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:14:32+09:00",
+  "updatedAt": "2026-12-19T08:48:30+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.6",
-      "latestVersionCode": 121,
-      "fileName": "ChargeClock-v2.0.6.apk",
+      "latestVersionName": "2.0.7",
+      "latestVersionCode": 122,
+      "fileName": "ChargeClock-v2.0.7.apk",
       "sizeBytes": 2321125,
-      "sha256": "aef098fa33e2868a5cd57d563a678dd3b4953290334297383eb4779a50f1c58c",
-      "updatedAt": "2026-12-19T08:14:32+09:00",
-      "releaseNotes": "v2.0.6。編集モード中（layoutEditMode）以外の通常プレビューでは仮の通知カードを表示しないようにしました（実通知が無ければ通知カードを出さない。横画面2列レイアウトも同様）。仮の通知カードは端末の実アプリ（LINE・Gmailなど）の名前・アイコンを使うのをやめ、アプリ名「サンプルアプリ」・ChargeClock自身のアイコンによる汎用表示に変更しました。横画面2列レイアウト（Standard等）ではニュースカードを右列から左列の充電情報（BATTERY/CHARGING）の下へ移動し、左列の余白と右列の詰まりを解消しました。プレビュー左上の鉛筆（編集）ボタンはCustomプリセットのときだけ表示し、Standard/Music/Dashboard/Minimalでは表示しないようにしました（設定画面の「いまのプリセットをCustomにコピーしてプレビューで編集」はそのまま利用できます）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi/view?usp=drivesdk",
+      "sha256": "2cc681756b005ba196131d503d7181749d01d4199a197c932615bda84583ffa4",
+      "updatedAt": "2026-12-19T08:48:30+09:00",
+      "releaseNotes": "v2.0.7。Customのウィジェット設定（表示ON/OFF・位置・幅・カードサイズ・文字サイズ・透明度・並び順）を縦画面と横画面で完全に分離して保存・編集できるようにしました（保存JSON version 3、旧版JSONも後方互換で読み込み）。横画面Customの既定配置は重ならない2列ベース（左：時計・充電・ニュース、右：音楽・歌詞・通知、幅46%前後）に変更。カードの大きさと文字サイズの役割を整理し、カード全体スケール（0.4x〜2.0x）と幅（20〜100%）を追加しました。右下ハンドルのリサイズは5%刻みの丸めを撤廃し、ドラッグ量に応じた連続値でカードサイズと幅が比例連動して滑らかに変化します（指を離したときに保存）。下部クイックパネルの「文字 −/＋」は文字サイズだけを変え、カードの幅・サイズは変えません。Customの設定がStandard/Music/Dashboard/Minimalなどの組み込みプリセットへ漏れる不具合も修正し、Customに戻せば設定が復元されます。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1GWD9yo872stYlgWLtS411RBciLde0y8d&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1GWD9yo872stYlgWLtS411RBciLde0y8d/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.7",
+          "versionCode": 122,
+          "fileName": "ChargeClock-v2.0.7.apk",
+          "sizeBytes": 2321125,
+          "sha256": "2cc681756b005ba196131d503d7181749d01d4199a197c932615bda84583ffa4",
+          "updatedAt": "2026-12-19T08:48:30+09:00",
+          "releaseNotes": "v2.0.7。Customのウィジェット設定（表示ON/OFF・位置・幅・カードサイズ・文字サイズ・透明度・並び順）を縦画面と横画面で完全に分離して保存・編集できるようにしました（保存JSON version 3、旧版JSONも後方互換で読み込み）。横画面Customの既定配置は重ならない2列ベース（左：時計・充電・ニュース、右：音楽・歌詞・通知、幅46%前後）に変更。カードの大きさと文字サイズの役割を整理し、カード全体スケール（0.4x〜2.0x）と幅（20〜100%）を追加しました。右下ハンドルのリサイズは5%刻みの丸めを撤廃し、ドラッグ量に応じた連続値でカードサイズと幅が比例連動して滑らかに変化します（指を離したときに保存）。下部クイックパネルの「文字 −/＋」は文字サイズだけを変え、カードの幅・サイズは変えません。Customの設定がStandard/Music/Dashboard/Minimalなどの組み込みプリセットへ漏れる不具合も修正し、Customに戻せば設定が復元されます。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1GWD9yo872stYlgWLtS411RBciLde0y8d&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1GWD9yo872stYlgWLtS411RBciLde0y8d/view?usp=drivesdk",
+          "fileId": "1GWD9yo872stYlgWLtS411RBciLde0y8d"
+        },
         {
           "versionName": "2.0.6",
           "versionCode": 121,
@@ -1547,9 +1559,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1VhZo4jdrRy9TClwgCbO0X7MOt9NNNYEi",
-      "versionName": "2.0.6",
-      "versionCode": 121
+      "fileId": "1GWD9yo872stYlgWLtS411RBciLde0y8d",
+      "versionName": "2.0.7",
+      "versionCode": 122
     },
     {
       "id": "raildia",
