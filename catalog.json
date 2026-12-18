@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:04:00+09:00",
+  "updatedAt": "2026-12-18T19:23:00+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "充電中の画面をモノクロで上品にするAMOLED向けスクリーンセーバー。時計・充電の残り時間・再生中の音楽・通知カード・焼き付き防止つき。設定で横向きを許可すると、時計と音楽を左右2列で表示。",
-      "latestVersionName": "1.9.32",
-      "latestVersionCode": 113,
-      "fileName": "ChargeClock-v1.9.32.apk",
-      "sizeBytes": 2190053,
-      "sha256": "7a0a2130342db15c9c1383f8e5327a25e7b4d4f4a0d00f9e62abf11d49b84e4a",
-      "updatedAt": "2026-12-18T19:04:00+09:00",
-      "releaseNotes": "歌詞の浮き上がりを Apple Music 本家のバネ物理に合わせて刷新しました。上がる高さを下げ（通常1.25dp＋ロングトーン追加最大2.5dp、合計ピーク3.75dp）、日本語は減衰バネ（stiffness=14, damping=7）、英語などは臨界減衰スプリングで、ふわっと立ち上がって落ち着きます。1秒以上のロングトーンは呼吸するように膨らんで数秒かけて沈むバネの山になり、1文字ずつ順に伝播します。グローは本家のキーフレームで自然に光って消えます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1zgUf5Yb3woCFoLQnrEATYBan-Q1a-bJf/view?usp=drivesdk",
+      "latestVersionName": "1.9.33",
+      "latestVersionCode": 114,
+      "fileName": "ChargeClock-v1.9.33.apk",
+      "sizeBytes": 2190049,
+      "sha256": "30ead33c7128a1bed2e6fc2dd0618b4389c1e337ad1e4dd99bf0c63cc4ce9434",
+      "updatedAt": "2026-12-18T19:23:00+09:00",
+      "releaseNotes": "ロングトーン（歌詞を長く伸ばすところ）のカラオケワイプのズレを修正しました。ロングトーンの文字本体も通常文字と同じ行全体の組で描くように統一し、その部分が一気に真っ白になっていたのを直しました。まだ歌われていない文字は先に光らないようにも調整しました。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1my1FWJkaA_gU07b8dJIVf6jky9suGn8i&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1my1FWJkaA_gU07b8dJIVf6jky9suGn8i/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "1.9.33",
+          "versionCode": 114,
+          "fileName": "ChargeClock-v1.9.33.apk",
+          "sizeBytes": 2190049,
+          "sha256": "30ead33c7128a1bed2e6fc2dd0618b4389c1e337ad1e4dd99bf0c63cc4ce9434",
+          "updatedAt": "2026-12-18T19:23:00+09:00",
+          "releaseNotes": "ロングトーン（歌詞を長く伸ばすところ）のカラオケワイプのズレを修正しました。ロングトーンの文字本体も通常文字と同じ行全体の組で描くように統一し、その部分が一気に真っ白になっていたのを直しました。まだ歌われていない文字は先に光らないようにも調整しました。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1my1FWJkaA_gU07b8dJIVf6jky9suGn8i&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1my1FWJkaA_gU07b8dJIVf6jky9suGn8i/view?usp=drivesdk",
+          "fileId": "1my1FWJkaA_gU07b8dJIVf6jky9suGn8i"
+        },
         {
           "versionName": "1.9.32",
           "versionCode": 113,
