@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:39:10+09:00",
+  "updatedAt": "2026-12-19T07:57:34+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.4",
-      "latestVersionCode": 119,
-      "fileName": "ChargeClock-v2.0.4.apk",
+      "latestVersionName": "2.0.5",
+      "latestVersionCode": 120,
+      "fileName": "ChargeClock-v2.0.5.apk",
       "sizeBytes": 2321125,
-      "sha256": "effc6e142918c32cd11ef2d96fded08f4a9c223cbef652d69be7979b1ad93e02",
-      "updatedAt": "2026-12-19T07:39:10+09:00",
-      "releaseNotes": "v2.0.4。プレビュー・編集モードで、再生中でなくても音楽カード・歌詞・通知カードを本番と同じサイズの仮（ダミー）カードで表示するようにしました。音楽カードは曲名・アーティスト名・84dpジャケット枠・シークバー・再生操作まで、歌詞は仮の歌詞3行を本番と同じLyricsPanelで、通知カードは実際に端末に入っているアプリのランチャーアイコンとアプリ名を使ったタイトル・本文入りのダミーを本番と同じ1枚サイズで描きます。編集モードの非表示ウィジェット・通知カードは小さな「（非表示）」チップや空枠ではなく、本番と同じサイズの中身を半透明＋「（非表示）」バッジで表示。設定画面の各ウィジェットから「上へ」「下へ」ボタンを削除し「調整」ボタンに整理（並び順・重なり順はプレビュー編集モードのクイックパネルに一本化）。編集モード上部のガイド文字が操作ボタンと重ならないよう位置を調整。横画面にも仮カードを適用。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=124veuk5iZG_RGPHG56xFh4q_-rhQeGjI&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/124veuk5iZG_RGPHG56xFh4q_-rhQeGjI/view?usp=drivesdk",
+      "sha256": "aabbf933903cf996deb03b3bb232cfb65f67b8d589859cc00d5c25f21a31738e",
+      "updatedAt": "2026-12-19T07:57:34+09:00",
+      "releaseNotes": "v2.0.5。統合充電枠（1枠）の右側セルから「状態」を削除し、左側の残量%と充電状態（「バッテリー駆動」「AC充電」など）との重複をなくしました（v1.xの分割配置では従来どおり状態セルを表示）。通知カードを独立ウィジェット（WidgetId.NOTIFICATION）にして、Custom自由配置・編集モードでタップ選択・ドラッグ移動・リサイズ（幅／文字サイズ）・透明度・整列・前面へ/背面へ・表示ON/OFF・初期位置リセットに対応。既定位置は下部中央・表示ONで、JSONにNOTIFICATIONが無い旧保存データも既定値で自然に読み込みます。既存のプリセット（Standard/Music/Dashboard/Minimal）・横画面2列では従来どおり画面下部に通知カードを表示し、通知ウィジェットの設定も反映。編集モード中に実通知が無いときは仮の通知カード（本番と同じ実サイズ）をそのまま使って編集でき、選択中の通知カードが下部クイックパネルに隠れるときはパネルを選択中ウィジェットの上へ表示します。編集モード上部の案内カード（「レイアウト編集：タップで選択…」）に「×」ボタンを付け、タップで閉じられるようにしました（編集モードに入り直すと再表示）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1vvpDXECELEEyKoP4veprdA2cgUTV6wS2&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1vvpDXECELEEyKoP4veprdA2cgUTV6wS2/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.5",
+          "versionCode": 120,
+          "fileName": "ChargeClock-v2.0.5.apk",
+          "sizeBytes": 2321125,
+          "sha256": "aabbf933903cf996deb03b3bb232cfb65f67b8d589859cc00d5c25f21a31738e",
+          "updatedAt": "2026-12-19T07:57:34+09:00",
+          "releaseNotes": "v2.0.5。統合充電枠（1枠）の右側セルから「状態」を削除し、左側の残量%と充電状態（「バッテリー駆動」「AC充電」など）との重複をなくしました（v1.xの分割配置では従来どおり状態セルを表示）。通知カードを独立ウィジェット（WidgetId.NOTIFICATION）にして、Custom自由配置・編集モードでタップ選択・ドラッグ移動・リサイズ（幅／文字サイズ）・透明度・整列・前面へ/背面へ・表示ON/OFF・初期位置リセットに対応。既定位置は下部中央・表示ONで、JSONにNOTIFICATIONが無い旧保存データも既定値で自然に読み込みます。既存のプリセット（Standard/Music/Dashboard/Minimal）・横画面2列では従来どおり画面下部に通知カードを表示し、通知ウィジェットの設定も反映。編集モード中に実通知が無いときは仮の通知カード（本番と同じ実サイズ）をそのまま使って編集でき、選択中の通知カードが下部クイックパネルに隠れるときはパネルを選択中ウィジェットの上へ表示します。編集モード上部の案内カード（「レイアウト編集：タップで選択…」）に「×」ボタンを付け、タップで閉じられるようにしました（編集モードに入り直すと再表示）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1vvpDXECELEEyKoP4veprdA2cgUTV6wS2&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1vvpDXECELEEyKoP4veprdA2cgUTV6wS2/view?usp=drivesdk",
+          "fileId": "1vvpDXECELEEyKoP4veprdA2cgUTV6wS2"
+        },
         {
           "versionName": "2.0.4",
           "versionCode": 119,
@@ -1523,9 +1535,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "124veuk5iZG_RGPHG56xFh4q_-rhQeGjI",
-      "versionName": "2.0.4",
-      "versionCode": 119
+      "fileId": "1vvpDXECELEEyKoP4veprdA2cgUTV6wS2",
+      "versionName": "2.0.5",
+      "versionCode": 120
     },
     {
       "id": "raildia",
