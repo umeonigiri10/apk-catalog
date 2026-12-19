@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:33:51+09:00",
+  "updatedAt": "2026-12-19T18:13:42+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -132,18 +132,30 @@
       "id": "chargeclock",
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
-      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.8",
-      "latestVersionCode": 123,
-      "fileName": "ChargeClock-v2.0.8.apk",
-      "sizeBytes": 2321125,
-      "sha256": "2ee6538452217ae6b3239cfa834bc76166ff82b1fee58c9022ed3349de3fe648",
-      "updatedAt": "2026-12-19T09:33:51+09:00",
-      "releaseNotes": "v2.0.8。英語・ローマ字の歌詞の上昇アニメーションを日本語と完全に同じ動きに統一しました（言語による分岐を撤廃し、英語・英単語・ローマ字・邦楽に混ざる英字も、1文字ずつ日本語と同じ減衰バネ・同じ伝播ディレイ0.8・同じ1文字単位の上昇/下降に。ロングトーン判定の文字数制限も撤廃）。薄く光る（グロー）演出は一律で継続時間3秒（3000ms）以上の歌詞だけに限定しました（3秒未満は光りません）。また、編集モード中でも通知カードを縦スワイプでスクロールして下の通知を見られるように修正しました（v2.0.5で通知カードを独立ウィジェットにしてから、編集モードの操作層が縦スワイプを吸ってスクロールできなくなっていた）。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw/view?usp=drivesdk",
+      "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）、時間帯ごとのレイアウト自動切替に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
+      "latestVersionName": "2.0.9",
+      "latestVersionCode": 124,
+      "fileName": "ChargeClock-v2.0.9.apk",
+      "sizeBytes": 2337509,
+      "sha256": "5392ff50545aa726f83b84ce9799d5537d65c8dcc2458cdca1152a75acbc3fc6",
+      "updatedAt": "2026-12-19T18:13:42+09:00",
+      "releaseNotes": "v2.0.9。時間帯ごとに充電画面のレイアウト（プリセット／Customスロット）を自動で切り替えられる「時間帯で自動切替」を追加しました。設定「画面」カテゴリーに「時間帯で自動切替（レイアウト）」セクションを新設し、全体のON/OFFスイッチ、ルール一覧（個別ON/OFF・編集・上へ／下へ・削除・最大10件）、追加ボタンを用意。ルールは開始/終了時刻（22:00〜06:00のような日またぎにも対応、開始＝終了は終日）と切り替え先（Standard／Music／Dashboard／Minimal／Custom（現在の配置）／保存済みCustomスロット）を持ち、上から順に最初に一致した有効なルールを採用。どれにも当てはまらない時間は通常の選択中レイアウトにフォールバックします。スクリーンセーバー（本番・プレビュー）は1分ごとの時刻更新で自動切替し、編集モード中は編集対象を勝手に切り替えず一時停止します。設定画面の「いまの状態」とプレビュー上部に、いま自動切替で表示中のレイアウトと適用中のルールの時間帯を表示します。初めてONにしたときは「夜間 22:00〜06:00 → Minimal」「朝 06:00〜09:00 → Standard」のサンプルルールを自動追加。設定JSONはversion 4で保存し、旧JSONは自動切替OFF・ルール無しで後方互換読み込みします。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.9",
+          "versionCode": 124,
+          "fileName": "ChargeClock-v2.0.9.apk",
+          "sizeBytes": 2337509,
+          "sha256": "5392ff50545aa726f83b84ce9799d5537d65c8dcc2458cdca1152a75acbc3fc6",
+          "updatedAt": "2026-12-19T18:13:42+09:00",
+          "releaseNotes": "v2.0.9。時間帯ごとに充電画面のレイアウト（プリセット／Customスロット）を自動で切り替えられる「時間帯で自動切替」を追加しました。設定「画面」カテゴリーに「時間帯で自動切替（レイアウト）」セクションを新設し、全体のON/OFFスイッチ、ルール一覧（個別ON/OFF・編集・上へ／下へ・削除・最大10件）、追加ボタンを用意。ルールは開始/終了時刻（22:00〜06:00のような日またぎにも対応、開始＝終了は終日）と切り替え先（Standard／Music／Dashboard／Minimal／Custom（現在の配置）／保存済みCustomスロット）を持ち、上から順に最初に一致した有効なルールを採用。どれにも当てはまらない時間は通常の選択中レイアウトにフォールバックします。スクリーンセーバー（本番・プレビュー）は1分ごとの時刻更新で自動切替し、編集モード中は編集対象を勝手に切り替えず一時停止します。設定画面の「いまの状態」とプレビュー上部に、いま自動切替で表示中のレイアウトと適用中のルールの時間帯を表示します。初めてONにしたときは「夜間 22:00〜06:00 → Minimal」「朝 06:00〜09:00 → Standard」のサンプルルールを自動追加。設定JSONはversion 4で保存し、旧JSONは自動切替OFF・ルール無しで後方互換読み込みします。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc/view?usp=drivesdk",
+          "fileId": "1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc"
+        },
         {
           "versionName": "2.0.8",
           "versionCode": 123,
@@ -1571,9 +1583,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw",
-      "versionName": "2.0.8",
-      "versionCode": 123
+      "fileId": "1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc",
+      "versionName": "2.0.9",
+      "versionCode": 124
     },
     {
       "id": "raildia",
