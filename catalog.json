@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:48:30+09:00",
+  "updatedAt": "2026-12-19T09:33:51+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.7",
-      "latestVersionCode": 122,
-      "fileName": "ChargeClock-v2.0.7.apk",
+      "latestVersionName": "2.0.8",
+      "latestVersionCode": 123,
+      "fileName": "ChargeClock-v2.0.8.apk",
       "sizeBytes": 2321125,
-      "sha256": "2cc681756b005ba196131d503d7181749d01d4199a197c932615bda84583ffa4",
-      "updatedAt": "2026-12-19T08:48:30+09:00",
-      "releaseNotes": "v2.0.7。Customのウィジェット設定（表示ON/OFF・位置・幅・カードサイズ・文字サイズ・透明度・並び順）を縦画面と横画面で完全に分離して保存・編集できるようにしました（保存JSON version 3、旧版JSONも後方互換で読み込み）。横画面Customの既定配置は重ならない2列ベース（左：時計・充電・ニュース、右：音楽・歌詞・通知、幅46%前後）に変更。カードの大きさと文字サイズの役割を整理し、カード全体スケール（0.4x〜2.0x）と幅（20〜100%）を追加しました。右下ハンドルのリサイズは5%刻みの丸めを撤廃し、ドラッグ量に応じた連続値でカードサイズと幅が比例連動して滑らかに変化します（指を離したときに保存）。下部クイックパネルの「文字 −/＋」は文字サイズだけを変え、カードの幅・サイズは変えません。Customの設定がStandard/Music/Dashboard/Minimalなどの組み込みプリセットへ漏れる不具合も修正し、Customに戻せば設定が復元されます。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1GWD9yo872stYlgWLtS411RBciLde0y8d&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1GWD9yo872stYlgWLtS411RBciLde0y8d/view?usp=drivesdk",
+      "sha256": "2ee6538452217ae6b3239cfa834bc76166ff82b1fee58c9022ed3349de3fe648",
+      "updatedAt": "2026-12-19T09:33:51+09:00",
+      "releaseNotes": "v2.0.8。英語・ローマ字の歌詞の上昇アニメーションを日本語と完全に同じ動きに統一しました（言語による分岐を撤廃し、英語・英単語・ローマ字・邦楽に混ざる英字も、1文字ずつ日本語と同じ減衰バネ・同じ伝播ディレイ0.8・同じ1文字単位の上昇/下降に。ロングトーン判定の文字数制限も撤廃）。薄く光る（グロー）演出は一律で継続時間3秒（3000ms）以上の歌詞だけに限定しました（3秒未満は光りません）。また、編集モード中でも通知カードを縦スワイプでスクロールして下の通知を見られるように修正しました（v2.0.5で通知カードを独立ウィジェットにしてから、編集モードの操作層が縦スワイプを吸ってスクロールできなくなっていた）。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.8",
+          "versionCode": 123,
+          "fileName": "ChargeClock-v2.0.8.apk",
+          "sizeBytes": 2321125,
+          "sha256": "2ee6538452217ae6b3239cfa834bc76166ff82b1fee58c9022ed3349de3fe648",
+          "updatedAt": "2026-12-19T09:33:51+09:00",
+          "releaseNotes": "v2.0.8。英語・ローマ字の歌詞の上昇アニメーションを日本語と完全に同じ動きに統一しました（言語による分岐を撤廃し、英語・英単語・ローマ字・邦楽に混ざる英字も、1文字ずつ日本語と同じ減衰バネ・同じ伝播ディレイ0.8・同じ1文字単位の上昇/下降に。ロングトーン判定の文字数制限も撤廃）。薄く光る（グロー）演出は一律で継続時間3秒（3000ms）以上の歌詞だけに限定しました（3秒未満は光りません）。また、編集モード中でも通知カードを縦スワイプでスクロールして下の通知を見られるように修正しました（v2.0.5で通知カードを独立ウィジェットにしてから、編集モードの操作層が縦スワイプを吸ってスクロールできなくなっていた）。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw/view?usp=drivesdk",
+          "fileId": "1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw"
+        },
         {
           "versionName": "2.0.7",
           "versionCode": 122,
@@ -1559,9 +1571,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1GWD9yo872stYlgWLtS411RBciLde0y8d",
-      "versionName": "2.0.7",
-      "versionCode": 122
+      "fileId": "1m_ycxVXyhFgXL0Mg_wAsniaFN6sYIyFw",
+      "versionName": "2.0.8",
+      "versionCode": 123
     },
     {
       "id": "raildia",
