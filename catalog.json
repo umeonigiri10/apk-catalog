@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:13:42+09:00",
+  "updatedAt": "2026-12-19T19:02:02+09:00",
   "apps": [
     {
       "id": "apkmanager",
@@ -133,17 +133,29 @@
       "name": "ChargeClock",
       "packageName": "com.umeonigiri.chargescreensaver",
       "description": "AMOLED向け充電スクリーンセーバー。時計・バッテリー・充電情報（1つの枠）・音楽・歌詞・RSSニュース（カード／テロップ）をウィジェットとして表示し、5つのレイアウトプリセットとCustom自由配置（縦画面・横画面のプレビュー上でドラッグ移動・スナップガイド・クイックパネル・Undo・最大8個のカスタムレイアウト保存）、時間帯ごとのレイアウト自動切替に対応。通知カード・焼き付き防止・照度センサー連動輝度つき。",
-      "latestVersionName": "2.0.9",
-      "latestVersionCode": 124,
-      "fileName": "ChargeClock-v2.0.9.apk",
-      "sizeBytes": 2337509,
-      "sha256": "5392ff50545aa726f83b84ce9799d5537d65c8dcc2458cdca1152a75acbc3fc6",
-      "updatedAt": "2026-12-19T18:13:42+09:00",
-      "releaseNotes": "v2.0.9。時間帯ごとに充電画面のレイアウト（プリセット／Customスロット）を自動で切り替えられる「時間帯で自動切替」を追加しました。設定「画面」カテゴリーに「時間帯で自動切替（レイアウト）」セクションを新設し、全体のON/OFFスイッチ、ルール一覧（個別ON/OFF・編集・上へ／下へ・削除・最大10件）、追加ボタンを用意。ルールは開始/終了時刻（22:00〜06:00のような日またぎにも対応、開始＝終了は終日）と切り替え先（Standard／Music／Dashboard／Minimal／Custom（現在の配置）／保存済みCustomスロット）を持ち、上から順に最初に一致した有効なルールを採用。どれにも当てはまらない時間は通常の選択中レイアウトにフォールバックします。スクリーンセーバー（本番・プレビュー）は1分ごとの時刻更新で自動切替し、編集モード中は編集対象を勝手に切り替えず一時停止します。設定画面の「いまの状態」とプレビュー上部に、いま自動切替で表示中のレイアウトと適用中のルールの時間帯を表示します。初めてONにしたときは「夜間 22:00〜06:00 → Minimal」「朝 06:00〜09:00 → Standard」のサンプルルールを自動追加。設定JSONはversion 4で保存し、旧JSONは自動切替OFF・ルール無しで後方互換読み込みします。",
-      "downloadUrl": "https://drive.usercontent.google.com/download?id=1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc&export=download&confirm=t",
-      "driveViewUrl": "https://drive.google.com/file/d/1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc/view?usp=drivesdk",
+      "latestVersionName": "2.0.10",
+      "latestVersionCode": 125,
+      "fileName": "ChargeClock-v2.0.10.apk",
+      "sizeBytes": 2353893,
+      "sha256": "275c779ab6b70be44fe9cccd7d2bade33759778afc1a98883e345e7f7c0616f3",
+      "updatedAt": "2026-12-19T19:02:02+09:00",
+      "releaseNotes": "v2.0.10。通知のスクロールができない本当の原因を修正しました。通知リストの表示枠を固定値（104dp／96dp／画面高32%など）で決めるのをやめ、画面・キャンバスで実際に見えている残り高さに収めるようにしたため、画面外・ニューステロップの裏・編集パネルの裏に隠れていた部分まで最後までスクロールできるようになりました（1枚だけで少し切れていて1pxも動かなかった状態も解消）。ニュースカード・充電枠表示時の固定の切り詰め（104dp／150dp／140dp／96dp）も撤廃し、収まる分はそのまま全部見せます。自由配置キャンバスの編集モードでは下部クイックパネルのぶんを空けて配置し、通知カードがパネルの裏に隠れないようにしました。選択中の通知ウィジェットでも縦スワイプでスクロールでき、斜めの縦スワイプが横スワイプに取られない判定（横が縦の1.35倍超のときだけ横スワイプ）に変更。下に続きがあるときだけ控えめな「▼ 下へ」の目印を表示します。",
+      "downloadUrl": "https://drive.usercontent.google.com/download?id=1EcONCoPrwguni8Y3rimULZhUQjA5EVin&export=download&confirm=t",
+      "driveViewUrl": "https://drive.google.com/file/d/1EcONCoPrwguni8Y3rimULZhUQjA5EVin/view?usp=drivesdk",
       "iconUrl": "https://raw.githubusercontent.com/umeonigiri10/apk-catalog/main/icons/chargeclock.png",
       "versions": [
+        {
+          "versionName": "2.0.10",
+          "versionCode": 125,
+          "fileName": "ChargeClock-v2.0.10.apk",
+          "sizeBytes": 2353893,
+          "sha256": "275c779ab6b70be44fe9cccd7d2bade33759778afc1a98883e345e7f7c0616f3",
+          "updatedAt": "2026-12-19T19:02:02+09:00",
+          "releaseNotes": "v2.0.10。通知のスクロールができない本当の原因を修正しました。通知リストの表示枠を固定値（104dp／96dp／画面高32%など）で決めるのをやめ、画面・キャンバスで実際に見えている残り高さに収めるようにしたため、画面外・ニューステロップの裏・編集パネルの裏に隠れていた部分まで最後までスクロールできるようになりました（1枚だけで少し切れていて1pxも動かなかった状態も解消）。ニュースカード・充電枠表示時の固定の切り詰め（104dp／150dp／140dp／96dp）も撤廃し、収まる分はそのまま全部見せます。自由配置キャンバスの編集モードでは下部クイックパネルのぶんを空けて配置し、通知カードがパネルの裏に隠れないようにしました。選択中の通知ウィジェットでも縦スワイプでスクロールでき、斜めの縦スワイプが横スワイプに取られない判定（横が縦の1.35倍超のときだけ横スワイプ）に変更。下に続きがあるときだけ控えめな「▼ 下へ」の目印を表示します。",
+          "downloadUrl": "https://drive.usercontent.google.com/download?id=1EcONCoPrwguni8Y3rimULZhUQjA5EVin&export=download&confirm=t",
+          "driveViewUrl": "https://drive.google.com/file/d/1EcONCoPrwguni8Y3rimULZhUQjA5EVin/view?usp=drivesdk",
+          "fileId": "1EcONCoPrwguni8Y3rimULZhUQjA5EVin"
+        },
         {
           "versionName": "2.0.9",
           "versionCode": 124,
@@ -1583,9 +1595,9 @@
           "fileId": "1z1pwFDahXfrC8GZ13DDeNZDch3fusSKP"
         }
       ],
-      "fileId": "1PLgn5JPXQtLjvRsZmr8-I8dEaktFD4Sc",
-      "versionName": "2.0.9",
-      "versionCode": 124
+      "fileId": "1EcONCoPrwguni8Y3rimULZhUQjA5EVin",
+      "versionName": "2.0.10",
+      "versionCode": 125
     },
     {
       "id": "raildia",
